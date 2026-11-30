@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SplatQ · 3D Gaussian Splatting Research</title>
+<meta name="description" content="SplatQ selects which 3D Gaussians to keep through regional budgets and local quadratic selection. Explore matched renderings and results across five benchmarks.">
+<meta property="og:title" content="SplatQ · 3D Gaussian Splatting Research"><meta property="og:description" content="Compare original scene renderings and explore the effect of local quadratic selection at a fixed Gaussian budget."><meta property="og:image" content="assets/splatq-slider-preview.jpg"><meta name="theme-color" content="#182d25"><link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="results.css">
+<script src="app.js" defer></script><script src="results.js" defer></script><link rel="stylesheet" href="experiments.css"><link rel="stylesheet" href="sweeps.css"><script defer src="experiments.js"></script><script defer src="sweeps.js"></script><link rel="stylesheet" href="method-presentation.css"><link rel="stylesheet" href="visual-spread.css"><link rel="stylesheet" href="gallery-atlas.css"><link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="data-layout.css"><script defer src="gallery-atlas.js"></script><script defer src="paper-wipe.js"></script><link rel="stylesheet" href="paper-wipe.css"><link rel="stylesheet" href="method-motion.css"><script defer src="method-motion.js"></script>
+<link rel="stylesheet" href="table-comparison.css"><link rel="stylesheet" href="comparison-loupe.css">
+<script defer src="table-comparison.js"></script><script defer src="comparison-loupe.js"></script></head>
+<body id="top">
+<a href="#overview" class="skip"><span class="" data-zh="跳至正文">Skip to content</span></a>
+<header class="site-head"><div class="wrap header-inner"><a href="#top" class="brand" aria-label="SplatQ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 42" aria-hidden="true" fill="#b34931"><circle cx="27.72" cy="18.88" r="1.70"></circle><circle cx="26.95" cy="21.87" r="1.70"></circle><circle cx="24.82" cy="24.43" r="1.70"></circle><circle cx="21.81" cy="25.98" r="1.70"></circle><circle cx="18.62" cy="26.16" r="1.70"></circle><circle cx="15.97" cy="24.92" r="1.70"></circle><circle cx="14.48" cy="22.56" r="1.70"></circle><circle cx="14.48" cy="19.61" r="1.70"></circle><circle cx="15.97" cy="16.75" r="1.70"></circle><circle cx="18.62" cy="14.64" r="1.70"></circle><circle cx="21.81" cy="13.75" r="1.70"></circle><circle cx="24.82" cy="14.29" r="1.70"></circle><circle cx="26.95" cy="16.15" r="1.70"></circle><circle cx="30.07" cy="20.79" r="1.57"></circle><circle cx="28.42" cy="24.07" r="1.57"></circle><circle cx="25.64" cy="26.73" r="1.57"></circle><circle cx="22.15" cy="28.37" r="1.57"></circle><circle cx="18.49" cy="28.73" r="1.57"></circle><circle cx="15.21" cy="27.76" r="1.57"></circle><circle cx="12.81" cy="25.61" r="1.57"></circle><circle cx="11.66" cy="22.61" r="1.57"></circle><circle cx="11.93" cy="19.21" r="1.57"></circle><circle cx="13.58" cy="15.93" r="1.57"></circle><circle cx="16.36" cy="13.27" r="1.57"></circle><circle cx="19.85" cy="11.63" r="1.57"></circle><circle cx="23.51" cy="11.27" r="1.57"></circle><circle cx="26.79" cy="12.24" r="1.57"></circle><circle cx="29.19" cy="14.39" r="1.57"></circle><circle cx="30.34" cy="17.39" r="1.57"></circle><circle cx="31.37" cy="23.97" r="1.44"></circle><circle cx="28.79" cy="27.18" r="1.44"></circle><circle cx="25.37" cy="29.61" r="1.44"></circle><circle cx="21.47" cy="31.00" r="1.44"></circle><circle cx="17.52" cy="31.20" r="1.44"></circle><circle cx="13.95" cy="30.18" r="1.44"></circle><circle cx="11.14" cy="28.06" r="1.44"></circle><circle cx="9.40" cy="25.07" r="1.44"></circle><circle cx="8.92" cy="21.53" r="1.44"></circle><circle cx="9.74" cy="17.82" r="1.44"></circle><circle cx="11.79" cy="14.35" r="1.44"></circle><circle cx="14.84" cy="11.49" r="1.44"></circle><circle cx="18.55" cy="9.55" r="1.44"></circle><circle cx="22.53" cy="8.75" r="1.44"></circle><circle cx="26.34" cy="9.16" r="1.44"></circle><circle cx="29.58" cy="10.75" r="1.44"></circle><circle cx="31.88" cy="13.34" r="1.44"></circle><circle cx="33.01" cy="16.66" r="1.44"></circle><circle cx="32.83" cy="20.33" r="1.44"></circle><circle cx="31.19" cy="28.12" r="1.31"></circle><circle cx="27.76" cy="30.92" r="1.31"></circle><circle cx="23.79" cy="32.84" r="1.31"></circle><circle cx="19.58" cy="33.73" r="1.31"></circle><circle cx="15.49" cy="33.49" r="1.31"></circle><circle cx="11.85" cy="32.17" r="1.31"></circle><circle cx="8.95" cy="29.86" r="1.31"></circle><circle cx="7.03" cy="26.75" r="1.31"></circle><circle cx="6.23" cy="23.10" r="1.31"></circle><circle cx="6.64" cy="19.19" r="1.31"></circle><circle cx="8.20" cy="15.35" r="1.31"></circle><circle cx="10.81" cy="11.88" r="1.31"></circle><circle cx="14.24" cy="9.08" r="1.31"></circle><circle cx="18.21" cy="7.16" r="1.31"></circle><circle cx="22.42" cy="6.27" r="1.31"></circle><circle cx="26.51" cy="6.51" r="1.31"></circle><circle cx="30.15" cy="7.83" r="1.31"></circle><circle cx="33.05" cy="10.14" r="1.31"></circle><circle cx="34.97" cy="13.25" r="1.31"></circle><circle cx="35.77" cy="16.90" r="1.31"></circle><circle cx="35.36" cy="20.81" r="1.31"></circle><circle cx="33.80" cy="24.65" r="1.31"></circle><circle cx="28.0" cy="27.0" r="1.80"></circle><circle cx="29.8" cy="28.5" r="1.71"></circle><circle cx="31.6" cy="30.0" r="1.62"></circle><circle cx="33.4" cy="31.5" r="1.53"></circle><circle cx="35.2" cy="33.0" r="1.44"></circle><circle cx="37.0" cy="34.5" r="1.35"></circle></svg><span>SplatQ</span></a>
+<div class="header-controls"><nav class="desktop-nav" aria-label="Page sections"><a href="#method" data-nav="method"><span data-zh="方法">Method</span></a><a href="#visual-comparisons" data-nav="visual-comparisons"><span data-zh="定性对比">Visual comparisons</span></a><a href="#results" data-nav="results"><span data-zh="实验结果">Experiments</span></a><a href="#appendix-comparisons" data-nav="appendix-comparisons"><span data-zh="附录图集">Appendix</span></a><a href="#paper" data-nav="paper"><span data-zh="论文">Paper</span></a></nav>
+<button class="locale" id="locale" type="button" aria-label="切换为中文"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span>中文</span></button>
+<button id="menu-button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Menu" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></button></div>
+<nav id="mobile-nav" aria-label="Page sections" hidden><a href="#method" data-nav="method"><span data-zh="方法">Method</span></a><a href="#visual-comparisons" data-nav="visual-comparisons"><span data-zh="定性对比">Visual comparisons</span></a><a href="#results" data-nav="results"><span data-zh="实验结果">Experiments</span></a><a href="#appendix-comparisons" data-nav="appendix-comparisons"><span data-zh="附录图集">Appendix</span></a><a href="#paper" data-nav="paper"><span data-zh="论文">Paper</span></a></nav></div></header>
+<main>
+<section class="masthead" id="overview">
+  <div class="hero wrap"><div class="hero-copy">
+    <div class="section-label"><i></i><span class="" data-zh="三维高斯泼溅">3D Gaussian Splatting</span></div>
+    <h1>Splat<em>Q</em></h1>
+    <h2 class="paper-title" data-zh="基于二次选择的局部交互感知 3D 高斯剪枝">Local Interaction-Aware Pruning of 3D Gaussian Splatting via Quadratic Selection</h2>
+    <p class="intro" data-zh="一个场景应该保留哪些高斯？SplatQ 为不同区域分配保留配额，再联合选择高斯，以保留局部细节。">Which Gaussians should a scene keep? SplatQ allocates a retention budget to each region and selects Gaussians together to preserve local detail.</p>
+    <div class="cta"><a class="btn primary" href="#visual-comparisons"><span data-zh="查看渲染对比">Compare renderings</span></a><a class="btn outlined" href="#results"><span data-zh="完整实验结果">Experimental results</span></a></div>
+  </div>
+  <div class="viewer" id="scene-viewer" data-paper-panel="1a">
+    <div class="viewer-header"><span class="micro viewer-kicker"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5zM3 13l9 5 9-5m-18 4 9 5 9-5"></path></svg><span class="" data-zh="图 1(a) · 渲染对比">Figure 1(a) · Render comparison</span></span><button type="button" class="expand-icon" id="enlarge-scene" aria-label="Expand render comparison"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"></path></svg></button></div>
+    <div class="image-stage" style="--split:48%;aspect-ratio:979 / 635">
+      <img class="scene-photo hero-ours" src="assets/visual-spread/cmp-garden-ours.webp" alt="Garden rendered with SplatQ, Figure 1(a)" fetchpriority="high" width="979" height="635">
+      <img class="scene-photo hero-pup" src="assets/visual-spread/cmp-garden-pup.webp" alt="Garden rendered with PUP, Figure 1(a)" fetchpriority="high" width="979" height="635" style="clip-path:inset(0 calc(100% - var(--split)) 0 0)">
+      <div class="photo-tags" aria-hidden="true"><span class="photo-tag">PUP</span><span class="photo-tag tag-ours">SplatQ</span></div>
+      <div class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M10.5 6v12m3-12v12"></path></svg></span></div>
+      <input class="wipe" type="range" min="0" max="100" step="1" value="48" aria-label="Compare PUP and SplatQ renderings. Drag the divider or use the arrow keys." aria-valuetext="PUP occupies 48% of the image">
+    </div>
+    <div class="viewer-foot"><div class="viewer-name"><strong class="current-scene">Garden</strong><span class="current-dataset">Mip-NeRF 360</span></div><div class="viewer-conditions"><span class="" data-zh="剪枝 90%">90% pruning</span><i></i><span class="" data-zh="两轮 · 每轮微调 10,000 步">2 rounds · 10k steps per round</span></div></div>
+    <div class="scene-tabs" role="group" aria-label="Choose a scene"><button type="button" data-scene="garden" class="scene-button" aria-pressed="true"><img src="assets/visual-spread/cmp-garden-ours-web.webp" width="42" height="32" alt=""><span>Garden</span></button><button type="button" data-scene="train" class="scene-button" aria-pressed="false"><img src="assets/visual-spread/cmp-train-ours-web.webp" width="42" height="32" alt=""><span>Train</span></button></div>
+  </div>
+</div></section>
+<section class="summary-band"><div class="wrap">
+  <div class="band-label"><span class="" data-zh="主实验">Main experiment</span><span></span><span class="" data-zh="两轮剪枝 · 每轮微调 10,000 步">Two pruning rounds · 10k fine-tuning steps per round</span></div>
+  <div class="metric-strip"><div class="metric"><div class="metric-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5zM3 13l9 5 9-5m-18 4 9 5 9-5"></path></svg></div><div class="metric-val">90<small class="">%</small></div><h3 class="" data-zh="高斯剪枝率">Gaussians removed</h3><p class="" data-zh="保留初始高斯数量的 10%">10% of the original count retained</p></div><div class="metric"><div class="metric-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m8 4 5 8m6-6h-9m10 10-4-8m0 12-5-8m-6 6h9M4 8l4 8"></path></svg></div><div class="metric-val">28.426<small class="unit">dB</small></div><h3 class="" data-zh="宏平均 PSNR">Macro-average PSNR</h3><p class="" data-zh="比 MesonGS 高 0.224 dB">+0.224 dB over MesonGS</p></div><div class="metric"><div class="metric-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.3 17a9 9 0 1 1 17.4 0zM12 14l4-5"></path></svg></div><div class="metric-val">3.46–5.70<small class="">×</small></div><h3 class="" data-zh="渲染帧率提升">Rendering speedup</h3><p class="" data-zh="相对于未剪枝的 3DGS">Relative to unpruned 3DGS</p></div><div class="metric"><div class="metric-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"></path></svg></div><div class="metric-val">27<small class=""></small></div><h3 class="" data-zh="评估场景">Scenes evaluated</h3><p class="" data-zh="覆盖五个基准数据集">Across five benchmarks</p></div></div>
+</div></section>
+<section class="method-presentation wrap" id="method" aria-labelledby="mp-title">
+  <header class="mp-heading">
+    <div>
+      <div class="section-label"><i></i><span data-zh="方法">Method</span></div>
+      <h2 id="mp-title" data-zh="SplatQ 如何剪枝">How SplatQ prunes a scene</h2>
+    </div>
+    <p data-zh="给定要保留的高斯总数，SplatQ 先为场景的各个区域分配配额，再根据同时删除多个高斯对渲染图像的影响，决定每个区域保留哪些高斯。">Given a target Gaussian count, SplatQ allocates a retention quota to each region, then chooses which Gaussians to keep by estimating how joint deletions change the rendered image.</p>
+  </header>
+
+  <figure class="mp-pipeline" id="figure-2" aria-labelledby="mp-flow-caption">
+    <a class="mp-wide-diagram" href="assets/method-visuals/splatq-pipeline.png" target="_blank" rel="noopener" aria-labelledby="mp-flow-alt mp-open">
+      <img src="assets/method-visuals/pipeline.webp" width="1920" height="741" loading="lazy" decoding="async" alt="">
+      <span class="mp-sr" id="mp-flow-alt" data-zh="SplatQ 流程图。分块、渲染响应、分配保留配额、联合选择与剪枝、微调。">SplatQ pipeline. Partition, measure render responses, allocate quotas, jointly select and prune, then refine.</span>
+    </a>
+    <div class="mp-mobile-diagram">
+      <figure>
+        <a href="assets/method-visuals/splatq-pipeline.png" target="_blank" rel="noopener" aria-labelledby="mp-mobile-a mp-open"><img src="assets/method-visuals/partition-response.webp" width="1040" height="1000" loading="lazy" decoding="async" alt=""></a>
+        <figcaption id="mp-mobile-a" data-zh="按位置与外观分块，再从多个视角采样像素，计算各块的不透明度响应矩阵。">Group Gaussians by position and appearance, then compute opacity responses at pixels sampled across views.</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/method-visuals/splatq-pipeline.png" target="_blank" rel="noopener" aria-labelledby="mp-mobile-b mp-open"><img src="assets/method-visuals/quota-selection.webp" width="1100" height="1009" loading="lazy" decoding="async" alt=""></a>
+        <figcaption id="mp-mobile-b" data-zh="先利用对角响应分数分配配额，再将完整的响应矩阵用于块内联合选择。">Use diagonal scores to assign quotas. Use the full response matrix to select a subset within each block.</figcaption>
+      </figure>
+      <div class="mp-mobile-refine">
+        <img src="assets/method-visuals/retained-gaussians.webp" width="640" height="318" loading="lazy" decoding="async" alt="">
+        <div><h3 data-zh="5 · 微调">5 · Refinement</h3><p data-zh="微调保留的高斯，并关闭致密化，使高斯数量保持不变。">Fine-tune the retained Gaussians with densification disabled to keep the count fixed.</p></div>
+      </div>
+    </div>
+    <figcaption class="mp-pipeline-caption" id="mp-flow-caption">
+      <p data-zh="每轮剪枝均在更新后的场景上重新计算渲染响应与配额。配额约束每个块的保留数量，微调则更新保留高斯的属性。">Each round recomputes the rendering responses and quotas on the updated scene. The quota fixes the count in each block, while refinement updates the retained Gaussians’ attributes.</p>
+      <a class="mp-full" href="assets/method-visuals/splatq-pipeline.png" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"></path></svg><span id="mp-open" data-zh="查看完整流程图">Open full diagram</span>
+      </a>
+    </figcaption>
+  </figure>
+
+  <div class="mp-concepts">
+    <figure>
+      <div class="mp-concept-intro">
+        <h3 data-zh="区域之间如何分配配额？">How many Gaussians should each region keep?</h3>
+        <p data-zh="若只保留全局分数最高的高斯，远处区域可能一个也留不下。SplatQ 根据全局 Top-K 的结果初始化各块配额，再进行对数平滑和整数分配，严格保持保留总数。">A global ranking can leave distant regions empty. SplatQ starts with each block’s share of the global top K, applies logarithmic smoothing, and rounds the quotas to preserve the exact total.</p>
+      </div>
+      <a class="mp-concept-image" href="assets/method-visuals/splatq-concept.png" target="_blank" rel="noopener" aria-labelledby="mp-coverage-caption mp-concept-action"><img src="assets/method-visuals/regional-quotas.webp" width="1380" height="1078" loading="lazy" decoding="async" alt=""></a>
+      <figcaption id="mp-coverage-caption" data-zh="示意图中，两种方法保留相同数量的高斯。平滑配额将部分容量分配给较远的区域 C。">In the illustration, smoothing sends part of the same total budget to the distant region C.</figcaption>
+    </figure>
+    <figure>
+      <div class="mp-concept-intro">
+        <h3 data-zh="每个块中保留哪些高斯？">Which Gaussians should a block keep?</h3>
+        <p data-zh="SplatQ 通过代表性像素的 RGB 变化估计不透明度响应。两个高斯的响应可能相互增强或部分抵消。块内二次目标利用这些成对响应，在给定配额下联合选择高斯。">SplatQ measures how opacity affects RGB values at representative pixels. Two Gaussians’ responses can reinforce or partially cancel each other. A quadratic objective uses these pairwise effects to choose a subset under the block quota.</p>
+      </div>
+      <a class="mp-concept-image" href="assets/method-visuals/splatq-concept.png" target="_blank" rel="noopener" aria-labelledby="mp-pair-caption mp-concept-action"><img src="assets/method-visuals/joint-deletion.webp" width="1410" height="1067" loading="lazy" decoding="async" alt=""></a>
+      <figcaption id="mp-pair-caption" data-zh="在这个四高斯示例中，独立排序选择删除 A 和 B，二者的单项得分之和为 2.1。计入两两交互后，删除 A 和 C 的估计代价为 1.9。">In the four-Gaussian example, independent ranking selects A and B for deletion. Their individual scores sum to 2.1. With pairwise effects included, deleting A and C has an estimated cost of 1.9.</figcaption>
+    </figure>
+  </div>
+  <span id="mp-concept-action" class="mp-sr" data-zh="打开原尺寸示意图">Open the full-size conceptual illustration</span>
+</section><div class="visual-region" id="qualitative-comparisons"><section id="visual-comparisons" class="visual-spread"><div class="wrap spread-wrap"><div class="section-label"><i></i><span data-zh="正文定性对比 · 图 1">Main paper · Figure 1</span></div>
+<h2 class="section-title" data-zh="剪枝 90% 后的局部细节">Local detail after 90% pruning</h2>
+<p data-zh="拖动分隔线，对照两种方法在同一视角下的渲染。图中的放大框对应原图上标出的位置。" class="spread-desc">Drag the divider to compare the same view across methods. The insets enlarge the marked regions.</p><article id="figure-1" class="spread-block"><div class="spread-block-heading"><h3 data-zh="图 1(a) · 与基线方法对比" id="figure-1a">Figure 1(a) · Baseline comparison</h3><a class="spread-plate-link" target="_blank" rel="noopener" href="assets/experiment-figures/figure-01.pdf"><span data-zh="完整图版">Full figure</span></a></div>
+<p class="spread-desc" data-zh="PUP、EAGLES、MesonGS 和 SplatQ 均经过两轮剪枝，每轮微调 10,000 步。以真实图像为参考，可在 Train 的放大框中比较机车上方的枝叶。">PUP, EAGLES, MesonGS and SplatQ are compared against ground truth after two pruning rounds, each followed by 10,000 fine-tuning steps. The Train insets show the foliage above the locomotive.</p>
+<div class="paper-wipe" data-comparison-key="baselines"></div><p class="spread-desc spread-source-note" data-zh="项目源文件中的四场景对比图包含图 1(a) 的 Train、Garden 两行，并提供卡车和钢琴房的额外视角。">The four-scene comparison plate in the project source contains the Train and Garden panels of Figure 1(a), plus the truck and piano-room views.</p>
+<noscript><div class="wipe-fallback-sources"><details><summary data-zh="Train · 图 1(a) · 源文件图版">Train · Figure 1(a) · source plate</summary><ul><li><a href="assets/visual-spread/cmp-train-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/cmp-train-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ">SplatQ</span></a></li><li><a href="assets/visual-spread/cmp-train-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP">PUP</span></a></li><li><a href="assets/visual-spread/cmp-train-eagles.webp" target="_blank" rel="noopener"><span data-zh="EAGLES">EAGLES</span></a></li><li><a href="assets/visual-spread/cmp-train-mesongs.webp" target="_blank" rel="noopener"><span data-zh="MesonGS">MesonGS</span></a></li></ul></details><details><summary data-zh="Garden · 图 1(a) · 源文件图版">Garden · Figure 1(a) · source plate</summary><ul><li><a href="assets/visual-spread/cmp-garden-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/cmp-garden-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ">SplatQ</span></a></li><li><a href="assets/visual-spread/cmp-garden-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP">PUP</span></a></li><li><a href="assets/visual-spread/cmp-garden-eagles.webp" target="_blank" rel="noopener"><span data-zh="EAGLES">EAGLES</span></a></li><li><a href="assets/visual-spread/cmp-garden-mesongs.webp" target="_blank" rel="noopener"><span data-zh="MesonGS">MesonGS</span></a></li></ul></details><details><summary data-zh="Truck · 源文件扩展视角">Truck · Extended source plate</summary><ul><li><a href="assets/visual-spread/cmp-truck-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/cmp-truck-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ">SplatQ</span></a></li><li><a href="assets/visual-spread/cmp-truck-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP">PUP</span></a></li><li><a href="assets/visual-spread/cmp-truck-eagles.webp" target="_blank" rel="noopener"><span data-zh="EAGLES">EAGLES</span></a></li><li><a href="assets/visual-spread/cmp-truck-mesongs.webp" target="_blank" rel="noopener"><span data-zh="MesonGS">MesonGS</span></a></li></ul></details><details><summary data-zh="钢琴房 · 源文件扩展视角">Piano room · Extended source plate</summary><ul><li><a href="assets/visual-spread/cmp-piano-room-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/cmp-piano-room-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ">SplatQ</span></a></li><li><a href="assets/visual-spread/cmp-piano-room-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP">PUP</span></a></li><li><a href="assets/visual-spread/cmp-piano-room-eagles.webp" target="_blank" rel="noopener"><span data-zh="EAGLES">EAGLES</span></a></li><li><a href="assets/visual-spread/cmp-piano-room-mesongs.webp" target="_blank" rel="noopener"><span data-zh="MesonGS">MesonGS</span></a></li></ul></details></div></noscript><h3 class="spread-subtitle" data-zh="图 1(b) · 剪枝组件消融" id="figure-1b">Figure 1(b) · Component ablation</h3>
+<p class="spread-desc" data-zh="前三种方案均按单个高斯的分数排序，依次采用全局 Top-K、均匀块配额和经平滑的块配额。第四种使用平滑配额，并通过模拟退火联合选择高斯。每个阶段都可与相同的真实图像比较。">The first three variants rank Gaussians by their individual scores with global Top-K, uniform block quotas or smoothed quotas. The fourth uses the smoothed quotas and selects Gaussians jointly with simulated annealing. Compare each stage against the same reference image.</p>
+<div class="paper-wipe" data-comparison-key="ablations"></div><p data-zh="Train 和 Garden 的配额分配面板均可切换图 1(b) 与四场景源文件中的两种放大圈标注。" class="spread-desc spread-variant-note">Train and Garden include the budget-assignment panels from Figure 1(b) and the alternate inset annotations from the four-scene source plate.</p><noscript><div class="wipe-fallback-sources"><details><summary data-zh="Train · 图 1(b)">Train · Figure 1(b)</summary><ul><li><a href="assets/visual-spread/abl-train-topk.webp" target="_blank" rel="noopener"><span data-zh="全局 Top-K">Global Top-K</span></a></li><li><a href="assets/visual-spread/abl-train-uniform.webp" target="_blank" rel="noopener"><span data-zh="均匀块配额">Uniform block quotas</span></a></li><li><a href="assets/visual-spread/fig1-train-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配 · 图 1(b)">Budget assignment · Fig. 1(b)</span></a></li><li><a href="assets/visual-spread/abl-train-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配 · 源文件标注">Budget assignment · source annotation</span></a></li><li><a href="assets/visual-spread/abl-train-sa.webp" target="_blank" rel="noopener"><span data-zh="二次选择（SA）">Quadratic (SA)</span></a></li><li><a href="assets/visual-spread/abl-train-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li></ul></details><details><summary data-zh="Garden · 图 1(b)">Garden · Figure 1(b)</summary><ul><li><a href="assets/visual-spread/abl-garden-topk.webp" target="_blank" rel="noopener"><span data-zh="全局 Top-K">Global Top-K</span></a></li><li><a href="assets/visual-spread/abl-garden-uniform.webp" target="_blank" rel="noopener"><span data-zh="均匀块配额">Uniform block quotas</span></a></li><li><a href="assets/visual-spread/fig1-garden-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配 · 图 1(b)">Budget assignment · Fig. 1(b)</span></a></li><li><a href="assets/visual-spread/abl-garden-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配 · 源文件标注">Budget assignment · source annotation</span></a></li><li><a href="assets/visual-spread/abl-garden-sa.webp" target="_blank" rel="noopener"><span data-zh="二次选择（SA）">Quadratic (SA)</span></a></li><li><a href="assets/visual-spread/abl-garden-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li></ul></details><details><summary data-zh="Truck · 源文件扩展视角">Truck · Extended source plate</summary><ul><li><a href="assets/visual-spread/abl-truck-topk.webp" target="_blank" rel="noopener"><span data-zh="全局 Top-K">Global Top-K</span></a></li><li><a href="assets/visual-spread/abl-truck-uniform.webp" target="_blank" rel="noopener"><span data-zh="均匀块配额">Uniform block quotas</span></a></li><li><a href="assets/visual-spread/abl-truck-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配">Budget assignment</span></a></li><li><a href="assets/visual-spread/abl-truck-sa.webp" target="_blank" rel="noopener"><span data-zh="二次选择（SA）">Quadratic (SA)</span></a></li><li><a href="assets/visual-spread/abl-truck-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li></ul></details><details><summary data-zh="钢琴房 · 源文件扩展视角">Piano room · Extended source plate</summary><ul><li><a href="assets/visual-spread/abl-piano-room-topk.webp" target="_blank" rel="noopener"><span data-zh="全局 Top-K">Global Top-K</span></a></li><li><a href="assets/visual-spread/abl-piano-room-uniform.webp" target="_blank" rel="noopener"><span data-zh="均匀块配额">Uniform block quotas</span></a></li><li><a href="assets/visual-spread/abl-piano-room-budget.webp" target="_blank" rel="noopener"><span data-zh="配额分配">Budget assignment</span></a></li><li><a href="assets/visual-spread/abl-piano-room-sa.webp" target="_blank" rel="noopener"><span data-zh="二次选择（SA）">Quadratic (SA)</span></a></li><li><a href="assets/visual-spread/abl-piano-room-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li></ul></details></div></noscript></article></div></section></div><section id="results" class="results-section"><div class="wrap"><div class="section-label"><i></i><span data-zh="实验评估">Evaluation</span></div><h2 class="section-title"><span data-zh="实验结果">Experimental results</span></h2><p class="exp-text"><span data-zh="先查看五个基准上的主对比，再阅读消融、压缩与渲染工作量等实验。展开各表可查阅论文报告的逐项数值。">Compare methods across five benchmarks, then inspect ablations, compression, and rendering cost. Each table opens to the values reported in the paper.</span></p><div class="experiment-reader" id="all-experiments"><div class="experiment-toolbar"><h3><span data-zh="跳转至实验">Jump to an experiment</span></h3><button type="button" id="toggle-result-tables"><span data-zh="展开全部数值表">Expand all data tables</span></button></div><nav class="exp-index" aria-label="Experiment topics"><a class="exp-link" data-exp-topic="main-comparisons" href="#main-comparisons"><span data-zh="主对比">Main comparison</span></a><a class="exp-link" data-exp-topic="rendering-workload" href="#rendering-workload"><span data-zh="渲染工作量">Rendering workload</span></a><a class="exp-link" data-exp-topic="component-ablations" href="#component-ablations"><span data-zh="组件消融">Ablations</span></a><a class="exp-link" data-exp-topic="attribute-compression" href="#attribute-compression"><span data-zh="属性压缩">Compression</span></a><a class="exp-link" data-exp-topic="rate-distortion" href="#rate-distortion"><span data-zh="率失真">Rate–distortion</span></a><a class="exp-link" data-exp-topic="pruning-sweeps" href="#pruning-sweeps"><span data-zh="比例与轮数">Ratios &amp; rounds</span></a><a class="exp-link" data-exp-topic="spatial-quality" href="#spatial-quality"><span data-zh="局部质量">Spatial quality</span></a><a class="exp-link" data-exp-topic="zero-refinement" href="#zero-refinement"><span data-zh="零微调">Zero fine-tuning</span></a></nav><div class="experiment-content"><section class="exp-panel" id="main-comparisons" aria-labelledby="title-main-comparisons"><div class="quant-intro" id="fps-analysis"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 1">Table 1</span></p><h3 id="title-main-comparisons"><span data-zh="标准与无原始训练图像的剪枝">Standard and picture-free pruning</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="所有方法均保留原始高斯数量的 10%。使用训练照片时，SplatQ（SA）的宏平均 PSNR 为 28.426 dB，比 MesonGS 高 0.224 dB，比 PUP 高 0.300 dB。SplatQ 的 SSIM、LPIPS 和 FPS 在五个数据集上均领先，Tanks and Temples 的最高 PSNR 由 MesonGS 获得。">All methods retain 10% of the original Gaussians. With training photos, SplatQ (SA) reaches 28.426 dB macro PSNR, 0.224 dB above MesonGS and 0.300 dB above PUP. It leads the pruning methods in SSIM, LPIPS and FPS on all five datasets. MesonGS leads in PSNR on Tanks and Temples.</span></p><p class="exp-text"><span data-zh="无原始训练照片时，以固定预训练模型的渲染图作为微调目标。SplatQ 的宏平均 PSNR、SSIM 和 LPIPS-VGG 分别为 28.250 dB、0.88216 和 0.17936，PSNR 比 MesonGS 高 0.238 dB。下方可切换两种设置，逐一查看各方法的结果。">When the original training photos are unavailable, the fixed pretrained model supplies the fine-tuning targets. SplatQ reaches 28.250 dB, 0.88216 SSIM and 0.17936 LPIPS-VGG, with a 0.238 dB PSNR gain over MesonGS. The controls below switch between both protocols and their full results.</span></p></div></div><div id="table-1"><div id="benchmark-explorer"></div></div></section><section class="exp-panel" id="rendering-workload" aria-labelledby="title-rendering-workload"><div class="quant-intro" id="fps-workload"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 16 · 图 3">Table 16 · Figure 3</span></p><h3 id="title-rendering-workload"><span data-zh="渲染工作量">Rendering workload</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="SplatQ 保留的高斯归一化体积通常较小，在五个数据集上的平均投影覆盖量均最低。与 PUP 相比，Mip-NeRF 360 上的投影覆盖量、候选检查次数、高斯与图块配对数和混合操作数分别降低 19.2%、16.6%、23.4% 和 10.1%。在 Deep Blending 上，PUP 的检查次数和配对数更低；在 Tanks and Temples 上，RAP 的混合操作数更低。">SplatQ generally retains smaller normalized Gaussians and has the lowest projected coverage on all five datasets. Compared with PUP on Mip-NeRF 360, projected coverage drops by 19.2%, candidate checks by 16.6%, Gaussian–tile pairs by 23.4% and blending operations by 10.1%. PUP requires fewer checks and tile pairs on Deep Blending, while RAP performs fewer blends on Tanks and Temples.</span></p></div></div><div class="experiment-tables"><details class="result-table" id="table-16" open="">
+<summary><span data-zh="表 16 · 渲染工作量">Table 16 · Rendering workload</span></summary>
+<p><span data-zh="覆盖数为每个像素在遮挡前获得有效投影支持的高斯数。提前终止比例（ET）为所节省的候选检查占比。检查数统计每个像素检查的候选，包括混合中跳过的候选和触发终止的候选。">Coverage counts Gaussian supports per pixel before occlusion. Early termination (ET) measures the percentage of candidate checks saved. Checks counts inspected candidates per pixel, including skipped candidates and the candidate that triggers termination.</span></p>
+<p><span data-zh="配对数以百万个高斯–图块对计。活跃率为至少执行一次颜色累积的投影高斯占比。混合数为每个像素实际执行的颜色累积次数。先在场景内对测试视角等权平均，再在基准内对场景等权平均。工作量最低和次低值分别加粗和加下划线，并列值一并标记。">Pairs counts Gaussian–tile pairs in millions. Active is the percentage of projected Gaussians with at least one executed color accumulation. Blends counts executed accumulations per pixel. Averages give equal weight to test views within each scene, then to scenes within each benchmark. Bold and underlining mark the lowest and second-lowest workload values, including ties.</span></p>
+<details class="result-dataset" open=""><summary>Mip-NeRF 360</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-16-dataset-1"><table>
+<caption id="table-16-dataset-1"><span data-zh="Mip-NeRF 360 · 渲染工作量">Mip-NeRF 360 · Rendering workload</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="覆盖数/像素 ↓">Coverage / pixel ↓</span></th><th scope="col"><span data-zh="提前终止（%）">ET (%)</span></th><th scope="col"><span data-zh="检查数/像素 ↓">Checks / pixel ↓</span></th><th scope="col"><span data-zh="配对数（百万）↓">Pairs (millions) ↓</span></th><th scope="col"><span data-zh="活跃率（%）">Active (%)</span></th><th scope="col"><span data-zh="混合数/像素 ↓">Blends / pixel ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>44.88</strong></td><td>18.44</td><td><strong>315.93</strong></td><td><strong>2.581</strong></td><td>88.63</td><td><strong>34.36</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>55.57</u></td><td>25.30</td><td><u>378.93</u></td><td><u>3.368</u></td><td>82.70</td><td><u>38.21</u></td></tr>
+<tr><th scope="row">RAP</th><td>67.79</td><td>33.65</td><td>395.58</td><td>3.967</td><td>82.53</td><td>39.08</td></tr>
+<tr><th scope="row">REFINE</th><td>69.13</td><td>33.82</td><td>402.87</td><td>4.056</td><td>81.39</td><td>39.84</td></tr>
+<tr><th scope="row">C3DGS</th><td>69.04</td><td>30.43</td><td>469.11</td><td>4.475</td><td>83.98</td><td>42.56</td></tr>
+<tr><th scope="row">CoreSet</th><td>65.05</td><td>30.29</td><td>436.14</td><td>4.157</td><td>83.69</td><td>40.21</td></tr>
+<tr><th scope="row">EAGLES</th><td>68.26</td><td>29.50</td><td>517.93</td><td>4.861</td><td>83.27</td><td>42.63</td></tr>
+<tr><th scope="row">LightGS</th><td>95.54</td><td>33.58</td><td>593.98</td><td>5.923</td><td>82.26</td><td>55.12</td></tr>
+<tr><th scope="row">MesonGS</th><td>69.39</td><td>29.86</td><td>511.07</td><td>4.820</td><td>83.67</td><td>43.00</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>86.67</td><td>32.41</td><td>820.68</td><td>7.954</td><td>75.96</td><td>49.52</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Deep Blending</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-16-dataset-2"><table>
+<caption id="table-16-dataset-2"><span data-zh="Deep Blending · 渲染工作量">Deep Blending · Rendering workload</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="覆盖数/像素 ↓">Coverage / pixel ↓</span></th><th scope="col"><span data-zh="提前终止（%）">ET (%)</span></th><th scope="col"><span data-zh="检查数/像素 ↓">Checks / pixel ↓</span></th><th scope="col"><span data-zh="配对数（百万）↓">Pairs (millions) ↓</span></th><th scope="col"><span data-zh="活跃率（%）">Active (%)</span></th><th scope="col"><span data-zh="混合数/像素 ↓">Blends / pixel ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>46.27</strong></td><td>11.95</td><td><u>339.51</u></td><td><u>1.692</u></td><td>95.03</td><td><strong>38.30</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>49.80</u></td><td>13.26</td><td><strong>329.41</strong></td><td><strong>1.672</strong></td><td>94.83</td><td><u>39.57</u></td></tr>
+<tr><th scope="row">RAP</th><td>70.15</td><td>27.23</td><td>402.71</td><td>2.426</td><td>93.29</td><td>44.22</td></tr>
+<tr><th scope="row">REFINE</th><td>74.63</td><td>28.40</td><td>424.17</td><td>2.593</td><td>91.96</td><td>45.83</td></tr>
+<tr><th scope="row">C3DGS</th><td>69.24</td><td>20.81</td><td>451.11</td><td>2.505</td><td>92.96</td><td>48.36</td></tr>
+<tr><th scope="row">CoreSet</th><td>67.01</td><td>21.99</td><td>450.77</td><td>2.533</td><td>92.00</td><td>46.57</td></tr>
+<tr><th scope="row">EAGLES</th><td>63.02</td><td>17.73</td><td>444.47</td><td>2.379</td><td>92.83</td><td>46.38</td></tr>
+<tr><th scope="row">LightGS</th><td>101.20</td><td>20.56</td><td>639.04</td><td>3.516</td><td>91.48</td><td>74.23</td></tr>
+<tr><th scope="row">MesonGS</th><td>66.76</td><td>19.06</td><td>454.64</td><td>2.473</td><td>92.99</td><td>47.75</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>94.09</td><td>25.16</td><td>879.78</td><td>5.138</td><td>87.78</td><td>60.60</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Tanks and Temples</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-16-dataset-3"><table>
+<caption id="table-16-dataset-3"><span data-zh="Tanks and Temples · 渲染工作量">Tanks and Temples · Rendering workload</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="覆盖数/像素 ↓">Coverage / pixel ↓</span></th><th scope="col"><span data-zh="提前终止（%）">ET (%)</span></th><th scope="col"><span data-zh="检查数/像素 ↓">Checks / pixel ↓</span></th><th scope="col"><span data-zh="配对数（百万）↓">Pairs (millions) ↓</span></th><th scope="col"><span data-zh="活跃率（%）">Active (%)</span></th><th scope="col"><span data-zh="混合数/像素 ↓">Blends / pixel ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>68.02</strong></td><td>27.31</td><td><strong>485.90</strong></td><td><strong>1.423</strong></td><td>75.75</td><td><u>48.82</u></td></tr>
+<tr><th scope="row">PUP</th><td><u>78.11</u></td><td>35.21</td><td><u>502.51</u></td><td><u>1.664</u></td><td>63.35</td><td>49.03</td></tr>
+<tr><th scope="row">RAP</th><td>90.09</td><td>40.97</td><td>516.02</td><td>1.857</td><td>67.50</td><td><strong>48.64</strong></td></tr>
+<tr><th scope="row">REFINE</th><td>94.55</td><td>40.76</td><td>558.38</td><td>2.013</td><td>57.56</td><td>52.03</td></tr>
+<tr><th scope="row">C3DGS</th><td>94.82</td><td>36.05</td><td>641.45</td><td>2.137</td><td>67.68</td><td>55.97</td></tr>
+<tr><th scope="row">CoreSet</th><td>88.92</td><td>35.00</td><td>611.96</td><td>2.011</td><td>72.26</td><td>53.41</td></tr>
+<tr><th scope="row">EAGLES</th><td>91.21</td><td>35.12</td><td>653.72</td><td>2.144</td><td>68.77</td><td>55.10</td></tr>
+<tr><th scope="row">LightGS</th><td>129.28</td><td>40.19</td><td>718.03</td><td>2.549</td><td>68.82</td><td>70.98</td></tr>
+<tr><th scope="row">MesonGS</th><td>93.30</td><td>35.64</td><td>652.65</td><td>2.158</td><td>68.94</td><td>55.60</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>123.38</td><td>41.58</td><td>1165.29</td><td>4.221</td><td>62.58</td><td>64.50</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>NeRF Synthetic</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-16-dataset-4"><table>
+<caption id="table-16-dataset-4"><span data-zh="NeRF Synthetic · 渲染工作量">NeRF Synthetic · Rendering workload</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="覆盖数/像素 ↓">Coverage / pixel ↓</span></th><th scope="col"><span data-zh="提前终止（%）">ET (%)</span></th><th scope="col"><span data-zh="检查数/像素 ↓">Checks / pixel ↓</span></th><th scope="col"><span data-zh="配对数（百万）↓">Pairs (millions) ↓</span></th><th scope="col"><span data-zh="活跃率（%）">Active (%)</span></th><th scope="col"><span data-zh="混合数/像素 ↓">Blends / pixel ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>11.12</strong></td><td>10.83</td><td><strong>106.62</strong></td><td><strong>0.297</strong></td><td>96.80</td><td><strong>9.37</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>17.23</u></td><td>23.36</td><td><u>119.99</u></td><td><u>0.399</u></td><td>93.49</td><td><u>11.22</u></td></tr>
+<tr><th scope="row">RAP</th><td>24.92</td><td>33.28</td><td>121.81</td><td>0.455</td><td>89.52</td><td>11.63</td></tr>
+<tr><th scope="row">REFINE</th><td>42.36</td><td>43.42</td><td>145.48</td><td>0.717</td><td>87.36</td><td>12.89</td></tr>
+<tr><th scope="row">C3DGS</th><td>23.23</td><td>30.21</td><td>136.20</td><td>0.489</td><td>92.96</td><td>12.44</td></tr>
+<tr><th scope="row">CoreSet</th><td>24.15</td><td>28.06</td><td>136.62</td><td>0.489</td><td>95.66</td><td>12.76</td></tr>
+<tr><th scope="row">EAGLES</th><td>19.61</td><td>24.13</td><td>140.84</td><td>0.460</td><td>94.66</td><td>11.99</td></tr>
+<tr><th scope="row">LightGS</th><td>45.79</td><td>38.25</td><td>193.48</td><td>0.820</td><td>91.75</td><td>17.20</td></tr>
+<tr><th scope="row">MesonGS</th><td>21.02</td><td>26.52</td><td>141.25</td><td>0.479</td><td>94.18</td><td>12.23</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>65.72</td><td>37.40</td><td>508.84</td><td>2.069</td><td>73.24</td><td>18.79</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Ref-NeRF</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-16-dataset-5"><table>
+<caption id="table-16-dataset-5"><span data-zh="Ref-NeRF · 渲染工作量">Ref-NeRF · Rendering workload</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="覆盖数/像素 ↓">Coverage / pixel ↓</span></th><th scope="col"><span data-zh="提前终止（%）">ET (%)</span></th><th scope="col"><span data-zh="检查数/像素 ↓">Checks / pixel ↓</span></th><th scope="col"><span data-zh="配对数（百万）↓">Pairs (millions) ↓</span></th><th scope="col"><span data-zh="活跃率（%）">Active (%)</span></th><th scope="col"><span data-zh="混合数/像素 ↓">Blends / pixel ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>30.99</strong></td><td>24.60</td><td><strong>169.18</strong></td><td><strong>0.614</strong></td><td>88.20</td><td><strong>17.08</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>38.60</u></td><td>31.91</td><td><u>180.64</u></td><td><u>0.734</u></td><td>85.07</td><td>18.33</td></tr>
+<tr><th scope="row">RAP</th><td>53.85</td><td>45.96</td><td>192.34</td><td>0.908</td><td>77.44</td><td><u>17.65</u></td></tr>
+<tr><th scope="row">REFINE</th><td>77.25</td><td>55.38</td><td>206.25</td><td>1.169</td><td>71.62</td><td>19.71</td></tr>
+<tr><th scope="row">C3DGS</th><td>46.39</td><td>35.90</td><td>202.67</td><td>0.877</td><td>85.54</td><td>19.43</td></tr>
+<tr><th scope="row">CoreSet</th><td>42.65</td><td>29.41</td><td>214.14</td><td>0.791</td><td>95.80</td><td>20.83</td></tr>
+<tr><th scope="row">EAGLES</th><td><u>38.60</u></td><td>30.21</td><td>202.04</td><td>0.805</td><td>87.52</td><td>18.44</td></tr>
+<tr><th scope="row">LightGS</th><td>86.32</td><td>49.07</td><td>273.14</td><td>1.384</td><td>79.57</td><td>24.23</td></tr>
+<tr><th scope="row">MesonGS</th><td>43.56</td><td>33.80</td><td>206.83</td><td>0.869</td><td>85.71</td><td>19.03</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>99.61</td><td>47.76</td><td>551.87</td><td>2.697</td><td>67.34</td><td>28.02</td></tr>
+</tbody>
+</table></div></details>
+</details></div><div class="figure-grid figure-single"><figure class="figure-card" id="figure-3">
+<h4 data-zh="图 3 · 五个基准上的高斯体积分布">Figure 3 · Gaussian volume across five benchmarks</h4>
+<a class="figure-preview" href="assets/experiment-figures/figure-03.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-03-preview.webp" loading="lazy" decoding="async" width="930" height="189" alt="Figure 3 · Gaussian volume across five benchmarks">
+</a>
+<figcaption>
+<p data-zh="在相同累积分位上，位置越靠左的曲线对应越小的归一化高斯体积。同一子图中的所有方法采用一致的场景汇总方式。">At a fixed cumulative fraction, a curve farther left corresponds to smaller normalized Gaussian volumes. Each panel uses the same scene-level aggregation for all methods.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-03.png" target="_blank" rel="noopener" data-zh="查看完整大图 · PNG">Open full figure · PNG</a>
+</figcaption>
+</figure></div></section><section class="exp-panel" id="component-ablations" aria-labelledby="title-component-ablations"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 2、8–10">Tables 2, 8–10</span></p><h3 id="title-component-ablations"><span data-zh="配额、交互项与求解器分别带来多少提升？">What changes when each component is added?</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="在对角分数和相同总预算下，全局 Top-K、各块使用相同保留比例与平滑配额的宏平均 PSNR 分别为 27.978、27.858 和 28.060 dB。加入块内交互项后，平滑配额搭配贪心、模拟退火和相干伊辛机求解分别达到 28.374、28.426 和 28.488 dB。将贪心求解的配额换回均匀配额，结果为 28.224 dB。">Using diagonal scores and a fixed total budget, global Top-K reaches 27.978 dB, using the same retention fraction in every block gives 27.858 dB, and smoothed quotas give 28.060 dB. With smoothed quotas and pairwise terms, greedy selection reaches 28.374 dB, simulated annealing 28.426 dB, and the coherent Ising machine 28.488 dB. Greedy selection with uniform quotas reaches 28.224 dB.</span></p><p class="exp-text"><span data-zh="每种配置均使用种子 0–4 独立运行五次完整剪枝与微调流程，分别报告均值和标准差。">The mean and standard deviation cover five full pruning-and-refinement runs per variant, with seeds 0–4.</span></p></div></div><div class="experiment-tables"><details class="result-table" id="table-2" open="">
+<summary><span class="table-number" data-zh="表 2">Table 2</span> <span data-zh="剪枝组件与求解器消融">Component and solver ablations</span></summary>
+<p class="table-note"><span data-zh="剪枝比例为 90%。宏平均对五个基准等权计算。粗体标出 SplatQ 的默认配置。">90% pruning. Each macro score weights the five benchmarks equally. Bold marks the default SplatQ variant.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-2-1" tabindex="0"><table><caption id="cap-2-1"><span data-zh="表 2 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 2 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="配置">Variant</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="全局 Top-k">Global top-k</span></th><td>26.68</td><td>0.7787</td><td>0.2640</td><td>29.09</td><td>0.8944</td><td>0.2649</td><td>22.72</td><td>0.8034</td><td>0.2469</td></tr>
+<tr><th scope="row"><span data-zh="+ 均匀分块配额">+ Uniform block quotas</span></th><td>26.52</td><td>0.7755</td><td>0.2685</td><td>28.98</td><td>0.8930</td><td>0.2668</td><td>22.64</td><td>0.8004</td><td>0.2505</td></tr>
+<tr><th scope="row"><span data-zh="+ 平滑配额分配">+ Budget assignment</span></th><td>26.74</td><td>0.7889</td><td>0.2626</td><td>29.15</td><td>0.8958</td><td>0.2638</td><td>22.81</td><td>0.8050</td><td>0.2455</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与贪心求解">+ Quadratic, greedy</span></th><td>27.03</td><td>0.7928</td><td>0.2552</td><td>29.42</td><td>0.9020</td><td>0.2568</td><td>23.15</td><td>0.8135</td><td>0.2357</td></tr>
+<tr><th scope="row"><span data-zh="二次目标与均匀配额">Quadratic, uniform quotas</span></th><td>26.79</td><td>0.7811</td><td>0.2602</td><td>29.36</td><td>0.8985</td><td>0.2585</td><td>23.07</td><td>0.8093</td><td>0.2424</td></tr>
+<tr><th scope="row"><strong><span data-zh="+ 二次目标与模拟退火（SA）">+ Quadratic, SA</span></strong></th><td>27.07</td><td>0.7932</td><td>0.2547</td><td>29.47</td><td>0.9027</td><td>0.2562</td><td>23.21</td><td>0.8160</td><td>0.2322</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与相干伊辛机（CIM）">+ Quadratic, CIM</span></th><td>27.14</td><td>0.7960</td><td>0.2507</td><td>29.54</td><td>0.9041</td><td>0.2532</td><td>23.21</td><td>0.8173</td><td>0.2296</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-2-2" tabindex="0"><table><caption id="cap-2-2"><span data-zh="表 2 · NeRF Synthetic、Ref-NeRF、宏平均">Table 2 · NeRF Synthetic, Ref-NeRF, Macro average</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="配置">Variant</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th><th scope="colgroup" colspan="3"><span data-zh="宏平均">Macro average</span></th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="全局 Top-k">Global top-k</span></th><td>31.85</td><td>0.9568</td><td>0.0503</td><td>29.55</td><td>0.9407</td><td>0.0972</td><td>27.978</td><td>0.87480</td><td>0.18466</td></tr>
+<tr><th scope="row"><span data-zh="+ 均匀分块配额">+ Uniform block quotas</span></th><td>31.72</td><td>0.9557</td><td>0.0520</td><td>29.43</td><td>0.9396</td><td>0.0993</td><td>27.858</td><td>0.87284</td><td>0.18742</td></tr>
+<tr><th scope="row"><span data-zh="+ 平滑配额分配">+ Budget assignment</span></th><td>31.96</td><td>0.9575</td><td>0.0496</td><td>29.64</td><td>0.9415</td><td>0.0961</td><td>28.060</td><td>0.87774</td><td>0.18352</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与贪心求解">+ Quadratic, greedy</span></th><td>32.31</td><td>0.9618</td><td>0.0427</td><td>29.96</td><td>0.9449</td><td>0.0906</td><td>28.374</td><td>0.88300</td><td>0.17620</td></tr>
+<tr><th scope="row"><span data-zh="二次目标与均匀配额">Quadratic, uniform quotas</span></th><td>32.14</td><td>0.9596</td><td>0.0452</td><td>29.76</td><td>0.9431</td><td>0.0924</td><td>28.224</td><td>0.87832</td><td>0.17974</td></tr>
+<tr><th scope="row"><strong><span data-zh="+ 二次目标与模拟退火（SA）">+ Quadratic, SA</span></strong></th><td>32.37</td><td>0.9623</td><td>0.0424</td><td>30.01</td><td>0.9453</td><td>0.0897</td><td>28.426</td><td>0.88390</td><td>0.17504</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与相干伊辛机（CIM）">+ Quadratic, CIM</span></th><td>32.48</td><td>0.9635</td><td>0.0409</td><td>30.07</td><td>0.9456</td><td>0.0887</td><td>28.488</td><td>0.88530</td><td>0.17262</td></tr>
+</tbody>
+</table></div>
+</details><details class="result-table" id="table-8">
+<summary><span class="table-number" data-zh="表 8">Table 8</span> <span data-zh="五次完整实验的均值与标准差">Variation across five complete runs</span></summary>
+<p class="table-note"><span data-zh="各数据集单元格报告 90% 剪枝下五次完整剪枝与微调实验的均值 ± 标准差。宏平均为五个基准的等权均值。粗体标出 SplatQ 的默认配置。">Each dataset cell reports the mean ± standard deviation over five runs of pruning and fine-tuning at 90% pruning. Macro columns give the equal-weight mean across benchmarks. Bold marks the default SplatQ variant.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-8-1" tabindex="0"><table><caption id="cap-8-1"><span data-zh="表 8 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 8 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="配置">Variant</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="全局 Top-k">Global top-k</span></th><td>26.68 ± 4.1e-3</td><td>0.7787 ± 2.50e-5</td><td>0.2640 ± 7.40e-5</td><td>29.09 ± 1.31e-2</td><td>0.8944 ± 5.85e-5</td><td>0.2649 ± 7.42e-5</td><td>22.72 ± 7.6e-3</td><td>0.8034 ± 8.67e-5</td><td>0.2469 ± 1.158e-4</td></tr>
+<tr><th scope="row"><span data-zh="+ 均匀分块配额">+ Uniform block quotas</span></th><td>26.52 ± 5.5e-3</td><td>0.7755 ± 2.75e-5</td><td>0.2685 ± 8.31e-5</td><td>28.98 ± 1.42e-2</td><td>0.8930 ± 5.37e-5</td><td>0.2668 ± 8.32e-5</td><td>22.64 ± 8.1e-3</td><td>0.8004 ± 9.12e-5</td><td>0.2505 ± 1.269e-4</td></tr>
+<tr><th scope="row"><span data-zh="+ 平滑配额分配">+ Budget assignment</span></th><td>26.74 ± 4.8e-3</td><td>0.7889 ± 2.79e-5</td><td>0.2626 ± 8.07e-5</td><td>29.15 ± 1.35e-2</td><td>0.8958 ± 5.87e-5</td><td>0.2638 ± 7.92e-5</td><td>22.81 ± 8.3e-3</td><td>0.8050 ± 9.03e-5</td><td>0.2455 ± 1.240e-4</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与贪心求解">+ Quadratic, greedy</span></th><td>27.03 ± 5.2e-3</td><td>0.7928 ± 2.82e-5</td><td>0.2552 ± 8.27e-5</td><td>29.42 ± 1.38e-2</td><td>0.9020 ± 5.26e-5</td><td>0.2568 ± 7.05e-5</td><td>23.15 ± 7.5e-3</td><td>0.8135 ± 8.77e-5</td><td>0.2357 ± 1.141e-4</td></tr>
+<tr><th scope="row"><span data-zh="二次目标与均匀配额">Quadratic, uniform quotas</span></th><td>26.79 ± 4.7e-3</td><td>0.7811 ± 2.65e-5</td><td>0.2602 ± 8.01e-5</td><td>29.36 ± 1.53e-2</td><td>0.8985 ± 5.65e-5</td><td>0.2585 ± 7.81e-5</td><td>23.07 ± 8.6e-3</td><td>0.8093 ± 8.45e-5</td><td>0.2424 ± 1.374e-4</td></tr>
+<tr><th scope="row"><strong><span data-zh="+ 二次目标与模拟退火（SA）">+ Quadratic, SA</span></strong></th><td>27.07 ± 4.4e-3</td><td>0.7932 ± 2.56e-5</td><td>0.2547 ± 7.90e-5</td><td>29.47 ± 1.37e-2</td><td>0.9027 ± 5.34e-5</td><td>0.2562 ± 7.08e-5</td><td>23.21 ± 7.3e-3</td><td>0.8160 ± 8.41e-5</td><td>0.2322 ± 1.393e-4</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与相干伊辛机（CIM）">+ Quadratic, CIM</span></th><td>27.14 ± 2.0e-3</td><td>0.7960 ± 1.12e-4</td><td>0.2507 ± 9.12e-5</td><td>29.54 ± 1.24e-2</td><td>0.9041 ± 1.22e-4</td><td>0.2532 ± 1.20e-4</td><td>23.21 ± 1.27e-2</td><td>0.8173 ± 3.5e-5</td><td>0.2296 ± 1.25e-4</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-8-2" tabindex="0"><table><caption id="cap-8-2"><span data-zh="表 8 · NeRF Synthetic、Ref-NeRF、宏平均">Table 8 · NeRF Synthetic, Ref-NeRF, Macro average</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="配置">Variant</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th><th scope="colgroup" colspan="3"><span data-zh="宏平均">Macro average</span></th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="全局 Top-k">Global top-k</span></th><td>31.85 ± 9.9e-3</td><td>0.9568 ± 1.43e-5</td><td>0.0503 ± 6.86e-5</td><td>29.55 ± 8.7e-3</td><td>0.9407 ± 4.31e-5</td><td>0.0972 ± 5.88e-5</td><td>27.978</td><td>0.87480</td><td>0.18466</td></tr>
+<tr><th scope="row"><span data-zh="+ 均匀分块配额">+ Uniform block quotas</span></th><td>31.72 ± 8.5e-3</td><td>0.9557 ± 1.48e-5</td><td>0.0520 ± 7.12e-5</td><td>29.43 ± 7.8e-3</td><td>0.9396 ± 3.77e-5</td><td>0.0993 ± 6.60e-5</td><td>27.858</td><td>0.87284</td><td>0.18742</td></tr>
+<tr><th scope="row"><span data-zh="+ 平滑配额分配">+ Budget assignment</span></th><td>31.96 ± 8.9e-3</td><td>0.9575 ± 1.29e-5</td><td>0.0496 ± 7.51e-5</td><td>29.64 ± 9.0e-3</td><td>0.9415 ± 3.97e-5</td><td>0.0961 ± 6.79e-5</td><td>28.060</td><td>0.87774</td><td>0.18352</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与贪心求解">+ Quadratic, greedy</span></th><td>32.31 ± 9.1e-3</td><td>0.9618 ± 1.45e-5</td><td>0.0427 ± 6.62e-5</td><td>29.96 ± 9.4e-3</td><td>0.9449 ± 3.73e-5</td><td>0.0906 ± 7.08e-5</td><td>28.374</td><td>0.88300</td><td>0.17620</td></tr>
+<tr><th scope="row"><span data-zh="二次目标与均匀配额">Quadratic, uniform quotas</span></th><td>32.14 ± 9.1e-3</td><td>0.9596 ± 1.40e-5</td><td>0.0452 ± 6.97e-5</td><td>29.76 ± 8.9e-3</td><td>0.9431 ± 4.22e-5</td><td>0.0924 ± 6.95e-5</td><td>28.224</td><td>0.87832</td><td>0.17974</td></tr>
+<tr><th scope="row"><strong><span data-zh="+ 二次目标与模拟退火（SA）">+ Quadratic, SA</span></strong></th><td>32.37 ± 8.3e-3</td><td>0.9623 ± 1.44e-5</td><td>0.0424 ± 7.42e-5</td><td>30.01 ± 8.7e-3</td><td>0.9453 ± 4.13e-5</td><td>0.0897 ± 6.30e-5</td><td>28.426</td><td>0.88390</td><td>0.17504</td></tr>
+<tr><th scope="row"><span data-zh="+ 二次目标与相干伊辛机（CIM）">+ Quadratic, CIM</span></th><td>32.48 ± 7.0e-3</td><td>0.9635 ± 3.2e-5</td><td>0.0409 ± 6.5e-5</td><td>30.07 ± 3.6e-3</td><td>0.9456 ± 3.3e-5</td><td>0.0887 ± 1.27e-4</td><td>28.488</td><td>0.88530</td><td>0.17262</td></tr>
+</tbody>
+</table></div>
+</details></div><h4 class="exp-subheading"><span data-zh="分块策略的重建质量与预处理开销">Partition quality and preprocessing cost</span></h4><p class="exp-text"><span data-zh="七种分块方法采用相同的保留比例，每块最多包含 512 个高斯。默认与完整协方差分块的宏平均 PSNR 分别为 28.43 和 28.41 dB。在 Mip-NeRF 360 上，两者平均每场景的构图与分块时间分别为 0.86 和 155.36 秒，首轮响应计算分别用时 16.74 和 17.64 分钟。">Seven partitioners use the same retention schedule and a 512-Gaussian block limit. Default and full-covariance partitions reach 28.43 and 28.41 dB macro PSNR. On Mip-NeRF 360, graph construction and partitioning take 0.86 and 155.36 seconds per scene, and first-round response computation takes 16.74 and 17.64 minutes.</span></p><div class="experiment-tables"><details class="result-table" id="table-9">
+<summary><span class="table-number" data-zh="表 9">Table 9</span> <span data-zh="不同分块方法的重建质量">Reconstruction quality by partitioning method</span></summary>
+<p class="table-note"><span data-zh="两轮剪枝后保留 10% 的高斯，每轮微调 10,000 步。所有分块方法均使用不透明度响应 Gram 矩阵。粗体为当前显示精度下的最优值，包含并列。">Two rounds reduce the Gaussian count to 10%, with 10,000 fine-tuning iterations per round. All partitioners use the opacity-response Gram matrix. Bold marks the best displayed value, including ties.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-9-1" tabindex="0"><table><caption id="cap-9-1"><span data-zh="表 9 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 9 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="分块方法">Partitioner</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="SplatQ 默认分块">Default (SplatQ)</span></th><td>0.7932</td><td><strong>27.07</strong></td><td><strong>0.2547</strong></td><td><strong>0.9027</strong></td><td><strong>29.47</strong></td><td><strong>0.2562</strong></td><td><strong>0.8160</strong></td><td><strong>23.21</strong></td><td><strong>0.2322</strong></td></tr>
+<tr><th scope="row"><span data-zh="随机分块">Random</span></th><td>0.7881</td><td>26.49</td><td>0.2565</td><td>0.9013</td><td>29.24</td><td>0.2565</td><td>0.8095</td><td>22.86</td><td>0.2362</td></tr>
+<tr><th scope="row"><span data-zh="Morton 顺序">Morton</span></th><td>0.7928</td><td>27.05</td><td>0.2551</td><td>0.9026</td><td>29.45</td><td>0.2565</td><td>0.8145</td><td>23.13</td><td>0.2345</td></tr>
+<tr><th scope="row"><span data-zh="旋转感知">Rotation-aware</span></th><td>0.7928</td><td>27.03</td><td>0.2549</td><td>0.9025</td><td>29.40</td><td>0.2565</td><td>0.8145</td><td>23.15</td><td>0.2352</td></tr>
+<tr><th scope="row"><span data-zh="完整协方差">Full covariance</span></th><td>0.7927</td><td>27.05</td><td>0.2552</td><td><strong>0.9027</strong></td><td>29.46</td><td>0.2563</td><td>0.8145</td><td>23.19</td><td>0.2352</td></tr>
+<tr><th scope="row"><span data-zh="共享射线">Shared ray</span></th><td><strong>0.7935</strong></td><td>27.06</td><td>0.2548</td><td>0.9024</td><td>29.44</td><td>0.2570</td><td>0.8137</td><td>23.13</td><td>0.2358</td></tr>
+<tr><th scope="row"><span data-zh="屏幕网格">Screen tile</span></th><td>0.7927</td><td>27.05</td><td>0.2559</td><td>0.9026</td><td>29.45</td><td>0.2564</td><td>0.8145</td><td>23.15</td><td>0.2348</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-9-2" tabindex="0"><table><caption id="cap-9-2"><span data-zh="表 9 · NeRF Synthetic、Ref-NeRF、宏平均">Table 9 · NeRF Synthetic, Ref-NeRF, Macro average</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="分块方法">Partitioner</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th><th scope="colgroup" colspan="3"><span data-zh="宏平均">Macro average</span></th></tr>
+<tr><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th><th scope="col">SSIM ↑</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="SplatQ 默认分块">Default (SplatQ)</span></th><td><strong>0.9623</strong></td><td><strong>32.37</strong></td><td>0.0424</td><td><strong>0.9453</strong></td><td><strong>30.01</strong></td><td><strong>0.0897</strong></td><td><strong>0.8839</strong></td><td><strong>28.43</strong></td><td><strong>0.1750</strong></td></tr>
+<tr><th scope="row"><span data-zh="随机分块">Random</span></th><td>0.9621</td><td>32.24</td><td>0.0428</td><td>0.9449</td><td>30.00</td><td>0.0901</td><td>0.8812</td><td>28.17</td><td>0.1764</td></tr>
+<tr><th scope="row"><span data-zh="Morton 顺序">Morton</span></th><td>0.9619</td><td>32.30</td><td>0.0427</td><td>0.9450</td><td>29.98</td><td>0.0900</td><td>0.8834</td><td>28.38</td><td>0.1758</td></tr>
+<tr><th scope="row"><span data-zh="旋转感知">Rotation-aware</span></th><td><strong>0.9623</strong></td><td>32.36</td><td>0.0429</td><td><strong>0.9453</strong></td><td><strong>30.01</strong></td><td><strong>0.0897</strong></td><td>0.8835</td><td>28.39</td><td>0.1758</td></tr>
+<tr><th scope="row"><span data-zh="完整协方差">Full covariance</span></th><td>0.9622</td><td>32.34</td><td>0.0424</td><td>0.9452</td><td>30.00</td><td><strong>0.0897</strong></td><td>0.8835</td><td>28.41</td><td>0.1758</td></tr>
+<tr><th scope="row"><span data-zh="共享射线">Shared ray</span></th><td>0.9620</td><td>32.32</td><td>0.0426</td><td>0.9450</td><td>29.98</td><td>0.0899</td><td>0.8833</td><td>28.39</td><td>0.1760</td></tr>
+<tr><th scope="row"><span data-zh="屏幕网格">Screen tile</span></th><td><strong>0.9623</strong></td><td>32.35</td><td><strong>0.0420</strong></td><td>0.9451</td><td>29.99</td><td><strong>0.0897</strong></td><td>0.8834</td><td>28.40</td><td>0.1758</td></tr>
+</tbody>
+</table></div>
+</details><details class="result-table" id="table-10">
+<summary><span class="table-number" data-zh="表 10">Table 10</span> <span data-zh="不同分块方法的预处理时间">Preprocessing time by partitioning method</span></summary>
+<p class="table-note"><span data-zh="各基准内按场景平均计时。构图与分块耗时以秒计，第一轮不透明度响应 Gram 矩阵计算耗时以分钟计。">Times are averaged per scene within each benchmark. Graph construction and partitioning are measured in seconds. The first-round opacity-response Gram matrix computation is measured in minutes.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-10-1" tabindex="0"><table><caption id="cap-10-1"><span data-zh="表 10 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 10 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="分块方法">Partitioner</span></th><th scope="colgroup" colspan="2">Mip-NeRF 360</th><th scope="colgroup" colspan="2">Deep Blending</th><th scope="colgroup" colspan="2">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="构图与分块（秒）">Graph + partition (s)</span></th><th scope="col"><span data-zh="响应矩阵计算（分钟）">Response matrix (min)</span></th><th scope="col"><span data-zh="构图与分块（秒）">Graph + partition (s)</span></th><th scope="col"><span data-zh="响应矩阵计算（分钟）">Response matrix (min)</span></th><th scope="col"><span data-zh="构图与分块（秒）">Graph + partition (s)</span></th><th scope="col"><span data-zh="响应矩阵计算（分钟）">Response matrix (min)</span></th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="SplatQ 默认分块">Default (SplatQ)</span></th><td>0.86</td><td>16.74</td><td>0.80</td><td>20.61</td><td>0.66</td><td>57.60</td></tr>
+<tr><th scope="row"><span data-zh="随机分块">Random</span></th><td>0.22</td><td>92.09</td><td>0.21</td><td>160.68</td><td>0.21</td><td>250.78</td></tr>
+<tr><th scope="row"><span data-zh="Morton 顺序">Morton</span></th><td>0.31</td><td>16.47</td><td>0.29</td><td>18.97</td><td>0.27</td><td>50.43</td></tr>
+<tr><th scope="row"><span data-zh="旋转感知">Rotation-aware</span></th><td>0.98</td><td>20.69</td><td>0.87</td><td>24.24</td><td>0.78</td><td>73.74</td></tr>
+<tr><th scope="row"><span data-zh="完整协方差">Full covariance</span></th><td>155.36</td><td>17.64</td><td>135.72</td><td>20.75</td><td>83.25</td><td>57.07</td></tr>
+<tr><th scope="row"><span data-zh="共享射线">Shared ray</span></th><td>149.18</td><td>21.44</td><td>269.64</td><td>20.90</td><td>295.11</td><td>62.27</td></tr>
+<tr><th scope="row"><span data-zh="屏幕网格">Screen tile</span></th><td>258.64</td><td>23.18</td><td>1819.88</td><td>21.70</td><td>3703.23</td><td>66.21</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-10-2" tabindex="0"><table><caption id="cap-10-2"><span data-zh="表 10 · NeRF Synthetic、Ref-NeRF">Table 10 · NeRF Synthetic, Ref-NeRF</span></caption>
+<colgroup span="1"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="分块方法">Partitioner</span></th><th scope="colgroup" colspan="2">NeRF Synthetic</th><th scope="colgroup" colspan="2">Ref-NeRF</th></tr>
+<tr><th scope="col"><span data-zh="构图与分块（秒）">Graph + partition (s)</span></th><th scope="col"><span data-zh="响应矩阵计算（分钟）">Response matrix (min)</span></th><th scope="col"><span data-zh="构图与分块（秒）">Graph + partition (s)</span></th><th scope="col"><span data-zh="响应矩阵计算（分钟）">Response matrix (min)</span></th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="SplatQ 默认分块">Default (SplatQ)</span></th><td>0.48</td><td>5.77</td><td>0.46</td><td>3.44</td></tr>
+<tr><th scope="row"><span data-zh="随机分块">Random</span></th><td>0.20</td><td>9.75</td><td>0.20</td><td>7.29</td></tr>
+<tr><th scope="row"><span data-zh="Morton 顺序">Morton</span></th><td>0.29</td><td>5.26</td><td>0.29</td><td>3.09</td></tr>
+<tr><th scope="row"><span data-zh="旋转感知">Rotation-aware</span></th><td>0.60</td><td>6.51</td><td>0.58</td><td>3.66</td></tr>
+<tr><th scope="row"><span data-zh="完整协方差">Full covariance</span></th><td>13.65</td><td>5.74</td><td>8.03</td><td>3.42</td></tr>
+<tr><th scope="row"><span data-zh="共享射线">Shared ray</span></th><td>49.53</td><td>5.58</td><td>48.06</td><td>3.24</td></tr>
+<tr><th scope="row"><span data-zh="屏幕网格">Screen tile</span></th><td>525.83</td><td>6.29</td><td>203.68</td><td>3.40</td></tr>
+</tbody>
+</table></div>
+</details></div></section><section class="exp-panel" id="attribute-compression" aria-labelledby="title-attribute-compression"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 3、4、15">Tables 3, 4, 15</span></p><h3 id="title-attribute-compression"><span data-zh="剪枝与属性压缩的组合效果">Combining pruning with attribute compression</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="四种压缩器分别接收五种剪枝输入。SplatQ 在 20 组“压缩器 × 数据集”组合中有 18 组取得最高 PSNR，20 组的解码后渲染 FPS 均最高。两组 PSNR 例外都在 Tanks and Temples，MesonGS 和 C3DGS 使用各自的剪枝输入时更高。">Each of four compressors receives five different pruned inputs. SplatQ gives the highest decoded-model PSNR in 18 of 20 compressor–dataset comparisons and the highest rendering FPS in all 20. On Tanks and Temples, MesonGS and C3DGS each attain higher PSNR using their own pruning.</span></p><p class="exp-text"><span data-zh="在 Mip-NeRF 360 上，平均模型大小由 833.89 MB 剪至 83.39 MB。将 SplatQ 的剪枝结果交给 LightGaussian、MesonGS、EAGLES 和 C3DGS 后，分别压缩至 16.28、5.78、26.30 和 7.48 MB。按场景压缩比汇总，属性压缩进一步带来 3.14–13.89 倍压缩。渲染 FPS 在解码完成后测量。">On Mip-NeRF 360, the mean model size falls from 833.89 MB to 83.39 MB after pruning. LightGaussian, MesonGS, EAGLES and C3DGS then compress the SplatQ input to 16.28, 5.78, 26.30 and 7.48 MB, respectively. The reported additional compression across compressors is 3.14–13.89×, using scene-level ratios. Rendering FPS is measured after decoding.</span></p></div></div><div class="experiment-tables"><details class="result-table" id="table-3" open="">
+<summary><span class="table-number" data-zh="表 3">Table 3</span> <span data-zh="属性压缩后的重建质量">Reconstruction after attribute compression</span></summary>
+<p class="table-note"><span data-zh="各属性压缩方法均以相应剪枝方法在 90% 剪枝下的输出为输入。在同一压缩方法内，粗体和下划线分别标出各指标的最优值与次优值。">Each compressor receives the output of the indicated pruning method at 90% pruning. Within each compressor, bold and underlined values indicate the best and second-best displayed scores.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-3-1" tabindex="0"><table><caption id="cap-3-1"><span data-zh="表 3 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 3 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="2"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="属性压缩方法">Compressor</span></th><th scope="col" rowspan="2"><span data-zh="剪枝输入">Pruned input</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td><strong>26.70</strong></td><td><strong>0.786</strong></td><td><strong>0.273</strong></td><td><strong>29.26</strong></td><td><strong>0.900</strong></td><td><u>0.262</u></td><td><strong>22.89</strong></td><td><strong>0.808</strong></td><td><strong>0.242</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>26.47</u></td><td><u>0.784</u></td><td><u>0.282</u></td><td><u>29.14</u></td><td><strong>0.900</strong></td><td><strong>0.260</strong></td><td>22.38</td><td><u>0.795</u></td><td><u>0.253</u></td></tr>
+<tr><th scope="row">RAP</th><td>26.18</td><td>0.761</td><td>0.314</td><td>28.85</td><td><u>0.888</u></td><td>0.293</td><td><u>22.80</u></td><td>0.786</td><td>0.279</td></tr>
+<tr><th scope="row">REFINE</th><td>25.64</td><td>0.745</td><td>0.329</td><td>28.33</td><td>0.877</td><td>0.305</td><td>22.28</td><td>0.763</td><td>0.298</td></tr>
+<tr><th scope="row">LightGS</th><td>26.00</td><td>0.758</td><td>0.309</td><td>28.53</td><td>0.884</td><td>0.294</td><td>22.72</td><td>0.786</td><td>0.279</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td><strong>26.59</strong></td><td><strong>0.781</strong></td><td><strong>0.277</strong></td><td><strong>29.29</strong></td><td><u>0.900</u></td><td><strong>0.260</strong></td><td><u>22.97</u></td><td><strong>0.808</strong></td><td><strong>0.242</strong></td></tr>
+<tr><th scope="row">PUP</th><td>26.39</td><td><u>0.780</u></td><td>0.287</td><td><u>29.23</u></td><td><strong>0.901</strong></td><td><u>0.263</u></td><td>22.41</td><td>0.795</td><td>0.252</td></tr>
+<tr><th scope="row">RAP</th><td>26.13</td><td>0.757</td><td>0.317</td><td>28.94</td><td>0.887</td><td>0.294</td><td>22.90</td><td>0.787</td><td>0.277</td></tr>
+<tr><th scope="row">REFINE</th><td>25.47</td><td>0.739</td><td>0.334</td><td>28.34</td><td>0.875</td><td>0.308</td><td>22.33</td><td>0.761</td><td>0.298</td></tr>
+<tr><th scope="row">MesonGS</th><td><u>26.49</u></td><td>0.778</td><td><u>0.281</u></td><td>29.16</td><td>0.895</td><td>0.271</td><td><strong>23.06</strong></td><td><u>0.806</u></td><td><u>0.247</u></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td><strong>26.40</strong></td><td><strong>0.784</strong></td><td><strong>0.273</strong></td><td><strong>29.42</strong></td><td><strong>0.898</strong></td><td><strong>0.273</strong></td><td><strong>22.70</strong></td><td><strong>0.804</strong></td><td><strong>0.247</strong></td></tr>
+<tr><th scope="row">PUP</th><td>26.16</td><td>0.772</td><td>0.300</td><td><u>29.39</u></td><td><u>0.897</u></td><td>0.282</td><td>21.96</td><td>0.779</td><td>0.274</td></tr>
+<tr><th scope="row">RAP</th><td>25.82</td><td>0.754</td><td>0.324</td><td>29.38</td><td>0.893</td><td>0.290</td><td>22.14</td><td>0.769</td><td>0.303</td></tr>
+<tr><th scope="row">REFINE</th><td>25.59</td><td>0.745</td><td>0.328</td><td>28.53</td><td>0.875</td><td>0.313</td><td>21.70</td><td>0.753</td><td>0.312</td></tr>
+<tr><th scope="row">EAGLES</th><td><u>26.19</u></td><td><u>0.776</u></td><td><u>0.282</u></td><td>29.24</td><td>0.895</td><td><u>0.278</u></td><td><u>22.37</u></td><td><u>0.788</u></td><td><u>0.268</u></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td><strong>26.69</strong></td><td><strong>0.783</strong></td><td><strong>0.276</strong></td><td><strong>29.17</strong></td><td><strong>0.899</strong></td><td><u>0.267</u></td><td><u>22.93</u></td><td><strong>0.809</strong></td><td><strong>0.240</strong></td></tr>
+<tr><th scope="row">PUP</th><td>26.48</td><td><strong>0.783</strong></td><td>0.285</td><td><u>29.16</u></td><td><u>0.898</u></td><td><strong>0.263</strong></td><td>22.43</td><td>0.796</td><td>0.250</td></tr>
+<tr><th scope="row">RAP</th><td>26.31</td><td>0.763</td><td>0.312</td><td>28.94</td><td>0.887</td><td>0.294</td><td>22.91</td><td>0.791</td><td>0.272</td></tr>
+<tr><th scope="row">REFINE</th><td>25.71</td><td>0.747</td><td>0.328</td><td>28.43</td><td>0.877</td><td>0.306</td><td>22.31</td><td>0.764</td><td>0.294</td></tr>
+<tr><th scope="row">C3DGS</th><td><u>26.57</u></td><td><u>0.780</u></td><td><u>0.280</u></td><td>29.13</td><td>0.895</td><td>0.273</td><td><strong>23.03</strong></td><td><u>0.808</u></td><td><u>0.243</u></td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-3-2" tabindex="0"><table><caption id="cap-3-2"><span data-zh="表 3 · NeRF Synthetic、Ref-NeRF">Table 3 · NeRF Synthetic, Ref-NeRF</span></caption>
+<colgroup span="2"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="属性压缩方法">Compressor</span></th><th scope="col" rowspan="2"><span data-zh="剪枝输入">Pruned input</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td><strong>31.59</strong></td><td><strong>0.959</strong></td><td><strong>0.047</strong></td><td><strong>29.36</strong></td><td><strong>0.942</strong></td><td><strong>0.096</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>31.08</u></td><td><u>0.956</u></td><td><u>0.049</u></td><td><u>29.24</u></td><td><u>0.941</u></td><td><u>0.099</u></td></tr>
+<tr><th scope="row">RAP</th><td>30.10</td><td>0.947</td><td>0.066</td><td>28.16</td><td>0.932</td><td>0.113</td></tr>
+<tr><th scope="row">REFINE</th><td>29.51</td><td>0.943</td><td>0.069</td><td>27.17</td><td>0.926</td><td>0.125</td></tr>
+<tr><th scope="row">LightGS</th><td>29.51</td><td>0.943</td><td>0.068</td><td>27.85</td><td>0.932</td><td>0.114</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td><strong>31.49</strong></td><td><strong>0.958</strong></td><td><strong>0.047</strong></td><td><strong>29.81</strong></td><td><strong>0.944</strong></td><td><strong>0.092</strong></td></tr>
+<tr><th scope="row">PUP</th><td>31.14</td><td><u>0.956</u></td><td><u>0.048</u></td><td><u>29.75</u></td><td><u>0.943</u></td><td><u>0.094</u></td></tr>
+<tr><th scope="row">RAP</th><td>30.00</td><td>0.946</td><td>0.065</td><td>28.32</td><td>0.934</td><td>0.109</td></tr>
+<tr><th scope="row">REFINE</th><td>29.38</td><td>0.942</td><td>0.067</td><td>27.16</td><td>0.927</td><td>0.121</td></tr>
+<tr><th scope="row">MesonGS</th><td><u>31.27</u></td><td><strong>0.958</strong></td><td><u>0.048</u></td><td>29.38</td><td>0.942</td><td>0.096</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td><strong>31.18</strong></td><td><strong>0.958</strong></td><td><strong>0.049</strong></td><td><strong>29.32</strong></td><td><strong>0.942</strong></td><td><strong>0.098</strong></td></tr>
+<tr><th scope="row">PUP</th><td>30.91</td><td><u>0.957</u></td><td><strong>0.049</strong></td><td><u>29.31</u></td><td><strong>0.942</strong></td><td><u>0.099</u></td></tr>
+<tr><th scope="row">RAP</th><td>30.21</td><td>0.950</td><td><u>0.061</u></td><td>28.69</td><td><u>0.937</u></td><td>0.109</td></tr>
+<tr><th scope="row">REFINE</th><td>29.88</td><td>0.948</td><td>0.062</td><td>27.94</td><td>0.932</td><td>0.116</td></tr>
+<tr><th scope="row">EAGLES</th><td><u>30.97</u></td><td><strong>0.958</strong></td><td><strong>0.049</strong></td><td>29.16</td><td><strong>0.942</strong></td><td>0.100</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td><strong>32.26</strong></td><td><strong>0.962</strong></td><td><strong>0.043</strong></td><td><strong>29.94</strong></td><td><strong>0.945</strong></td><td><strong>0.090</strong></td></tr>
+<tr><th scope="row">PUP</th><td>31.78</td><td><u>0.961</u></td><td><u>0.044</u></td><td><u>29.88</u></td><td><u>0.944</u></td><td><u>0.091</u></td></tr>
+<tr><th scope="row">RAP</th><td>30.77</td><td>0.951</td><td>0.060</td><td>28.82</td><td>0.937</td><td>0.105</td></tr>
+<tr><th scope="row">REFINE</th><td>30.17</td><td>0.948</td><td>0.062</td><td>27.70</td><td>0.931</td><td>0.117</td></tr>
+<tr><th scope="row">C3DGS</th><td><u>31.79</u></td><td><u>0.961</u></td><td>0.045</td><td>29.56</td><td>0.943</td><td>0.093</td></tr>
+</tbody>
+</table></div>
+</details><details class="result-table" id="table-4">
+<summary><span class="table-number" data-zh="表 4">Table 4</span> <span data-zh="压缩比、解码时间与渲染速度">Compression ratio, decode time and rendering speed</span></summary>
+<p class="table-note"><span data-zh="各输入均剪枝 90%。近似总压缩比按逐场景属性压缩比乘以 10 计算。FPS 在模型解码后测量，不计解码时间。粗体与下划线分别标出每种压缩方法下的最高与次高 FPS。">All inputs use 90% pruning. The approximate total compression ratio is the scene-wise attribute compression ratio multiplied by 10. FPS refers to the decoded model and excludes decoding. Bold and underlined values mark the two highest displayed FPS ranks within each compressor.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-4-1" tabindex="0"><table><caption id="cap-4-1"><span data-zh="表 4 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 4 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="2"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="属性压缩方法">Compressor</span></th><th scope="col" rowspan="2"><span data-zh="剪枝输入">Pruned input</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="近似总压缩比（倍）↑">Approx. ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col">FPS ↑</th><th scope="col"><span data-zh="近似总压缩比（倍）↑">Approx. ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col">FPS ↑</th><th scope="col"><span data-zh="近似总压缩比（倍）↑">Approx. ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col">FPS ↑</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>51.0</td><td>1.59</td><td><strong>1039.4</strong></td><td>51.4</td><td>1.41</td><td><strong>1257.4</strong></td><td>50.0</td><td>0.89</td><td><strong>1518.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>51.2</td><td>1.58</td><td><u>899.7</u></td><td>51.5</td><td>1.45</td><td><u>1228.9</u></td><td>50.2</td><td>0.86</td><td><u>1362.0</u></td></tr>
+<tr><th scope="row">RAP</th><td>50.9</td><td>1.64</td><td>819.7</td><td>51.3</td><td>1.49</td><td>1046.2</td><td>50.1</td><td>0.88</td><td>1317.1</td></tr>
+<tr><th scope="row">REFINE</th><td>51.0</td><td>1.61</td><td>799.4</td><td>51.3</td><td>1.43</td><td>1045.4</td><td>50.1</td><td>0.89</td><td>1246.8</td></tr>
+<tr><th scope="row">LightGS</th><td>51.1</td><td>1.61</td><td>594.0</td><td>51.6</td><td>1.44</td><td>784.6</td><td>50.1</td><td>0.87</td><td>1019.4</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>138.9</td><td>4.98</td><td><strong>987.4</strong></td><td>136.9</td><td>4.52</td><td><strong>1163.9</strong></td><td>115.5</td><td>2.80</td><td><strong>1462.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>138.7</td><td>4.90</td><td><u>857.6</u></td><td>136.9</td><td>4.70</td><td><u>1158.7</u></td><td>117.1</td><td>2.76</td><td><u>1355.6</u></td></tr>
+<tr><th scope="row">RAP</th><td>140.1</td><td>4.98</td><td>790.1</td><td>138.4</td><td>4.58</td><td>1016.1</td><td>117.3</td><td>2.91</td><td>1312.0</td></tr>
+<tr><th scope="row">REFINE</th><td>140.3</td><td>4.88</td><td>780.3</td><td>139.1</td><td>4.65</td><td>1008.9</td><td>118.7</td><td>2.81</td><td>1226.0</td></tr>
+<tr><th scope="row">MesonGS</th><td>139.8</td><td>5.00</td><td>695.5</td><td>139.4</td><td>4.58</td><td>935.1</td><td>117.3</td><td>2.86</td><td>1220.4</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>31.4</td><td>9.38</td><td><strong>987.0</strong></td><td>35.0</td><td>21.29</td><td><strong>1330.1</strong></td><td>29.9</td><td>16.17</td><td><strong>1564.6</strong></td></tr>
+<tr><th scope="row">PUP</th><td>32.0</td><td>9.24</td><td>816.2</td><td>35.2</td><td>21.80</td><td>1169.5</td><td>31.1</td><td>16.30</td><td>1487.7</td></tr>
+<tr><th scope="row">RAP</th><td>32.3</td><td>8.22</td><td><u>874.6</u></td><td>35.5</td><td>17.59</td><td><u>1207.5</u></td><td>31.0</td><td>12.91</td><td><u>1498.9</u></td></tr>
+<tr><th scope="row">REFINE</th><td>32.3</td><td>8.20</td><td>814.8</td><td>35.3</td><td>17.31</td><td>1031.7</td><td>31.2</td><td>12.91</td><td>1421.5</td></tr>
+<tr><th scope="row">EAGLES</th><td>32.3</td><td>8.97</td><td>754.2</td><td>35.7</td><td>21.15</td><td>1090.3</td><td>31.0</td><td>16.21</td><td>1388.6</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>103.3</td><td>1.15</td><td><strong>1030.9</strong></td><td>104.0</td><td>0.96</td><td><strong>1279.6</strong></td><td>79.5</td><td>0.69</td><td><strong>1540.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>94.8</td><td>1.17</td><td><u>906.8</u></td><td>100.9</td><td>0.97</td><td><u>1261.8</u></td><td>72.2</td><td>0.67</td><td><u>1453.2</u></td></tr>
+<tr><th scope="row">RAP</th><td>88.6</td><td>1.14</td><td>837.9</td><td>96.1</td><td>0.97</td><td>1112.7</td><td>72.3</td><td>0.63</td><td>1380.2</td></tr>
+<tr><th scope="row">REFINE</th><td>98.1</td><td>1.18</td><td>823.1</td><td>102.3</td><td>0.96</td><td>1109.2</td><td>81.1</td><td>0.66</td><td>1293.4</td></tr>
+<tr><th scope="row">C3DGS</th><td>74.2</td><td>1.23</td><td>789.1</td><td>73.6</td><td>1.02</td><td>1062.0</td><td>59.8</td><td>0.70</td><td>1303.3</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-4-2" tabindex="0"><table><caption id="cap-4-2"><span data-zh="表 4 · NeRF Synthetic、Ref-NeRF">Table 4 · NeRF Synthetic, Ref-NeRF</span></caption>
+<colgroup span="2"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="属性压缩方法">Compressor</span></th><th scope="col" rowspan="2"><span data-zh="剪枝输入">Pruned input</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th></tr>
+<tr><th scope="col"><span data-zh="近似总压缩比（倍）↑">Approx. ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col">FPS ↑</th><th scope="col"><span data-zh="近似总压缩比（倍）↑">Approx. ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col">FPS ↑</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>47.3</td><td>0.21</td><td><strong>2936.7</strong></td><td>45.9</td><td>0.16</td><td><strong>2472.1</strong></td></tr>
+<tr><th scope="row">PUP</th><td>47.1</td><td>0.21</td><td><u>2769.5</u></td><td>46.3</td><td>0.15</td><td><u>2455.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>47.3</td><td>0.23</td><td>2544.9</td><td>45.9</td><td>0.15</td><td>2151.6</td></tr>
+<tr><th scope="row">REFINE</th><td>47.3</td><td>0.21</td><td>2293.0</td><td>45.9</td><td>0.16</td><td>2077.9</td></tr>
+<tr><th scope="row">LightGS</th><td>46.9</td><td>0.23</td><td>2195.4</td><td>45.3</td><td>0.15</td><td>2085.7</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>72.2</td><td>0.75</td><td><strong>2993.8</strong></td><td>39.3</td><td>0.59</td><td><strong>2562.1</strong></td></tr>
+<tr><th scope="row">PUP</th><td>72.2</td><td>0.73</td><td><u>2769.7</u></td><td>39.3</td><td>0.56</td><td><u>2491.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>72.2</td><td>0.67</td><td>2679.6</td><td>39.3</td><td>0.53</td><td>2231.8</td></tr>
+<tr><th scope="row">REFINE</th><td>72.3</td><td>0.67</td><td>2396.9</td><td>39.3</td><td>0.52</td><td>2155.2</td></tr>
+<tr><th scope="row">MesonGS</th><td>72.2</td><td>0.70</td><td>2590.0</td><td>39.3</td><td>0.57</td><td>2451.8</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>20.5</td><td>4.13</td><td><strong>2881.6</strong></td><td>15.9</td><td>2.40</td><td><strong>2482.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>21.7</td><td>3.69</td><td><u>2787.4</u></td><td>16.4</td><td>2.37</td><td><u>2464.2</u></td></tr>
+<tr><th scope="row">RAP</th><td>22.3</td><td>3.11</td><td>2656.4</td><td>16.6</td><td>2.01</td><td>2307.5</td></tr>
+<tr><th scope="row">REFINE</th><td>22.6</td><td>3.02</td><td>2451.2</td><td>17.8</td><td>2.09</td><td>2171.1</td></tr>
+<tr><th scope="row">EAGLES</th><td>21.9</td><td>3.71</td><td>2649.3</td><td>16.8</td><td>2.31</td><td>2421.1</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>59.5</td><td>0.33</td><td><strong>2986.0</strong></td><td>51.5</td><td>0.30</td><td><strong>2641.5</strong></td></tr>
+<tr><th scope="row">PUP</th><td>55.4</td><td>0.33</td><td><u>2803.9</u></td><td>48.8</td><td>0.29</td><td>2583.5</td></tr>
+<tr><th scope="row">RAP</th><td>58.1</td><td>0.31</td><td>2680.3</td><td>51.8</td><td>0.29</td><td>2291.9</td></tr>
+<tr><th scope="row">REFINE</th><td>60.1</td><td>0.31</td><td>2456.7</td><td>53.4</td><td>0.29</td><td>2263.8</td></tr>
+<tr><th scope="row">C3DGS</th><td>49.0</td><td>0.33</td><td>2783.3</td><td>47.9</td><td>0.30</td><td><u>2636.8</u></td></tr>
+</tbody>
+</table></div>
+</details><details class="result-table" id="table-15">
+<summary><span data-zh="表 15 · 压缩存储与运行性能">Table 15 · Compression storage and runtime</span></summary>
+<p><span data-zh="各剪枝输入均保留 10% 的原始高斯，采用相同的 PLY 格式。总压缩比近似为逐场景属性压缩比的十倍。帧率在解码完成后采用同一渲染器测量。">Each input retains 10% of the original Gaussians in the same PLY format. The approximate total compression ratio is the per-scene attribute compression ratio multiplied by ten. Rendering FPS is measured after decoding with a common renderer.</span></p>
+<p><span data-zh="在每种压缩器和每个数据集内，最高帧率加粗，次高值加下划线。">Within each compressor and dataset, the highest FPS appears in bold and the second highest is underlined.</span></p>
+<details class="result-dataset" open="open"><summary>Mip-NeRF 360</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-15-dataset-1"><table>
+<caption id="table-15-dataset-1"><span data-zh="Mip-NeRF 360 · 原始 3DGS 大小 833.89 MB · 剪枝输入大小 83.39 MB">Mip-NeRF 360 · Original 3DGS 833.89 MB · Pruned input 83.39 MB</span></caption>
+<thead><tr><th scope="col"><span data-zh="压缩器">Compressor</span></th><th scope="col"><span data-zh="剪枝输入">Pruned input</span></th><th scope="col"><span data-zh="压缩后大小（MB）↓">Compressed (MB) ↓</span></th><th scope="col"><span data-zh="总压缩比（倍）↑">Total ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col"><span data-zh="渲染帧率（帧/秒）↑">FPS ↑</span></th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>16.28</td><td>51.0</td><td>1.59</td><td><strong>1039.4</strong></td></tr>
+<tr><th scope="row">PUP</th><td>16.23</td><td>51.2</td><td>1.58</td><td><u>899.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>16.29</td><td>50.9</td><td>1.64</td><td>819.7</td></tr>
+<tr><th scope="row">REFINE</th><td>16.27</td><td>51.0</td><td>1.61</td><td>799.4</td></tr>
+<tr><th scope="row">LightGS</th><td>16.25</td><td>51.1</td><td>1.61</td><td>594.0</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>5.78</td><td>138.9</td><td>4.98</td><td><strong>987.4</strong></td></tr>
+<tr><th scope="row">PUP</th><td>5.78</td><td>138.7</td><td>4.90</td><td><u>857.6</u></td></tr>
+<tr><th scope="row">RAP</th><td>5.73</td><td>140.1</td><td>4.98</td><td>790.1</td></tr>
+<tr><th scope="row">REFINE</th><td>5.72</td><td>140.3</td><td>4.88</td><td>780.3</td></tr>
+<tr><th scope="row">MesonGS</th><td>5.74</td><td>139.8</td><td>5.00</td><td>695.5</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>26.30</td><td>31.4</td><td>9.38</td><td><strong>987.0</strong></td></tr>
+<tr><th scope="row">PUP</th><td>25.80</td><td>32.0</td><td>9.24</td><td>816.2</td></tr>
+<tr><th scope="row">RAP</th><td>25.60</td><td>32.3</td><td>8.22</td><td><u>874.6</u></td></tr>
+<tr><th scope="row">REFINE</th><td>25.50</td><td>32.3</td><td>8.20</td><td>814.8</td></tr>
+<tr><th scope="row">EAGLES</th><td>25.59</td><td>32.3</td><td>8.97</td><td>754.2</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>7.48</td><td>103.3</td><td>1.15</td><td><strong>1030.9</strong></td></tr>
+<tr><th scope="row">PUP</th><td>8.17</td><td>94.8</td><td>1.17</td><td><u>906.8</u></td></tr>
+<tr><th scope="row">RAP</th><td>8.80</td><td>88.6</td><td>1.14</td><td>837.9</td></tr>
+<tr><th scope="row">REFINE</th><td>8.08</td><td>98.1</td><td>1.18</td><td>823.1</td></tr>
+<tr><th scope="row">C3DGS</th><td>10.38</td><td>74.2</td><td>1.23</td><td>789.1</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Deep Blending</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-15-dataset-2"><table>
+<caption id="table-15-dataset-2"><span data-zh="Deep Blending · 原始 3DGS 大小 737.96 MB · 剪枝输入大小 73.80 MB">Deep Blending · Original 3DGS 737.96 MB · Pruned input 73.80 MB</span></caption>
+<thead><tr><th scope="col"><span data-zh="压缩器">Compressor</span></th><th scope="col"><span data-zh="剪枝输入">Pruned input</span></th><th scope="col"><span data-zh="压缩后大小（MB）↓">Compressed (MB) ↓</span></th><th scope="col"><span data-zh="总压缩比（倍）↑">Total ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col"><span data-zh="渲染帧率（帧/秒）↑">FPS ↑</span></th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>14.35</td><td>51.4</td><td>1.41</td><td><strong>1257.4</strong></td></tr>
+<tr><th scope="row">PUP</th><td>14.32</td><td>51.5</td><td>1.45</td><td><u>1228.9</u></td></tr>
+<tr><th scope="row">RAP</th><td>14.38</td><td>51.3</td><td>1.49</td><td>1046.2</td></tr>
+<tr><th scope="row">REFINE</th><td>14.39</td><td>51.3</td><td>1.43</td><td>1045.4</td></tr>
+<tr><th scope="row">LightGS</th><td>14.31</td><td>51.6</td><td>1.44</td><td>784.6</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>5.38</td><td>136.9</td><td>4.52</td><td><strong>1163.9</strong></td></tr>
+<tr><th scope="row">PUP</th><td>5.38</td><td>136.9</td><td>4.70</td><td><u>1158.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>5.32</td><td>138.4</td><td>4.58</td><td>1016.1</td></tr>
+<tr><th scope="row">REFINE</th><td>5.29</td><td>139.1</td><td>4.65</td><td>1008.9</td></tr>
+<tr><th scope="row">MesonGS</th><td>5.28</td><td>139.4</td><td>4.58</td><td>935.1</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>21.09</td><td>35.0</td><td>21.29</td><td><strong>1330.1</strong></td></tr>
+<tr><th scope="row">PUP</th><td>20.94</td><td>35.2</td><td>21.80</td><td>1169.5</td></tr>
+<tr><th scope="row">RAP</th><td>20.79</td><td>35.5</td><td>17.59</td><td><u>1207.5</u></td></tr>
+<tr><th scope="row">REFINE</th><td>20.88</td><td>35.3</td><td>17.31</td><td>1031.7</td></tr>
+<tr><th scope="row">EAGLES</th><td>20.64</td><td>35.7</td><td>21.15</td><td>1090.3</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>7.08</td><td>104.0</td><td>0.96</td><td><strong>1279.6</strong></td></tr>
+<tr><th scope="row">PUP</th><td>7.28</td><td>100.9</td><td>0.97</td><td><u>1261.8</u></td></tr>
+<tr><th scope="row">RAP</th><td>7.68</td><td>96.1</td><td>0.97</td><td>1112.7</td></tr>
+<tr><th scope="row">REFINE</th><td>7.22</td><td>102.3</td><td>0.96</td><td>1109.2</td></tr>
+<tr><th scope="row">C3DGS</th><td>10.03</td><td>73.6</td><td>1.02</td><td>1062.0</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Tanks and Temples</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-15-dataset-3"><table>
+<caption id="table-15-dataset-3"><span data-zh="Tanks and Temples · 原始 3DGS 大小 442.40 MB · 剪枝输入大小 44.24 MB">Tanks and Temples · Original 3DGS 442.40 MB · Pruned input 44.24 MB</span></caption>
+<thead><tr><th scope="col"><span data-zh="压缩器">Compressor</span></th><th scope="col"><span data-zh="剪枝输入">Pruned input</span></th><th scope="col"><span data-zh="压缩后大小（MB）↓">Compressed (MB) ↓</span></th><th scope="col"><span data-zh="总压缩比（倍）↑">Total ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col"><span data-zh="渲染帧率（帧/秒）↑">FPS ↑</span></th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>8.81</td><td>50.0</td><td>0.89</td><td><strong>1518.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>8.78</td><td>50.2</td><td>0.86</td><td><u>1362.0</u></td></tr>
+<tr><th scope="row">RAP</th><td>8.79</td><td>50.1</td><td>0.88</td><td>1317.1</td></tr>
+<tr><th scope="row">REFINE</th><td>8.79</td><td>50.1</td><td>0.89</td><td>1246.8</td></tr>
+<tr><th scope="row">LightGS</th><td>8.79</td><td>50.1</td><td>0.87</td><td>1019.4</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>3.71</td><td>115.5</td><td>2.80</td><td><strong>1462.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>3.64</td><td>117.1</td><td>2.76</td><td><u>1355.6</u></td></tr>
+<tr><th scope="row">RAP</th><td>3.64</td><td>117.3</td><td>2.91</td><td>1312.0</td></tr>
+<tr><th scope="row">REFINE</th><td>3.60</td><td>118.7</td><td>2.81</td><td>1226.0</td></tr>
+<tr><th scope="row">MesonGS</th><td>3.64</td><td>117.3</td><td>2.86</td><td>1220.4</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>14.52</td><td>29.9</td><td>16.17</td><td><strong>1564.6</strong></td></tr>
+<tr><th scope="row">PUP</th><td>14.03</td><td>31.1</td><td>16.30</td><td>1487.7</td></tr>
+<tr><th scope="row">RAP</th><td>14.07</td><td>31.0</td><td>12.91</td><td><u>1498.9</u></td></tr>
+<tr><th scope="row">REFINE</th><td>13.96</td><td>31.2</td><td>12.91</td><td>1421.5</td></tr>
+<tr><th scope="row">EAGLES</th><td>14.06</td><td>31.0</td><td>16.21</td><td>1388.6</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>5.32</td><td>79.5</td><td>0.69</td><td><strong>1540.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>5.86</td><td>72.2</td><td>0.67</td><td><u>1453.2</u></td></tr>
+<tr><th scope="row">RAP</th><td>5.85</td><td>72.3</td><td>0.63</td><td>1380.2</td></tr>
+<tr><th scope="row">REFINE</th><td>5.24</td><td>81.1</td><td>0.66</td><td>1293.4</td></tr>
+<tr><th scope="row">C3DGS</th><td>7.10</td><td>59.8</td><td>0.70</td><td>1303.3</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>NeRF Synthetic</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-15-dataset-4"><table>
+<caption id="table-15-dataset-4"><span data-zh="NeRF Synthetic · 原始 3DGS 大小 71.61 MB · 剪枝输入大小 7.16 MB">NeRF Synthetic · Original 3DGS 71.61 MB · Pruned input 7.16 MB</span></caption>
+<thead><tr><th scope="col"><span data-zh="压缩器">Compressor</span></th><th scope="col"><span data-zh="剪枝输入">Pruned input</span></th><th scope="col"><span data-zh="压缩后大小（MB）↓">Compressed (MB) ↓</span></th><th scope="col"><span data-zh="总压缩比（倍）↑">Total ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col"><span data-zh="渲染帧率（帧/秒）↑">FPS ↑</span></th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>1.51</td><td>47.3</td><td>0.21</td><td><strong>2936.7</strong></td></tr>
+<tr><th scope="row">PUP</th><td>1.52</td><td>47.1</td><td>0.21</td><td><u>2769.5</u></td></tr>
+<tr><th scope="row">RAP</th><td>1.51</td><td>47.3</td><td>0.23</td><td>2544.9</td></tr>
+<tr><th scope="row">REFINE</th><td>1.51</td><td>47.3</td><td>0.21</td><td>2293.0</td></tr>
+<tr><th scope="row">LightGS</th><td>1.52</td><td>46.9</td><td>0.23</td><td>2195.4</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>1.06</td><td>72.2</td><td>0.75</td><td><strong>2993.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>1.06</td><td>72.2</td><td>0.73</td><td><u>2769.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>1.06</td><td>72.2</td><td>0.67</td><td>2679.6</td></tr>
+<tr><th scope="row">REFINE</th><td>1.06</td><td>72.3</td><td>0.67</td><td>2396.9</td></tr>
+<tr><th scope="row">MesonGS</th><td>1.06</td><td>72.2</td><td>0.70</td><td>2590.0</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>3.48</td><td>20.5</td><td>4.13</td><td><strong>2881.6</strong></td></tr>
+<tr><th scope="row">PUP</th><td>3.30</td><td>21.7</td><td>3.69</td><td><u>2787.4</u></td></tr>
+<tr><th scope="row">RAP</th><td>3.22</td><td>22.3</td><td>3.11</td><td>2656.4</td></tr>
+<tr><th scope="row">REFINE</th><td>3.18</td><td>22.6</td><td>3.02</td><td>2451.2</td></tr>
+<tr><th scope="row">EAGLES</th><td>3.28</td><td>21.9</td><td>3.71</td><td>2649.3</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>1.21</td><td>59.5</td><td>0.33</td><td><strong>2986.0</strong></td></tr>
+<tr><th scope="row">PUP</th><td>1.31</td><td>55.4</td><td>0.33</td><td><u>2803.9</u></td></tr>
+<tr><th scope="row">RAP</th><td>1.23</td><td>58.1</td><td>0.31</td><td>2680.3</td></tr>
+<tr><th scope="row">REFINE</th><td>1.20</td><td>60.1</td><td>0.31</td><td>2456.7</td></tr>
+<tr><th scope="row">C3DGS</th><td>1.46</td><td>49.0</td><td>0.33</td><td>2783.3</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Ref-NeRF</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-15-dataset-5"><table>
+<caption id="table-15-dataset-5"><span data-zh="Ref-NeRF · 原始 3DGS 大小 41.32 MB · 剪枝输入大小 4.13 MB">Ref-NeRF · Original 3DGS 41.32 MB · Pruned input 4.13 MB</span></caption>
+<thead><tr><th scope="col"><span data-zh="压缩器">Compressor</span></th><th scope="col"><span data-zh="剪枝输入">Pruned input</span></th><th scope="col"><span data-zh="压缩后大小（MB）↓">Compressed (MB) ↓</span></th><th scope="col"><span data-zh="总压缩比（倍）↑">Total ratio (×) ↑</span></th><th scope="col"><span data-zh="解码时间（秒）↓">Decode (s) ↓</span></th><th scope="col"><span data-zh="渲染帧率（帧/秒）↑">FPS ↑</span></th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">LightGS</th><th scope="row">SplatQ</th><td>0.89</td><td>45.9</td><td>0.16</td><td><strong>2472.1</strong></td></tr>
+<tr><th scope="row">PUP</th><td>0.89</td><td>46.3</td><td>0.15</td><td><u>2455.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.89</td><td>45.9</td><td>0.15</td><td>2151.6</td></tr>
+<tr><th scope="row">REFINE</th><td>0.89</td><td>45.9</td><td>0.16</td><td>2077.9</td></tr>
+<tr><th scope="row">LightGS</th><td>0.90</td><td>45.3</td><td>0.15</td><td>2085.7</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">MesonGS</th><th scope="row">SplatQ</th><td>0.95</td><td>39.3</td><td>0.59</td><td><strong>2562.1</strong></td></tr>
+<tr><th scope="row">PUP</th><td>0.95</td><td>39.3</td><td>0.56</td><td><u>2491.7</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.95</td><td>39.3</td><td>0.53</td><td>2231.8</td></tr>
+<tr><th scope="row">REFINE</th><td>0.95</td><td>39.3</td><td>0.52</td><td>2155.2</td></tr>
+<tr><th scope="row">MesonGS</th><td>0.95</td><td>39.3</td><td>0.57</td><td>2451.8</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">EAGLES</th><th scope="row">SplatQ</th><td>2.41</td><td>15.9</td><td>2.40</td><td><strong>2482.8</strong></td></tr>
+<tr><th scope="row">PUP</th><td>2.32</td><td>16.4</td><td>2.37</td><td><u>2464.2</u></td></tr>
+<tr><th scope="row">RAP</th><td>2.29</td><td>16.6</td><td>2.01</td><td>2307.5</td></tr>
+<tr><th scope="row">REFINE</th><td>2.16</td><td>17.8</td><td>2.09</td><td>2171.1</td></tr>
+<tr><th scope="row">EAGLES</th><td>2.30</td><td>16.8</td><td>2.31</td><td>2421.1</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5">C3DGS</th><th scope="row">SplatQ</th><td>0.79</td><td>51.5</td><td>0.30</td><td><strong>2641.5</strong></td></tr>
+<tr><th scope="row">PUP</th><td>0.83</td><td>48.8</td><td>0.29</td><td>2583.5</td></tr>
+<tr><th scope="row">RAP</th><td>0.77</td><td>51.8</td><td>0.29</td><td>2291.9</td></tr>
+<tr><th scope="row">REFINE</th><td>0.75</td><td>53.4</td><td>0.29</td><td>2263.8</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.87</td><td>47.9</td><td>0.30</td><td><u>2636.8</u></td></tr>
+</tbody>
+</table></div></details>
+</details></div></section><section class="exp-panel" id="rate-distortion" aria-labelledby="title-rate-distortion"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="图 8">Figure 8</span></p><h3 id="title-rate-distortion"><span data-zh="达到相同 PSNR 需要多少高斯？">How many Gaussians deliver the same PSNR?</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="此处以保留的高斯数量占比作为码率。对每个基线，在其与 SplatQ 共有的 PSNR 区间内，采用 PCHIP 插值，对保留比例的对数差积分。正值表示达到相同重建质量时该基线需要更多高斯。">Here the rate is the retained fraction of Gaussians. For each baseline, the paper integrates the difference in log retention over its shared PSNR interval with SplatQ using PCHIP interpolation. A positive value means the baseline requires more Gaussians at matched quality.</span></p></div></div><div class="quant-bd-layout"><div class="figure-grid figure-single"><figure class="figure-card" id="figure-8">
+<h4 data-zh="图 8 · 相同 PSNR 下的高斯预算">Figure 8 · Gaussian budget at matched PSNR</h4>
+<a class="figure-preview" href="assets/experiment-figures/figure-08.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-08-preview.webp" loading="lazy" decoding="async" width="930" height="523" alt="Figure 8 · Gaussian budget at matched PSNR">
+</a>
+<figcaption>
+<p data-zh="五个子图分别在各方法与 SplatQ 的公共 PSNR 区间比较保留高斯的预算。正的 BD-rate 表示基线需要更高预算。Deep Blending 的嵌入图展示 LightGaussian 与 SplatQ 质量区间不重合的情况。">Five panels compare retained Gaussian counts over each method’s shared PSNR interval with SplatQ. Positive BD-rates indicate that the baseline needs a larger budget. The Deep Blending inset documents the non-overlapping LightGaussian comparison.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-08.png" target="_blank" rel="noopener" data-zh="查看完整大图 · PNG">Open full figure · PNG</a>
+</figcaption>
+</figure></div><div class="quant-bd-readout"><div class="table-scroll bd-table" role="region" aria-labelledby="bd-caption" tabindex="0"><table><caption id="bd-caption"><span data-zh="同等 PSNR 下的相对高斯预算（%）">Relative Gaussian budget at matched PSNR (%)</span></caption><thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="Mip-NeRF 360">Mip-NeRF 360</span></th><th scope="col"><span data-zh="Deep Blending">Deep Blending</span></th><th scope="col"><span data-zh="Tanks and Temples">Tanks and Temples</span></th><th scope="col"><span data-zh="NeRF Synthetic">NeRF Synthetic</span></th><th scope="col"><span data-zh="Ref-NeRF">Ref-NeRF</span></th></tr></thead><tbody><tr><th scope="row">SplatQ</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">LightGaussian</th><td>+66</td><td>N/A</td><td>+4</td><td>+217</td><td>+182</td></tr><tr><th scope="row">PUP</th><td>+40</td><td>+43</td><td>+92</td><td>+74</td><td>+44</td></tr><tr><th scope="row">MesonGS</th><td>+25</td><td>+31</td><td>−30</td><td>+35</td><td>+58</td></tr><tr><th scope="row">C3DGS</th><td>+19</td><td>+19</td><td>−25</td><td>+36</td><td>+62</td></tr><tr><th scope="row">EAGLES</th><td>+38</td><td>+27</td><td>+3</td><td>+30</td><td>+63</td></tr><tr><th scope="row">REFINE</th><td>+132</td><td>+93</td><td>+27</td><td>+204</td><td>+213</td></tr><tr><th scope="row">RAP</th><td>+65</td><td>+63</td><td>+0</td><td>+153</td><td>+165</td></tr><tr><th scope="row">CoreSet</th><td>+389</td><td>+234</td><td>+19</td><td>+282</td><td>+410</td></tr></tbody></table></div><p class="exp-text"><span data-zh="PUP 在五个基准上需要多保留 40% 至 92% 的高斯。在 Tanks and Temples 上，MesonGS 和 C3DGS 则分别少用 30% 和 25%。LightGaussian 与 SplatQ 在 Deep Blending 上的 PSNR 区间没有重叠，因此该项记为 N/A。">PUP requires 40% to 92% more Gaussians across the five benchmarks. On Tanks and Temples, MesonGS and C3DGS use 30% and 25% fewer, respectively. LightGaussian and SplatQ have no overlapping PSNR range on Deep Blending, so that entry is N/A.</span></p></div></div></section><section class="exp-panel" id="pruning-sweeps" aria-labelledby="title-pruning-sweeps"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="图 5、9–10">Figures 5, 9–10</span></p><h3 id="title-pruning-sweeps"><span data-zh="剪枝与微调预算如何影响重建质量？">Varying the pruning and fine-tuning budgets</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="比例扫描以 10 个百分点为间隔，将剪枝率从 10% 提高到 90%，并将微调步数从 0 变至 30k。轮数扫描固定最终剪枝率为 90%，考察 1 至 4 轮剪枝，每轮微调 5k–30k 步。若有 R 轮、每轮 T 步，总更新数为 R × T。">The ratio study removes 10% to 90% of the Gaussians in ten-percentage-point increments and varies fine-tuning from 0 to 30k steps. The rounds study fixes final pruning at 90% and evaluates one to four rounds with 5k–30k steps per round. For R rounds of T steps, the total number of updates is R × T.</span></p><p class="exp-text"><span data-zh="图 5 展示比例扫描在 10k 步的切片，以及轮数与微调预算的完整曲面。图 9 给出各个非零预算下的比例扫描，图 10 展示两轮剪枝的微调步数切片。在多数已测试设置下，SplatQ 的重建质量领先；在 Tanks and Temples 的少数设置中，部分指标由其他方法领先。">Figure 5 shows the 10k-step slice of the ratio study and the full round-by-budget sweep. Figure 9 expands the ratio study across nonzero budgets, and Figure 10 shows the two-round slice. Across the tested configurations, SplatQ leads the compared pruning methods in reconstruction quality in most settings. Some metrics on Tanks and Temples favor another method.</span></p></div></div><div class="figure-grid"><figure class="figure-card" id="figure-5">
+<h4 data-zh="图 5 · 剪枝比例、轮数与微调预算">Figure 5 · Removal percentage, pruning rounds and refinement</h4>
+<p class="figure-panel-label" data-zh="图 A · 剪枝比例">Panel A · Pruning percentage</p>
+<a class="figure-preview" href="assets/experiment-figures/figure-05a.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-05a-preview.webp" loading="lazy" decoding="async" width="930" height="477" alt="Figure 5 · Removal percentage, pruning rounds and refinement · Panel A · Pruning percentage">
+</a>
+<p class="figure-panel-label" data-zh="图 B · 剪枝轮数">Panel B · Pruning rounds</p>
+<a class="figure-preview" href="assets/experiment-figures/figure-05b.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-05b-preview.webp" loading="lazy" decoding="async" width="930" height="519" alt="Figure 5 · Removal percentage, pruning rounds and refinement · Panel B · Pruning rounds">
+</a>
+<figcaption>
+<p data-zh="图 A 在 10k 微调设置下改变剪枝比例。图 B 固定最终剪枝比例为 90%，同时改变剪枝轮数与每轮微调步数。">Panel A varies the removal percentage at the 10k refinement setting. Panel B fixes removal at 90% and varies the number of pruning rounds and the refinement steps per round.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-05a.png" target="_blank" rel="noopener" data-zh="查看图 A 大图 · PNG">Open panel A · PNG</a>
+<a class="figure-file" href="assets/experiment-figures/figure-05b.png" target="_blank" rel="noopener" data-zh="查看图 B 大图 · PNG">Open panel B · PNG</a>
+</figcaption>
+</figure><figure class="figure-card" id="figure-9">
+<h4 data-zh="图 9 · 剪枝比例与微调预算的联合影响">Figure 9 · Pruning ratio and fine-tuning together</h4>
+<a class="figure-preview" href="assets/experiment-figures/figure-09.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-09-preview.webp" loading="lazy" decoding="async" width="930" height="519" alt="Figure 9 · Pruning ratio and fine-tuning together">
+</a>
+<figcaption>
+<p data-zh="五个基准上的曲面给出剪枝比例与微调预算同时变化时的 PSNR、SSIM 和 LPIPS-VGG。SplatQ 使用模拟退火求解。">Across the five benchmarks, the surfaces show PSNR, SSIM and LPIPS-VGG as both the pruning percentage and refinement budget vary. SplatQ uses simulated annealing.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-09.png" target="_blank" rel="noopener" data-zh="查看完整大图 · PNG">Open full figure · PNG</a>
+</figcaption>
+</figure><figure class="figure-card" id="figure-10">
+<h4 data-zh="图 10 · 两轮剪枝中每轮微调的收益">Figure 10 · Refinement after each of two rounds</h4>
+<a class="figure-preview" href="assets/experiment-figures/figure-10.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-10-preview.webp" loading="lazy" decoding="async" width="930" height="477" alt="Figure 10 · Refinement after each of two rounds">
+</a>
+<figcaption>
+<p data-zh="固定两轮剪枝、最终删除 90% 的高斯后，每列展示一个基准上随每轮微调步数增加的质量变化。三行依次为 PSNR、SSIM 和 LPIPS-VGG。">At 90% final removal in two rounds, each column follows one benchmark as the number of refinement steps per round increases. The three rows report PSNR, SSIM and LPIPS-VGG.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-10.png" target="_blank" rel="noopener" data-zh="查看完整大图 · PNG">Open full figure · PNG</a>
+</figcaption>
+</figure></div><details class="result-table" id="archive-throughput">
+<summary><span data-zh="归档对照：渲染帧率与等总预算微调">Archived FPS and equal-budget refinement schedules</span></summary>
+<p class="table-note"><span data-zh="这份未编号的项目归档表取自 90% 剪枝轮次扫描。现行论文表 1 报告另一组 FPS 测量结果。">This unnumbered project-archive table uses the 90% pruning round sweep. The current paper reports a separate set of FPS measurements in Table 1.</span></p>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="archive-fps-caption"><table>
+<caption id="archive-fps-caption"><span data-zh="渲染帧率 · 两轮剪枝，每轮微调 10,000 步">Rendering throughput · 2 rounds, 10,000 refinement steps per round</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法 / FPS ↑">Method / FPS ↑</span></th><th scope="col">Mip-NeRF 360</th><th scope="col">Deep Blending</th><th scope="col">Tanks &amp; Temples</th><th scope="col">NeRF Synthetic</th><th scope="col">Ref-NeRF</th></tr></thead>
+<tbody>
+<tr><th scope="row">LightGaussian</th><td>581.33</td><td>775.02</td><td>1007.40</td><td>2698.31</td><td>2392.75</td></tr>
+<tr><th scope="row">PUP</th><td>771.76</td><td><strong>1249.40</strong></td><td>991.98</td><td>2524.54</td><td>2196.72</td></tr>
+<tr><th scope="row">REFINE</th><td>699.60</td><td>1078.79</td><td>741.34</td><td>2519.41</td><td>2424.35</td></tr>
+<tr><th scope="row">RAP</th><td>717.95</td><td>1050.30</td><td>825.38</td><td>2644.21</td><td>2618.52</td></tr>
+<tr><th scope="row"><strong>SplatQ</strong></th><td><strong>980.97</strong></td><td>1167.75</td><td><strong>1463.14</strong></td><td><strong>3279.21</strong></td><td><strong>2930.88</strong></td></tr>
+</tbody></table></div>
+<p class="table-note"><span data-zh="在五种有计时记录的方法中，SplatQ 在四个基准上 FPS 最高。在 Deep Blending 上，PUP 为 1,249.40 FPS，SplatQ 为 1,167.75 FPS。归档中每个设置仅有一个 SplatQ 帧率读数，未记录其对应的求解器。">Among the five timed methods, SplatQ has the highest FPS on four benchmarks. On Deep Blending, PUP reaches 1,249.40 FPS and SplatQ reaches 1,167.75 FPS. The archive gives one SplatQ FPS value per setting and leaves its solver unspecified.</span></p>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="archive-schedules-caption"><table>
+<caption id="archive-schedules-caption"><span data-zh="SplatQ 重建质量 · 微调总预算 20,000 步">SplatQ quality · 20,000 total refinement steps</span></caption>
+<thead><tr><th scope="col"><span data-zh="剪枝轮数">Rounds</span></th><th scope="col"><span data-zh="每轮微调步数">Steps per round</span></th><th scope="col"><span data-zh="微调总步数">Total steps</span></th><th scope="col">PSNR (dB) ↑</th><th scope="col">SSIM ↑</th><th scope="col">LPIPS-VGG ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>20,000</td><td>20,000</td><td>28.362</td><td>0.88122</td><td>0.18238</td></tr>
+<tr><th scope="row">2</th><td>10,000</td><td>20,000</td><td><strong>28.428</strong></td><td><strong>0.88374</strong></td><td><strong>0.17936</strong></td></tr>
+<tr><th scope="row">4</th><td>5,000</td><td>20,000</td><td>28.336</td><td>0.88208</td><td>0.18114</td></tr>
+</tbody></table></div>
+<p class="table-note"><span data-zh="重建质量使用模拟退火（SA）结果，并对五个数据集等权平均。在这三组归档调度中，两轮、每轮微调 10,000 步的 PSNR、SSIM 和 LPIPS-VGG 均最优。">Quality values use simulated annealing (SA) and weight the five datasets equally. Two rounds of 10,000 steps give the best PSNR, SSIM and LPIPS-VGG of the three archived schedules.</span></p>
+</details><details class="result-table" id="archive-sweeps"><summary><span data-zh="查看或下载项目归档中的扫描数据">Explore or download the project’s archived sweep data</span></summary><div id="sweep-explorer"></div></details></section><section class="exp-panel" id="spatial-quality" aria-labelledby="title-spatial-quality"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 17 · 图 4">Table 17 · Figure 4</span></p><h3 id="title-spatial-quality"><span data-zh="重建质量在图像各区域的分布">How reconstruction quality varies across patches</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="将每张测试图像划分为 16 × 16 个图块后，SplatQ 的图块 PSNR 方差和极差在五个基准的剪枝方法中均最低。SSIM 方差在四个基准上最低，SSIM 极差在 Mip-NeRF 360 和 NeRF Synthetic 上最低。">Each test view is divided into a 16 × 16 grid. SplatQ gives the smallest patch-PSNR variance and range among pruning methods on all five benchmarks. For SSIM, it has the lowest variance on four benchmarks and the smallest range on Mip-NeRF 360 and NeRF Synthetic.</span></p></div></div><div class="experiment-tables"><details class="result-table" id="table-17" open="">
+<summary><span data-zh="表 17 · 局部重建质量离散度">Table 17 · Spatial quality dispersion</span></summary>
+<p><span data-zh="局部 SSIM 采用 11 × 11 高斯窗口（σ = 1.5），在每个有效像素上对 RGB 三通道取平均。PSNR 在 16 × 16 个不重叠图块上计算。NeRF Synthetic 和 Ref-NeRF 剔除与图像边界连通的白色背景。">Local SSIM uses an 11 × 11 Gaussian window (σ = 1.5) and is averaged across RGB channels at each eligible pixel. PSNR is measured on a 16 × 16 grid of nonoverlapping patches. NeRF Synthetic and Ref-NeRF exclude boundary-connected white background.</span></p>
+<p><span data-zh="在每张图像内计算总体方差和极差（最大值减去最小值），再依次对视角和场景取平均。SSIM 统计量无单位。数值越小表明空间离散度越低。剪枝方法中最低和次低值分别加粗和加下划线，并列值一并标记。">Population variance and range (maximum minus minimum) are calculated per image, then averaged over views and scenes. SSIM statistics are unitless. Lower values indicate less dispersion. Bold and underlining mark the lowest and second-lowest results among pruned methods, including ties.</span></p>
+<details class="result-dataset" open="open"><summary>Mip-NeRF 360</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-17-dataset-1"><table>
+<caption id="table-17-dataset-1"><span data-zh="Mip-NeRF 360 · 局部重建质量离散度">Mip-NeRF 360 · Spatial quality dispersion</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="SSIM 方差 ↓">SSIM variance ↓</span></th><th scope="col"><span data-zh="PSNR 方差（dB²）↓">PSNR variance (dB²) ↓</span></th><th scope="col"><span data-zh="SSIM 极差 ↓">SSIM range ↓</span></th><th scope="col"><span data-zh="PSNR 极差（dB）↓">PSNR range (dB) ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>0.0288</strong></td><td><strong>18.76</strong></td><td><strong>1.5498</strong></td><td><strong>23.63</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>0.0304</u></td><td><u>21.25</u></td><td><u>1.5699</u></td><td>24.72</td></tr>
+<tr><th scope="row">RAP</th><td>0.0345</td><td>21.60</td><td>1.5965</td><td><u>24.59</u></td></tr>
+<tr><th scope="row">REFINE</th><td>0.0407</td><td>25.89</td><td>1.6290</td><td>25.64</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.0319</td><td>24.21</td><td>1.5770</td><td>25.64</td></tr>
+<tr><th scope="row">CoreSet</th><td>0.0365</td><td>26.38</td><td>1.5993</td><td>26.08</td></tr>
+<tr><th scope="row">EAGLES</th><td>0.0321</td><td>24.06</td><td>1.5708</td><td>25.71</td></tr>
+<tr><th scope="row">LightGS</th><td>0.0347</td><td>24.18</td><td>1.5792</td><td>25.49</td></tr>
+<tr><th scope="row">MesonGS</th><td>0.0315</td><td>23.80</td><td>1.5715</td><td>25.47</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>0.0298</td><td>22.73</td><td>1.5730</td><td>25.39</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Deep Blending</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-17-dataset-2"><table>
+<caption id="table-17-dataset-2"><span data-zh="Deep Blending · 局部重建质量离散度">Deep Blending · Spatial quality dispersion</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="SSIM 方差 ↓">SSIM variance ↓</span></th><th scope="col"><span data-zh="PSNR 方差（dB²）↓">PSNR variance (dB²) ↓</span></th><th scope="col"><span data-zh="SSIM 极差 ↓">SSIM range ↓</span></th><th scope="col"><span data-zh="PSNR 极差（dB）↓">PSNR range (dB) ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><u>0.0141</u></td><td><strong>23.13</strong></td><td><u>1.4574</u></td><td><strong>25.30</strong></td></tr>
+<tr><th scope="row">PUP</th><td><strong>0.0139</strong></td><td>23.55</td><td><strong>1.4489</strong></td><td><u>25.53</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.0170</td><td><u>23.25</u></td><td>1.5254</td><td>25.82</td></tr>
+<tr><th scope="row">REFINE</th><td>0.0221</td><td>25.84</td><td>1.5676</td><td>26.51</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.0152</td><td>24.04</td><td>1.4610</td><td>25.61</td></tr>
+<tr><th scope="row">CoreSet</th><td>0.0188</td><td>25.13</td><td>1.4964</td><td>25.93</td></tr>
+<tr><th scope="row">EAGLES</th><td>0.0155</td><td>24.22</td><td>1.4754</td><td>25.59</td></tr>
+<tr><th scope="row">LightGS</th><td>0.0171</td><td>25.07</td><td>1.4800</td><td>25.98</td></tr>
+<tr><th scope="row">MesonGS</th><td>0.0154</td><td>24.13</td><td>1.4848</td><td>25.60</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>0.0142</td><td>23.56</td><td>1.4881</td><td>25.65</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Tanks and Temples</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-17-dataset-3"><table>
+<caption id="table-17-dataset-3"><span data-zh="Tanks and Temples · 局部重建质量离散度">Tanks and Temples · Spatial quality dispersion</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="SSIM 方差 ↓">SSIM variance ↓</span></th><th scope="col"><span data-zh="PSNR 方差（dB²）↓">PSNR variance (dB²) ↓</span></th><th scope="col"><span data-zh="SSIM 极差 ↓">SSIM range ↓</span></th><th scope="col"><span data-zh="PSNR 极差（dB）↓">PSNR range (dB) ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>0.0412</strong></td><td><strong>30.41</strong></td><td>1.6367</td><td><strong>29.02</strong></td></tr>
+<tr><th scope="row">PUP</th><td>0.0496</td><td>33.55</td><td>1.6456</td><td><u>29.34</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.0471</td><td>31.07</td><td>1.6363</td><td>29.71</td></tr>
+<tr><th scope="row">REFINE</th><td>0.0560</td><td>33.47</td><td>1.6662</td><td>29.71</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.0432</td><td>31.74</td><td><u>1.6347</u></td><td>29.75</td></tr>
+<tr><th scope="row">CoreSet</th><td>0.0479</td><td>31.36</td><td>1.6644</td><td>29.40</td></tr>
+<tr><th scope="row">EAGLES</th><td>0.0456</td><td>33.00</td><td>1.6367</td><td>29.83</td></tr>
+<tr><th scope="row">LightGS</th><td>0.0457</td><td><u>31.02</u></td><td>1.6542</td><td>29.98</td></tr>
+<tr><th scope="row">MesonGS</th><td><u>0.0420</u></td><td>31.21</td><td><strong>1.6342</strong></td><td>29.68</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>0.0363</td><td>30.26</td><td>1.6496</td><td>29.02</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>NeRF Synthetic</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-17-dataset-4"><table>
+<caption id="table-17-dataset-4"><span data-zh="NeRF Synthetic · 局部重建质量离散度">NeRF Synthetic · Spatial quality dispersion</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="SSIM 方差 ↓">SSIM variance ↓</span></th><th scope="col"><span data-zh="PSNR 方差（dB²）↓">PSNR variance (dB²) ↓</span></th><th scope="col"><span data-zh="SSIM 极差 ↓">SSIM range ↓</span></th><th scope="col"><span data-zh="PSNR 极差（dB）↓">PSNR range (dB) ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>0.0263</strong></td><td><strong>54.39</strong></td><td><strong>1.2443</strong></td><td><strong>32.13</strong></td></tr>
+<tr><th scope="row">PUP</th><td>0.0274</td><td><u>58.33</u></td><td>1.2889</td><td><u>33.08</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.0378</td><td>58.82</td><td>1.4022</td><td>33.22</td></tr>
+<tr><th scope="row">REFINE</th><td>0.0422</td><td>62.86</td><td>1.4468</td><td>34.76</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.0272</td><td>59.90</td><td>1.2862</td><td>33.70</td></tr>
+<tr><th scope="row">CoreSet</th><td>0.0396</td><td>62.30</td><td>1.4173</td><td>34.95</td></tr>
+<tr><th scope="row">EAGLES</th><td>0.0270</td><td>59.77</td><td>1.2805</td><td>33.71</td></tr>
+<tr><th scope="row">LightGS</th><td>0.0415</td><td>62.70</td><td>1.4105</td><td>34.47</td></tr>
+<tr><th scope="row">MesonGS</th><td><u>0.0269</u></td><td>59.62</td><td><u>1.2699</u></td><td>33.71</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>0.0221</td><td>58.60</td><td>1.2315</td><td>33.71</td></tr>
+</tbody>
+</table></div></details>
+<details class="result-dataset"><summary>Ref-NeRF</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-17-dataset-5"><table>
+<caption id="table-17-dataset-5"><span data-zh="Ref-NeRF · 局部重建质量离散度">Ref-NeRF · Spatial quality dispersion</span></caption>
+<thead><tr><th scope="col"><span data-zh="方法">Method</span></th><th scope="col"><span data-zh="SSIM 方差 ↓">SSIM variance ↓</span></th><th scope="col"><span data-zh="PSNR 方差（dB²）↓">PSNR variance (dB²) ↓</span></th><th scope="col"><span data-zh="SSIM 极差 ↓">SSIM range ↓</span></th><th scope="col"><span data-zh="PSNR 极差（dB）↓">PSNR range (dB) ↓</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>0.0405</strong></td><td><strong>43.65</strong></td><td><u>1.5152</u></td><td><strong>29.93</strong></td></tr>
+<tr><th scope="row">PUP</th><td><u>0.0406</u></td><td><u>45.41</u></td><td>1.5167</td><td><u>30.14</u></td></tr>
+<tr><th scope="row">RAP</th><td>0.0446</td><td>46.98</td><td>1.5233</td><td>30.72</td></tr>
+<tr><th scope="row">REFINE</th><td>0.0502</td><td>54.61</td><td>1.5476</td><td>32.15</td></tr>
+<tr><th scope="row">C3DGS</th><td>0.0413</td><td>47.20</td><td>1.5161</td><td>30.87</td></tr>
+<tr><th scope="row">CoreSet</th><td>0.0527</td><td>52.29</td><td>1.5356</td><td>32.64</td></tr>
+<tr><th scope="row">EAGLES</th><td>0.0414</td><td>47.57</td><td>1.5158</td><td>31.45</td></tr>
+<tr><th scope="row">LightGS</th><td>0.0452</td><td>50.63</td><td>1.5165</td><td>31.46</td></tr>
+<tr><th scope="row">MesonGS</th><td>0.0410</td><td>46.60</td><td><strong>1.5113</strong></td><td>30.86</td></tr>
+<tr><th scope="row">3DGS (<span data-zh="未剪枝">unpruned</span>)</th><td>0.0413</td><td>49.37</td><td>1.5378</td><td>30.70</td></tr>
+</tbody>
+</table></div></details>
+</details></div><div class="figure-grid figure-single"><figure class="figure-card" id="figure-4">
+<h4 data-zh="图 4 · 整图质量与局部图块之间的差异">Figure 4 · How image quality varies across patches</h4>
+<a class="figure-preview" href="assets/experiment-figures/figure-04.png" target="_blank" rel="noopener">
+<img src="assets/experiment-figures/figure-04-preview.webp" loading="lazy" decoding="async" width="930" height="260" alt="Figure 4 · How image quality varies across patches">
+</a>
+<figcaption>
+<p data-zh="每张图像划分为 256 个图块。横轴表示图块 PSNR 方差，纵轴表示整图 PSNR。气泡面积表示图块 PSNR 极差，其大小仅可在同一基准内比较。">Each image is divided into 256 patches. The axes show patch-PSNR variance and full-image PSNR. Bubble area encodes the patch-PSNR range on a scale specific to each benchmark.</p>
+<a class="figure-file" href="assets/experiment-figures/figure-04.png" target="_blank" rel="noopener" data-zh="查看完整大图 · PNG">Open full figure · PNG</a>
+</figcaption>
+</figure></div></section><section class="exp-panel" id="experiment-protocol" aria-labelledby="title-experiment-protocol"><div class="quant-intro"><div class="exp-panel-heading"><p class="exp-ref"><span data-zh="表 5、7 · 图 2">Tables 5, 7 · Figure 2</span></p><h3 id="title-experiment-protocol"><span data-zh="数据集、指标与实现设置">Datasets, metrics and implementation</span></h3></div><div class="quant-intro-copy"><p class="exp-text"><span data-zh="27 个场景分别来自 Mip-NeRF 360（9 个）、Deep Blending（2 个）、Tanks and Temples（2 个）、NeRF Synthetic（8 个）及 Ref-NeRF/Shiny Blender（6 个）。每个基准先对场景求平均，再对五个基准等权计算宏平均。">The 27 scenes come from Mip-NeRF 360 (9), Deep Blending (2), Tanks and Temples (2), NeRF Synthetic (8) and Ref-NeRF/Shiny Blender (6). Scene means are averaged within each benchmark. The macro score weights each of the five benchmarks equally.</span></p><p class="exp-text"><span data-zh="各方法从训练 30k 步的同一个 3DGS 模型出发。第一轮剪掉原始高斯的 80%，第二轮剪掉剩余高斯的一半。每轮微调 10k 步，关闭增密。FPS 在 RTX 5090 上测量，预热 10 个视角后对三次评估取平均。">The shared starting 3DGS model is trained for 30k steps. The first pass removes 80% of the original Gaussians and the second removes half of the survivors. Each pass includes 10k refinement steps with densification disabled. FPS is measured on an RTX 5090 after a 10-view warm-up, averaging three evaluation passes.</span></p></div></div><div class="experiment-tables"><details class="result-table" id="table-7">
+<summary><span class="table-number" data-zh="表 7">Table 7</span> <span data-zh="分块、响应与预算设置">Partitioning, response, and budget settings</span></summary>
+<div class="table-scroll" tabindex="0"><table>
+<caption><span data-zh="分块、不透明度响应计算和预算分配使用的参数。">Parameters for partitioning, opacity-response computation, and budget allocation.</span></caption>
+<thead><tr><th scope="col"><span data-zh="参数">Parameter</span></th><th scope="col"><span data-zh="取值">Setting</span></th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="最大块大小 M">Maximum block size M</span></th><td>512</td></tr>
+<tr><th scope="row"><span data-zh="每遍搜索中每个高斯的邻居数 k">Neighbors per Gaussian per pass k</span></th><td>4</td></tr>
+<tr><th scope="row"><span data-zh="比较组大小上限">Comparison group size limit</span></th><td>512</td></tr>
+<tr><th scope="row"><span data-zh="空间搜索遍数">Spatial passes</span></th><td>2</td></tr>
+<tr><th scope="row"><span data-zh="块生长的最大迭代次数">Maximum growth iterations</span></th><td>16</td></tr>
+<tr><th scope="row"><span data-zh="响应计算使用的视角">Response views</span></th><td><span data-zh="全部训练视角">All training views</span></td></tr>
+<tr><th scope="row"><span data-zh="响应图像的宽度和高度">Response image width and height</span></th><td><span data-zh="输入图像的宽度和高度各除以 4">Each input dimension divided by 4</span></td></tr>
+<tr><th scope="row"><span data-zh="每个块在每个视角下的像素数上限">Pixel cap per block per view</span></th><td>256</td></tr>
+<tr><th scope="row"><span data-zh="预算平滑参数 β">Budget smoothing β</span></th><td>3</td></tr>
+<tr><th scope="row"><span data-zh="预算伪计数">Budget pseudocount</span> <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>ε</mi><mi>a</mi></msub></math></th><td>1</td></tr>
+<tr><th scope="row"><span data-zh="球谐函数阶数">Spherical-harmonic degree</span></th><td>3</td></tr>
+</tbody>
+</table></div>
+</details><details class="result-table" id="table-5">
+<summary><span class="table-number" data-zh="表 5">Table 5</span> <span data-zh="方法符号">Method notation</span></summary>
+<div class="table-scroll" tabindex="0"><table>
+<caption><span data-zh="SplatQ 的主要符号。其余标量参数在论文中首次出现时定义。">Principal symbols used in SplatQ. Other scalar parameters are defined where they first appear in the paper.</span></caption>
+<thead><tr><th scope="col"><span data-zh="符号">Symbol</span></th><th scope="col"><span data-zh="含义">Meaning</span></th></tr></thead>
+<tbody>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="script">G</mi><mo>,</mo><mi>N</mi><mo>,</mo><mi>K</mi></math></th><td><span data-zh="当前高斯模型、该模型的高斯数和本轮剪枝的目标保留数。">Current Gaussian model, its Gaussian count, and target retained count for the current pruning round.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">x</mi><mi>b</mi></msub><mo>,</mo><msub><mi mathvariant="bold">z</mi><mi>b</mi></msub></math></th><td><span data-zh="块内保留向量和删除向量均属于 ">Block retention and deletion vectors in </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>}</mo></mrow><msub><mi>n</mi><mi>b</mi></msub></msup></math><span data-zh="，满足 ">, with </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">z</mi><mi>b</mi></msub><mo>=</mo><mi mathvariant="bold">1</mi><mo>−</mo><msub><mi mathvariant="bold">x</mi><mi>b</mi></msub></math><span data-zh="。局部推导中省略块下标。">. Subscripts are omitted in local derivations.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="script">C</mi><mi>b</mi></msub><mo>,</mo><msub><mi>n</mi><mi>b</mi></msub><mo>,</mo><mi>M</mi></math></th><td><span data-zh="块 ">Gaussian index set in block </span><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math><span data-zh=" 的高斯索引集合、块大小 ">, its size </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>n</mi><mi>b</mi></msub><mo>=</mo><mo>|</mo><msub><mi mathvariant="script">C</mi><mi>b</mi></msub><mo>|</mo></math><span data-zh="，以及允许的最大块大小。">, and the maximum allowed block size.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi><mo>,</mo><msub><mi>K</mi><mi>b</mi></msub></math></th><td><span data-zh="块数与块保留预算。预算由全局 Top-K 在该块中的初始计数更新为最终整数配额。">Number of blocks and retention budget for a block. The budget is updated from its initial Top-K count to the final integer quota.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="bold">η</mi></math></th><td><span data-zh="连续不透明度乘子，取值范围为 ">Continuous opacity multipliers in </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></mrow><mi>N</mi></msup></math><span data-zh="。">.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>v</mi><mo>,</mo><mi>p</mi><mo>,</mo><mi>q</mi></math></th><td><span data-zh="相机、像素和 RGB 通道的索引。">Camera, pixel, and RGB channel indices.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>L</mi><mrow><mi>v</mi><mi>p</mi></mrow></msub><mo>,</mo><msub><mi>g</mi><mi>ℓ</mi></msub></math></th><td><span data-zh="覆盖视角 v 下像素 p 的高斯数量，以及该像素深度排序中第 ℓ 个高斯的全局索引。">Number of Gaussians covering pixel p in view v, and the global ID of the Gaussian at depth rank ℓ for that pixel.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mrow><mi>v</mi><mi>p</mi><mi>q</mi></mrow></msub><mo>(</mo><mi mathvariant="bold">η</mi><mo>)</mo></mrow></math></th><td><span data-zh="在完整场景中应用不透明度乘子 η 后，视角 v 下像素 p 的 RGB 通道 q 的渲染值。">Rendered value of RGB channel q at pixel p in view v, evaluated in the full scene with opacity multipliers η.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="script">P</mi><mi>b</mi></msub><mo>,</mo><msub><mi>m</mi><mi>b</mi></msub></math></th><td><span data-zh="块 b 中选取的视角–像素对，以及相应的采样通道数 ">Selected view–pixel pairs for block b and the corresponding number of sampled channels, </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>m</mi><mi>b</mi></msub><mo>=</mo><mn>3</mn><mo>|</mo><msub><mi mathvariant="script">P</mi><mi>b</mi></msub><mo>|</mo></math><span data-zh="。">.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>J</mi><mi>b</mi></msub><mo>,</mo><msub><mi>R</mi><mi>b</mi></msub></math></th><td><span data-zh="采样不透明度雅可比矩阵 ">Sampled opacity Jacobian </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>J</mi><mi>b</mi></msub><mo>∈</mo><msup><mi mathvariant="normal">ℝ</mi><mrow><msub><mi>m</mi><mi>b</mi></msub><mo>×</mo><msub><mi>n</mi><mi>b</mi></msub></mrow></msup></math><span data-zh=" 及其 Gram 矩阵 "> and its Gram matrix </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>R</mi><mi>b</mi></msub><mo>=</mo><msup><msub><mi>J</mi><mi>b</mi></msub><mi mathvariant="normal">T</mi></msup><msub><mi>J</mi><mi>b</mi></msub><mo>∈</mo><msup><mi mathvariant="normal">ℝ</mi><mrow><msub><mi>n</mi><mi>b</mi></msub><mo>×</mo><msub><mi>n</mi><mi>b</mi></msub></mrow></msup></math><span data-zh="。">.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>D</mi><mi>i</mi></msub></math></th><td><span data-zh="分配得分 ">Allocation score </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mrow><mo>(</mo><msub><mi>R</mi><mi>b</mi></msub><mo>)</mo></mrow><mrow><mi>i</mi><mi>i</mi></mrow></msub></math><span data-zh="，对应的高斯满足 "> for Gaussian </span><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>i</mi><mo>∈</mo><msub><mi mathvariant="script">C</mi><mi>b</mi></msub></math><span data-zh="。该值为所有采样通道的不透明度响应平方和。">. It is the sum of squared opacity responses across sampled channels.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mover accent="true"><mi>K</mi><mo>^</mo></mover><mi>b</mi></msub></math></th><td><span data-zh="对数平滑得到的连续块配额。">Continuous block quota obtained by logarithmic smoothing.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>ε</mi><mi>a</mi></msub><mo>,</mo><mi>β</mi></math></th><td><span data-zh="用于处理零初始预算的伪计数，以及对数平滑参数。">Pseudocount for handling zero initial budgets, and logarithmic smoothing parameter.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>λ</mi></math></th><td><span data-zh="计数惩罚项 ">Coefficient of the count penalty </span><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mi mathvariant="bold">1</mi><mi mathvariant="normal">T</mi></msup><msub><mi mathvariant="bold">x</mi><mi>b</mi></msub><mo>−</mo><msub><mi>K</mi><mi>b</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></math><span data-zh=" 的系数。">.</span></td></tr>
+<tr><th scope="row"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi><mo>,</mo><msup><mi>I</mi><mi mathvariant="normal">gt</mi></msup></math></th><td><span data-zh="微调损失使用的同一训练视角的渲染图像和监督图像。">Rendered image and supervision image of a training view used in the refinement loss.</span></td></tr>
+</tbody>
+</table></div>
+</details></div><p class="related-figure"><a href="#figure-2"><span data-zh="查看图 2 的完整流程">View the illustrated pipeline in Figure 2</span></a></p></section></div></div></div></section>
+<section class="appendix-comparisons" id="appendix-comparisons" aria-labelledby="appendix-title">
+<header class="appendix-head wrap">
+<div class="section-label"><i></i><span data-zh="表 12–13 · 图 6–7、11–19">Tables 12–13 · Figures 6–7, 11–19</span></div>
+<h2 class="section-title" id="appendix-title" data-zh="附录图像对比">Appendix image comparisons</h2>
+<nav class="appendix-index" aria-label="Appendix figures"><a href="#figure-6" data-zh="表 12 与图 6 · 两两交互">Table 12 &amp; Figure 6 · Pairwise interactions</a><a href="#figure-7" data-zh="表 13 与图 7 · 零微调基线">Table 13 &amp; Figure 7 · Zero fine-tuning</a><a href="#scene-atlas" data-zh="图 11–19 · 渲染与误差图集">Figures 11–19 · Rendering and residual atlas</a></nav>
+</header><div class="visual-spread appendix-visuals" id="appendix-render-comparisons"><div class="wrap spread-wrap appendix-wipes"><section class="exp-panel zero-appendix-results" id="zero-refinement" aria-labelledby="title-zero-refinement"><div class="exp-panel-heading zero-intro"><p class="exp-ref"><span data-zh="表 12–13 · 图 6–7">Tables 12–13 · Figures 6–7</span></p><h3 id="title-zero-refinement"><span data-zh="零微调剪枝">Pruning without fine-tuning</span></h3><p class="exp-text" data-zh="两组实验均删除 80% 的高斯，并直接评估剪枝后的模型。表格给出数据集均值，滑块标注的是所示视角的 PSNR。">Both experiments remove 80% of the Gaussians and evaluate the resulting model without fine-tuning. The tables give dataset means. The sliders show the PSNR of each individual view.</p></div><article id="figure-6" class="spread-block zero-study" aria-labelledby="title-figure-6"><p class="exp-ref" data-zh="表 12 · 图 6">Table 12 · Figure 6</p><div class="spread-block-heading"><h4 data-zh="两两交互项的影响" id="title-figure-6">Effect of pairwise interactions</h4><a class="spread-plate-link" target="_blank" rel="noopener" href="assets/experiment-figures/figure-06.pdf"><span data-zh="完整图版">Full figure</span></a></div>
+<p class="spread-desc" data-zh="使用相同的预训练模型、分块和块配额，单轮剪枝后，完整二次目标相较于仅对角项选择，使 Mip-NeRF 360 的平均 PSNR 从 21.57 提高至 21.91 dB（+0.34），Deep Blending 从 26.51 提高至 26.81 dB（+0.30），Tanks and Temples 从 18.71 提高至 18.99 dB（+0.28）。">After one pruning round with the same pretrained model, partitions and block quotas, the full quadratic objective raises mean PSNR over diagonal-only selection from 21.57 to 21.91 dB on Mip-NeRF 360 (+0.34), 26.51 to 26.81 dB on Deep Blending (+0.30), and 18.71 to 18.99 dB on Tanks and Temples (+0.28).</p>
+<div class="paper-wipe" data-comparison-key="pairwise"></div><div class="experiment-tables"><details class="result-table appendix-data-table" id="table-12" open="open">
+<summary id="table12"><span class="table-number" data-zh="表 12">Table 12</span> <span data-zh="单独检验两两交互项">Isolating pairwise interactions</span></summary>
+<p class="table-note"><span data-zh="单轮剪去 80% 的高斯，微调步数为零。两种目标函数使用相同的预训练模型、分块与配额。数值为各数据集均值，LPIPS 采用 VGG。粗体为较优值。">One round removes 80% of Gaussians with zero fine-tuning. Both objectives use the same pretrained models, blocks and quotas. Values are dataset means. LPIPS uses VGG. Bold marks the better value.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-12-1" tabindex="0"><table><caption id="cap-12-1"><span data-zh="表 12 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 12 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="目标函数">Objective</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span data-zh="仅对角项">Diagonal</span></th><td>21.57</td><td>0.6848</td><td>0.3330</td><td>26.51</td><td>0.8543</td><td>0.3018</td><td>18.71</td><td>0.7195</td><td>0.2871</td></tr>
+<tr><th scope="row"><span data-zh="含两两交互的二次目标">Quadratic</span></th><td><strong>21.91</strong></td><td><strong>0.6890</strong></td><td><strong>0.3272</strong></td><td><strong>26.81</strong></td><td><strong>0.8572</strong></td><td><strong>0.2984</strong></td><td><strong>18.99</strong></td><td><strong>0.7215</strong></td><td><strong>0.2844</strong></td></tr>
+</tbody>
+</table></div>
+</details></div><noscript><div class="wipe-fallback-sources"><details><summary data-zh="Dr. Johnson · 图 6">Dr. Johnson · Figure 6</summary><ul><li><a href="assets/visual-spread/fig6-drjohnson-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig6-drjohnson-quadratic.webp" target="_blank" rel="noopener"><span data-zh="完整二次项（SA） · 26.32 dB">Quadratic (SA) · 26.32 dB</span></a></li><li><a href="assets/visual-spread/fig6-drjohnson-diagonal.webp" target="_blank" rel="noopener"><span data-zh="仅对角项 · 23.99 dB">Diagonal only · 23.99 dB</span></a></li></ul></details><details><summary data-zh="Garden · 图 6">Garden · Figure 6</summary><ul><li><a href="assets/visual-spread/fig6-garden-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig6-garden-quadratic.webp" target="_blank" rel="noopener"><span data-zh="完整二次项（SA） · 21.81 dB">Quadratic (SA) · 21.81 dB</span></a></li><li><a href="assets/visual-spread/fig6-garden-diagonal.webp" target="_blank" rel="noopener"><span data-zh="仅对角项 · 20.82 dB">Diagonal only · 20.82 dB</span></a></li></ul></details><details><summary data-zh="Train · 图 6">Train · Figure 6</summary><ul><li><a href="assets/visual-spread/fig6-train-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig6-train-quadratic.webp" target="_blank" rel="noopener"><span data-zh="完整二次项（SA） · 20.84 dB">Quadratic (SA) · 20.84 dB</span></a></li><li><a href="assets/visual-spread/fig6-train-diagonal.webp" target="_blank" rel="noopener"><span data-zh="仅对角项 · 20.51 dB">Diagonal only · 20.51 dB</span></a></li></ul></details></div></noscript></article><article id="figure-7" class="spread-block zero-study" aria-labelledby="title-figure-7"><p class="exp-ref" data-zh="表 13 · 图 7">Table 13 · Figure 7</p><div class="spread-block-heading"><h4 data-zh="零微调下的 SplatQ、LightGaussian 与 PUP" id="title-figure-7">SplatQ, LightGaussian and PUP without fine-tuning</h4><a class="spread-plate-link" target="_blank" rel="noopener" href="assets/experiment-figures/figure-07.png"><span data-zh="完整图版">Full figure</span></a></div>
+<p data-zh="在五个数据集上，SplatQ 均取得最高 PSNR、最高 SSIM 和最低 LPIPS。以每个数据集上 PSNR 较高的基线为参照，SplatQ 在 Mip-NeRF 360、Deep Blending、Tanks and Temples、NeRF Synthetic 和 Ref-NeRF 上分别高出 0.41、0.18、0.32、0.71 和 1.99 dB。图 7 中的红框放大了各方法的同一区域。" class="spread-desc">SplatQ achieves the highest PSNR and SSIM and the lowest LPIPS on all five datasets. Its PSNR exceeds the stronger of the two baselines by 0.41 dB on Mip-NeRF 360, 0.18 dB on Deep Blending, 0.32 dB on Tanks and Temples, 0.71 dB on NeRF Synthetic and 1.99 dB on Ref-NeRF. The red rectangles in Figure 7 magnify matched regions.</p><div class="paper-wipe" data-comparison-key="zeroshot"></div><div class="experiment-tables"><details class="result-table appendix-data-table" id="table-13" open="open">
+<summary id="table13"><span class="table-number" data-zh="表 13">Table 13</span> <span data-zh="零微调下的重建质量">Reconstruction without fine-tuning</span></summary>
+<p class="table-note"><span data-zh="各方法均剪去 80% 的高斯，微调步数为零。粗体与下划线分别标出最优值与次优值。">All methods remove 80% of Gaussians without fine-tuning. Bold marks the best displayed value, and underlining marks second place.</span></p>
+<div class="table-scroll" role="region" aria-labelledby="cap-13-1" tabindex="0"><table><caption id="cap-13-1"><span data-zh="表 13 · Mip-NeRF 360、Deep Blending、Tanks and Temples">Table 13 · Mip-NeRF 360, Deep Blending, Tanks and Temples</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="方法">Method</span></th><th scope="colgroup" colspan="3">Mip-NeRF 360</th><th scope="colgroup" colspan="3">Deep Blending</th><th scope="colgroup" colspan="3">Tanks and Temples</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>21.91</strong></td><td><strong>0.6890</strong></td><td><strong>0.3272</strong></td><td><strong>26.81</strong></td><td><strong>0.8572</strong></td><td><strong>0.2984</strong></td><td><strong>18.99</strong></td><td><strong>0.7215</strong></td><td><strong>0.2844</strong></td></tr>
+<tr><th scope="row">LightGS</th><td><u>21.50</u></td><td><u>0.6582</u></td><td>0.3475</td><td><u>26.63</u></td><td><u>0.8469</u></td><td><u>0.3119</u></td><td><u>18.67</u></td><td><u>0.7147</u></td><td><u>0.2957</u></td></tr>
+<tr><th scope="row">PUP</th><td>19.03</td><td>0.6560</td><td><u>0.3364</u></td><td>25.01</td><td>0.8403</td><td>0.3173</td><td>16.22</td><td>0.6913</td><td>0.3050</td></tr>
+</tbody>
+</table></div>
+<div class="table-scroll" role="region" aria-labelledby="cap-13-2" tabindex="0"><table><caption id="cap-13-2"><span data-zh="表 13 · NeRF Synthetic、Ref-NeRF">Table 13 · NeRF Synthetic, Ref-NeRF</span></caption>
+<colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+<thead><tr><th scope="col" rowspan="2"><span data-zh="方法">Method</span></th><th scope="colgroup" colspan="3">NeRF Synthetic</th><th scope="colgroup" colspan="3">Ref-NeRF</th></tr>
+<tr><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th><th scope="col"><span data-zh="PSNR（dB）↑">PSNR (dB) ↑</span></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead>
+<tbody>
+<tr><th scope="row">SplatQ</th><td><strong>25.89</strong></td><td><strong>0.9205</strong></td><td><strong>0.0698</strong></td><td><strong>26.80</strong></td><td><strong>0.9142</strong></td><td><strong>0.1206</strong></td></tr>
+<tr><th scope="row">LightGS</th><td>24.08</td><td>0.9106</td><td>0.0793</td><td>23.08</td><td><u>0.8999</u></td><td>0.1368</td></tr>
+<tr><th scope="row">PUP</th><td><u>25.18</u></td><td><u>0.9192</u></td><td><u>0.0760</u></td><td><u>24.81</u></td><td>0.8992</td><td><u>0.1352</u></td></tr>
+</tbody>
+</table></div>
+</details></div><noscript><div class="wipe-fallback-sources"><details><summary data-zh="Bonsai · 图 7">Bonsai · Figure 7</summary><ul><li><a href="assets/visual-spread/fig7-bonsai-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig7-bonsai-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ · 29.18 dB">SplatQ · 29.18 dB</span></a></li><li><a href="assets/visual-spread/fig7-bonsai-lightgs.webp" target="_blank" rel="noopener"><span data-zh="LightGS · 26.71 dB">LightGS · 26.71 dB</span></a></li><li><a href="assets/visual-spread/fig7-bonsai-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP · 13.59 dB">PUP · 13.59 dB</span></a></li></ul></details><details><summary data-zh="Kitchen · 图 7">Kitchen · Figure 7</summary><ul><li><a href="assets/visual-spread/fig7-kitchen-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig7-kitchen-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ · 27.41 dB">SplatQ · 27.41 dB</span></a></li><li><a href="assets/visual-spread/fig7-kitchen-lightgs.webp" target="_blank" rel="noopener"><span data-zh="LightGS · 23.13 dB">LightGS · 23.13 dB</span></a></li><li><a href="assets/visual-spread/fig7-kitchen-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP · 13.24 dB">PUP · 13.24 dB</span></a></li></ul></details><details><summary data-zh="Counter · 图 7">Counter · Figure 7</summary><ul><li><a href="assets/visual-spread/fig7-counter-gt.webp" target="_blank" rel="noopener"><span data-zh="真实图像">Ground truth</span></a></li><li><a href="assets/visual-spread/fig7-counter-ours.webp" target="_blank" rel="noopener"><span data-zh="SplatQ · 25.49 dB">SplatQ · 25.49 dB</span></a></li><li><a href="assets/visual-spread/fig7-counter-lightgs.webp" target="_blank" rel="noopener"><span data-zh="LightGS · 21.18 dB">LightGS · 21.18 dB</span></a></li><li><a href="assets/visual-spread/fig7-counter-pup.webp" target="_blank" rel="noopener"><span data-zh="PUP · 14.19 dB">PUP · 14.19 dB</span></a></li></ul></details></div></noscript></article></section></div></div><div class="atlas-region"><section class="scene-atlas wrap" id="scene-atlas" aria-labelledby="atlas-title">
+<div class="atlas-intro">
+<div class="section-label"><i></i><span data-zh="图 11–19">Figures 11–19</span></div><h2 id="atlas-title" data-zh="渲染与误差图集">Rendering and residual atlas</h2>
+<p data-zh="比较不同剪枝方法在同一测试视角下的结果。选择下方视角，可查看对应的渲染图与误差图。">Compare the same test view across pruning methods. Select a view below to inspect its rendering and error map.</p>
+</div>
+<div id="atlas-viewer" class="atlas-viewer" aria-labelledby="atlas-view-title">
+<div class="atlas-toolbar">
+<h4 id="atlas-view-title" tabindex="-1" aria-live="polite" data-zh="Mip-NeRF 360 · 图 12 左侧视角">Mip-NeRF 360 · Figure 12, left view</h4>
+<div class="atlas-select-wrap">
+<label for="atlas-method-select" data-zh="对比方法">Compare with</label>
+<select id="atlas-method-select"><option value="pup">PUP</option><option value="rap">RAP</option><option value="refine">REFINE</option><option value="c3dgs">C3DGS</option><option value="coreset">CoreSet</option><option value="eagles">EAGLES</option><option value="lightgs">LightGS</option><option value="mesongs">MesonGS</option><option value="gt" data-zh="真实图像">Ground truth</option></select></div></div>
+<div class="atlas-comparison">
+<div class="atlas-side" data-atlas-side="splatq">
+<h5 class="atlas-method"><span class="atlas-mark" aria-hidden="true"></span><span data-atlas-method="splatq">SplatQ</span></h5><div class="atlas-pair">
+<figure class="atlas-sample"><figcaption data-atlas-label="splatq-rgb" data-zh="RGB 渲染">RGB rendering</figcaption><img src="assets/atlas/12l-splatq-rgb.webp" width="333" height="219" alt="SplatQ RGB rendering" decoding="async" loading="lazy" data-atlas-image="splatq-rgb"></figure>
+<figure class="atlas-sample"><figcaption data-atlas-label="splatq-error" data-zh="平均绝对 RGB 误差">Mean absolute RGB error</figcaption><img src="assets/atlas/12l-splatq-error.webp" width="333" height="219" alt="SplatQ mean absolute RGB error" decoding="async" loading="lazy" data-atlas-image="splatq-error"></figure>
+</div></div>
+<div class="atlas-side" data-atlas-side="comparison">
+<h5 class="atlas-method"><span class="atlas-mark" aria-hidden="true"></span><span data-atlas-method="comparison">PUP</span></h5><div class="atlas-pair">
+<figure class="atlas-sample"><figcaption data-atlas-label="comparison-rgb" data-zh="RGB 渲染">RGB rendering</figcaption><img src="assets/atlas/12l-pup-rgb.webp" width="333" height="219" alt="PUP RGB rendering" decoding="async" loading="lazy" data-atlas-image="comparison-rgb"></figure>
+<figure class="atlas-sample"><figcaption data-atlas-label="comparison-error" data-zh="平均绝对 RGB 误差">Mean absolute RGB error</figcaption><img src="assets/atlas/12l-pup-error.webp" width="333" height="219" alt="PUP mean absolute RGB error" decoding="async" loading="lazy" data-atlas-image="comparison-error"></figure>
+</div></div>
+</div>
+<div class="atlas-caption"><div class="atlas-key">
+<span class="atlas-key-title" data-zh="RGB 误差">RGB error</span>
+<span data-zh="低">Low</span>
+<img src="assets/atlas/error-ramp.png" width="84" height="6" alt="">
+<span data-zh="高">High</span>
+</div>
+<div class="atlas-key" id="atlas-frequency-key" hidden>
+<span class="atlas-key-title" data-zh="图像频率">Image frequency</span>
+<span data-zh="低">Low</span>
+<img src="assets/atlas/frequency-ramp.png" width="84" height="6" alt="">
+<span data-zh="高">High</span>
+</div>
+<a href="assets/experiment-figures/figure-12.pdf" id="atlas-original" target="_blank" rel="noopener" data-zh="查看原始图 12 · PDF">Open Figure 12 · PDF</a>
+</div><p id="atlas-error-message" class="atlas-error-message" role="status" hidden></p></div>
+<div class="atlas-bank-list">
+<div class="atlas-bank">
+<div class="atlas-bank-header"><h4>Mip-NeRF 360</h4><div class="atlas-source-links">
+<span data-zh="原始图版">Source figures</span>
+<a href="assets/experiment-figures/figure-11.pdf" target="_blank" rel="noopener" aria-label="Mip-NeRF 360, Figure 11, PDF">11</a>
+<a href="assets/experiment-figures/figure-12.pdf" target="_blank" rel="noopener" aria-label="Mip-NeRF 360, Figure 12, PDF">12</a>
+<a href="assets/experiment-figures/figure-13.pdf" target="_blank" rel="noopener" aria-label="Mip-NeRF 360, Figure 13, PDF">13</a>
+</div></div>
+<div class="atlas-card-grid">
+<button type="button" class="atlas-card" id="figure-11" data-atlas-view="11l" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/11l-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 11 · 左侧">Fig. 11 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="11r" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/11r-splatq-rgb.webp" width="331" height="219" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 11 · 右侧">Fig. 11 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-12" data-atlas-view="12l" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="true"><img src="assets/atlas/12l-splatq-rgb.webp" width="333" height="219" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 12 · 左侧">Fig. 12 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="12r" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/12r-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 12 · 右侧">Fig. 12 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-13" data-atlas-view="13l" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/13l-splatq-rgb.webp" width="333" height="219" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 13 · 左侧">Fig. 13 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="13r" data-atlas-dataset="Mip-NeRF 360" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/13r-splatq-rgb.webp" width="331" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 13 · 右侧">Fig. 13 · right</span><i aria-hidden="true"></i></span></button>
+</div></div>
+<div class="atlas-bank">
+<div class="atlas-bank-header"><h4>Deep Blending</h4><div class="atlas-source-links">
+<span data-zh="原始图版">Source figures</span>
+<a href="assets/experiment-figures/figure-14.pdf" target="_blank" rel="noopener" aria-label="Deep Blending, Figure 14, PDF">14</a>
+<a href="assets/experiment-figures/figure-15.pdf" target="_blank" rel="noopener" aria-label="Deep Blending, Figure 15, PDF">15</a>
+<a href="assets/experiment-figures/figure-16.pdf" target="_blank" rel="noopener" aria-label="Deep Blending, Figure 16, PDF">16</a>
+</div></div>
+<div class="atlas-card-grid">
+<button type="button" class="atlas-card" id="figure-14" data-atlas-view="14l" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/14l-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 14 · 左侧">Fig. 14 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="14r" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/14r-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 14 · 右侧">Fig. 14 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-15" data-atlas-view="15l" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/15l-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 15 · 左侧">Fig. 15 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="15r" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/15r-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 15 · 右侧">Fig. 15 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-16" data-atlas-view="16l" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/16l-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 16 · 左侧">Fig. 16 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="16r" data-atlas-dataset="Deep Blending" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/16r-splatq-rgb.webp" width="335" height="220" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 16 · 右侧">Fig. 16 · right</span><i aria-hidden="true"></i></span></button>
+</div></div>
+<div class="atlas-bank">
+<div class="atlas-bank-header"><h4>Tanks and Temples</h4><div class="atlas-source-links">
+<span data-zh="原始图版">Source figures</span>
+<a href="assets/experiment-figures/figure-17.pdf" target="_blank" rel="noopener" aria-label="Tanks and Temples, Figure 17, PDF">17</a>
+<a href="assets/experiment-figures/figure-18.pdf" target="_blank" rel="noopener" aria-label="Tanks and Temples, Figure 18, PDF">18</a>
+<a href="assets/experiment-figures/figure-19.pdf" target="_blank" rel="noopener" aria-label="Tanks and Temples, Figure 19, PDF">19</a>
+</div></div>
+<div class="atlas-card-grid">
+<button type="button" class="atlas-card" id="figure-17" data-atlas-view="17l" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/17l-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 17 · 左侧">Fig. 17 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="17r" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/17r-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 17 · 右侧">Fig. 17 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-18" data-atlas-view="18l" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/18l-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 18 · 左侧">Fig. 18 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="18r" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/18r-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 18 · 右侧">Fig. 18 · right</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" id="figure-19" data-atlas-view="19l" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/19l-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 19 · 左侧">Fig. 19 · left</span><i aria-hidden="true"></i></span></button>
+<button type="button" class="atlas-card" data-atlas-view="19r" data-atlas-dataset="Tanks and Temples" aria-controls="atlas-viewer" aria-pressed="false"><img src="assets/atlas/19r-splatq-rgb.webp" width="354" height="197" alt="" loading="lazy" decoding="async"><span class="atlas-card-title"><span data-zh="图 19 · 右侧">Fig. 19 · right</span><i aria-hidden="true"></i></span></button>
+</div></div>
+</div>
+</section></div></section>
+<section id="paper" class="content-section wrap paper-section" aria-labelledby="paper-heading">
+<h2 id="paper-heading" class="section-title" data-zh="论文">Paper</h2>
+<div class="paper-download">
+<p class="paper-download-title" data-zh="SplatQ：基于二次选择的局部交互感知 3D 高斯剪枝">SplatQ: Local Interaction-Aware Pruning of 3D Gaussian Splatting via Quadratic Selection</p>
+<div class="paper-actions"><a class="btn primary" href="assets/splatq-paper.pdf?v=cc82a73289a1" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.8h8l4 4V21H6z"></path><path d="M14 3v5h4M9 12h6m-6 3h6"></path></svg><span class="" data-zh="下载论文全文（PDF）">Download full paper (PDF)</span></a></div>
+</div>
+</section>
+</main>
+<script id="paper-comparison-data" type="application/json">{"baselines":{"scenes":[{"name":{"en":"Train","zh":"Train"},"origin":{"en":"Figure 1(a) · source plate","zh":"图 1(a) · 源文件图版"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/cmp-train-gt.webp","width":979,"height":545},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/cmp-train-ours.webp","width":979,"height":545},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/cmp-train-pup.webp","width":979,"height":545},{"id":"eagles","label":{"en":"EAGLES","zh":"EAGLES"},"src":"assets/visual-spread/cmp-train-eagles.webp","width":979,"height":545},{"id":"mesongs","label":{"en":"MesonGS","zh":"MesonGS"},"src":"assets/visual-spread/cmp-train-mesongs.webp","width":979,"height":545}]},{"name":{"en":"Garden","zh":"Garden"},"origin":{"en":"Figure 1(a) · source plate","zh":"图 1(a) · 源文件图版"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/cmp-garden-gt.webp","width":979,"height":635},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/cmp-garden-ours.webp","width":979,"height":635},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/cmp-garden-pup.webp","width":979,"height":635},{"id":"eagles","label":{"en":"EAGLES","zh":"EAGLES"},"src":"assets/visual-spread/cmp-garden-eagles.webp","width":979,"height":635},{"id":"mesongs","label":{"en":"MesonGS","zh":"MesonGS"},"src":"assets/visual-spread/cmp-garden-mesongs.webp","width":979,"height":635}]},{"name":{"en":"Truck","zh":"Truck"},"origin":{"en":"Extended source plate","zh":"源文件扩展视角"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/cmp-truck-gt.webp","width":979,"height":546},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/cmp-truck-ours.webp","width":979,"height":546},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/cmp-truck-pup.webp","width":979,"height":546},{"id":"eagles","label":{"en":"EAGLES","zh":"EAGLES"},"src":"assets/visual-spread/cmp-truck-eagles.webp","width":979,"height":546},{"id":"mesongs","label":{"en":"MesonGS","zh":"MesonGS"},"src":"assets/visual-spread/cmp-truck-mesongs.webp","width":979,"height":546}]},{"name":{"en":"Piano room","zh":"钢琴房"},"origin":{"en":"Extended source plate","zh":"源文件扩展视角"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/cmp-piano-room-gt.webp","width":979,"height":652},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/cmp-piano-room-ours.webp","width":979,"height":652},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/cmp-piano-room-pup.webp","width":979,"height":652},{"id":"eagles","label":{"en":"EAGLES","zh":"EAGLES"},"src":"assets/visual-spread/cmp-piano-room-eagles.webp","width":979,"height":652},{"id":"mesongs","label":{"en":"MesonGS","zh":"MesonGS"},"src":"assets/visual-spread/cmp-piano-room-mesongs.webp","width":979,"height":652}]}],"left":"pup","right":"ours"},"ablations":{"scenes":[{"name":{"en":"Train","zh":"Train"},"origin":{"en":"Figure 1(b)","zh":"图 1(b)"},"methods":[{"id":"topk","label":{"en":"Global Top-K","zh":"全局 Top-K"},"src":"assets/visual-spread/abl-train-topk.webp","width":979,"height":545},{"id":"uniform","label":{"en":"Uniform block quotas","zh":"均匀块配额"},"src":"assets/visual-spread/abl-train-uniform.webp","width":979,"height":545},{"id":"budget","label":{"en":"Budget assignment · Fig. 1(b)","zh":"配额分配 · 图 1(b)"},"src":"assets/visual-spread/fig1-train-budget.webp","width":979,"height":545},{"id":"budget-source","label":{"en":"Budget assignment · source annotation","zh":"配额分配 · 源文件标注"},"src":"assets/visual-spread/abl-train-budget.webp","width":979,"height":545},{"id":"sa","label":{"en":"Quadratic (SA)","zh":"二次选择（SA）"},"src":"assets/visual-spread/abl-train-sa.webp","width":979,"height":545},{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/abl-train-gt.webp","width":979,"height":545}]},{"name":{"en":"Garden","zh":"Garden"},"origin":{"en":"Figure 1(b)","zh":"图 1(b)"},"methods":[{"id":"topk","label":{"en":"Global Top-K","zh":"全局 Top-K"},"src":"assets/visual-spread/abl-garden-topk.webp","width":979,"height":635},{"id":"uniform","label":{"en":"Uniform block quotas","zh":"均匀块配额"},"src":"assets/visual-spread/abl-garden-uniform.webp","width":979,"height":635},{"id":"budget","label":{"en":"Budget assignment · Fig. 1(b)","zh":"配额分配 · 图 1(b)"},"src":"assets/visual-spread/fig1-garden-budget.webp","width":979,"height":635},{"id":"budget-source","label":{"en":"Budget assignment · source annotation","zh":"配额分配 · 源文件标注"},"src":"assets/visual-spread/abl-garden-budget.webp","width":979,"height":635},{"id":"sa","label":{"en":"Quadratic (SA)","zh":"二次选择（SA）"},"src":"assets/visual-spread/abl-garden-sa.webp","width":979,"height":635},{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/abl-garden-gt.webp","width":979,"height":635}]},{"name":{"en":"Truck","zh":"Truck"},"origin":{"en":"Extended source plate","zh":"源文件扩展视角"},"methods":[{"id":"topk","label":{"en":"Global Top-K","zh":"全局 Top-K"},"src":"assets/visual-spread/abl-truck-topk.webp","width":979,"height":546},{"id":"uniform","label":{"en":"Uniform block quotas","zh":"均匀块配额"},"src":"assets/visual-spread/abl-truck-uniform.webp","width":979,"height":546},{"id":"budget","label":{"en":"Budget assignment","zh":"配额分配"},"src":"assets/visual-spread/abl-truck-budget.webp","width":979,"height":546},{"id":"sa","label":{"en":"Quadratic (SA)","zh":"二次选择（SA）"},"src":"assets/visual-spread/abl-truck-sa.webp","width":979,"height":546},{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/abl-truck-gt.webp","width":979,"height":546}]},{"name":{"en":"Piano room","zh":"钢琴房"},"origin":{"en":"Extended source plate","zh":"源文件扩展视角"},"methods":[{"id":"topk","label":{"en":"Global Top-K","zh":"全局 Top-K"},"src":"assets/visual-spread/abl-piano-room-topk.webp","width":979,"height":652},{"id":"uniform","label":{"en":"Uniform block quotas","zh":"均匀块配额"},"src":"assets/visual-spread/abl-piano-room-uniform.webp","width":979,"height":652},{"id":"budget","label":{"en":"Budget assignment","zh":"配额分配"},"src":"assets/visual-spread/abl-piano-room-budget.webp","width":979,"height":652},{"id":"sa","label":{"en":"Quadratic (SA)","zh":"二次选择（SA）"},"src":"assets/visual-spread/abl-piano-room-sa.webp","width":979,"height":652},{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/abl-piano-room-gt.webp","width":979,"height":652}]}],"left":"topk","right":"sa"},"pairwise":{"scenes":[{"name":{"en":"Dr. Johnson","zh":"Dr. Johnson"},"origin":{"en":"Figure 6","zh":"图 6"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig6-drjohnson-gt.webp","width":1333,"height":877},{"id":"quadratic","label":{"en":"Quadratic (SA)","zh":"完整二次项（SA）"},"src":"assets/visual-spread/fig6-drjohnson-quadratic.webp","width":1333,"height":877,"psnr":"26.32"},{"id":"diagonal","label":{"en":"Diagonal only","zh":"仅对角项"},"src":"assets/visual-spread/fig6-drjohnson-diagonal.webp","width":1333,"height":877,"psnr":"23.99"}]},{"name":{"en":"Garden","zh":"Garden"},"origin":{"en":"Figure 6","zh":"图 6"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig6-garden-gt.webp","width":1601,"height":1037},{"id":"quadratic","label":{"en":"Quadratic (SA)","zh":"完整二次项（SA）"},"src":"assets/visual-spread/fig6-garden-quadratic.webp","width":1601,"height":1037,"psnr":"21.81"},{"id":"diagonal","label":{"en":"Diagonal only","zh":"仅对角项"},"src":"assets/visual-spread/fig6-garden-diagonal.webp","width":1601,"height":1037,"psnr":"20.82"}]},{"name":{"en":"Train","zh":"Train"},"origin":{"en":"Figure 6","zh":"图 6"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig6-train-gt.webp","width":981,"height":546},{"id":"quadratic","label":{"en":"Quadratic (SA)","zh":"完整二次项（SA）"},"src":"assets/visual-spread/fig6-train-quadratic.webp","width":981,"height":546,"psnr":"20.84"},{"id":"diagonal","label":{"en":"Diagonal only","zh":"仅对角项"},"src":"assets/visual-spread/fig6-train-diagonal.webp","width":981,"height":546,"psnr":"20.51"}]}],"left":"diagonal","right":"quadratic"},"zeroshot":{"scenes":[{"name":{"en":"Bonsai","zh":"Bonsai"},"origin":{"en":"Figure 7","zh":"图 7"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig7-bonsai-gt.webp","width":562,"height":374},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/fig7-bonsai-ours.webp","width":562,"height":374,"psnr":"29.18"},{"id":"lightgs","label":{"en":"LightGS","zh":"LightGS"},"src":"assets/visual-spread/fig7-bonsai-lightgs.webp","width":562,"height":374,"psnr":"26.71"},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/fig7-bonsai-pup.webp","width":562,"height":374,"psnr":"13.59"}]},{"name":{"en":"Kitchen","zh":"Kitchen"},"origin":{"en":"Figure 7","zh":"图 7"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig7-kitchen-gt.webp","width":562,"height":374},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/fig7-kitchen-ours.webp","width":562,"height":374,"psnr":"27.41"},{"id":"lightgs","label":{"en":"LightGS","zh":"LightGS"},"src":"assets/visual-spread/fig7-kitchen-lightgs.webp","width":562,"height":374,"psnr":"23.13"},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/fig7-kitchen-pup.webp","width":562,"height":374,"psnr":"13.24"}]},{"name":{"en":"Counter","zh":"Counter"},"origin":{"en":"Figure 7","zh":"图 7"},"methods":[{"id":"gt","label":{"en":"Ground truth","zh":"真实图像"},"src":"assets/visual-spread/fig7-counter-gt.webp","width":562,"height":373},{"id":"ours","label":{"en":"SplatQ","zh":"SplatQ"},"src":"assets/visual-spread/fig7-counter-ours.webp","width":562,"height":373,"psnr":"25.49"},{"id":"lightgs","label":{"en":"LightGS","zh":"LightGS"},"src":"assets/visual-spread/fig7-counter-lightgs.webp","width":562,"height":373,"psnr":"21.18"},{"id":"pup","label":{"en":"PUP","zh":"PUP"},"src":"assets/visual-spread/fig7-counter-pup.webp","width":562,"height":373,"psnr":"14.19"}]}],"left":"pup","right":"ours"}}</script><footer><div class="wrap"><a href="#top" class="brand" aria-label="SplatQ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 42" aria-hidden="true" fill="#b34931"><circle cx="27.72" cy="18.88" r="1.70"></circle><circle cx="26.95" cy="21.87" r="1.70"></circle><circle cx="24.82" cy="24.43" r="1.70"></circle><circle cx="21.81" cy="25.98" r="1.70"></circle><circle cx="18.62" cy="26.16" r="1.70"></circle><circle cx="15.97" cy="24.92" r="1.70"></circle><circle cx="14.48" cy="22.56" r="1.70"></circle><circle cx="14.48" cy="19.61" r="1.70"></circle><circle cx="15.97" cy="16.75" r="1.70"></circle><circle cx="18.62" cy="14.64" r="1.70"></circle><circle cx="21.81" cy="13.75" r="1.70"></circle><circle cx="24.82" cy="14.29" r="1.70"></circle><circle cx="26.95" cy="16.15" r="1.70"></circle><circle cx="30.07" cy="20.79" r="1.57"></circle><circle cx="28.42" cy="24.07" r="1.57"></circle><circle cx="25.64" cy="26.73" r="1.57"></circle><circle cx="22.15" cy="28.37" r="1.57"></circle><circle cx="18.49" cy="28.73" r="1.57"></circle><circle cx="15.21" cy="27.76" r="1.57"></circle><circle cx="12.81" cy="25.61" r="1.57"></circle><circle cx="11.66" cy="22.61" r="1.57"></circle><circle cx="11.93" cy="19.21" r="1.57"></circle><circle cx="13.58" cy="15.93" r="1.57"></circle><circle cx="16.36" cy="13.27" r="1.57"></circle><circle cx="19.85" cy="11.63" r="1.57"></circle><circle cx="23.51" cy="11.27" r="1.57"></circle><circle cx="26.79" cy="12.24" r="1.57"></circle><circle cx="29.19" cy="14.39" r="1.57"></circle><circle cx="30.34" cy="17.39" r="1.57"></circle><circle cx="31.37" cy="23.97" r="1.44"></circle><circle cx="28.79" cy="27.18" r="1.44"></circle><circle cx="25.37" cy="29.61" r="1.44"></circle><circle cx="21.47" cy="31.00" r="1.44"></circle><circle cx="17.52" cy="31.20" r="1.44"></circle><circle cx="13.95" cy="30.18" r="1.44"></circle><circle cx="11.14" cy="28.06" r="1.44"></circle><circle cx="9.40" cy="25.07" r="1.44"></circle><circle cx="8.92" cy="21.53" r="1.44"></circle><circle cx="9.74" cy="17.82" r="1.44"></circle><circle cx="11.79" cy="14.35" r="1.44"></circle><circle cx="14.84" cy="11.49" r="1.44"></circle><circle cx="18.55" cy="9.55" r="1.44"></circle><circle cx="22.53" cy="8.75" r="1.44"></circle><circle cx="26.34" cy="9.16" r="1.44"></circle><circle cx="29.58" cy="10.75" r="1.44"></circle><circle cx="31.88" cy="13.34" r="1.44"></circle><circle cx="33.01" cy="16.66" r="1.44"></circle><circle cx="32.83" cy="20.33" r="1.44"></circle><circle cx="31.19" cy="28.12" r="1.31"></circle><circle cx="27.76" cy="30.92" r="1.31"></circle><circle cx="23.79" cy="32.84" r="1.31"></circle><circle cx="19.58" cy="33.73" r="1.31"></circle><circle cx="15.49" cy="33.49" r="1.31"></circle><circle cx="11.85" cy="32.17" r="1.31"></circle><circle cx="8.95" cy="29.86" r="1.31"></circle><circle cx="7.03" cy="26.75" r="1.31"></circle><circle cx="6.23" cy="23.10" r="1.31"></circle><circle cx="6.64" cy="19.19" r="1.31"></circle><circle cx="8.20" cy="15.35" r="1.31"></circle><circle cx="10.81" cy="11.88" r="1.31"></circle><circle cx="14.24" cy="9.08" r="1.31"></circle><circle cx="18.21" cy="7.16" r="1.31"></circle><circle cx="22.42" cy="6.27" r="1.31"></circle><circle cx="26.51" cy="6.51" r="1.31"></circle><circle cx="30.15" cy="7.83" r="1.31"></circle><circle cx="33.05" cy="10.14" r="1.31"></circle><circle cx="34.97" cy="13.25" r="1.31"></circle><circle cx="35.77" cy="16.90" r="1.31"></circle><circle cx="35.36" cy="20.81" r="1.31"></circle><circle cx="33.80" cy="24.65" r="1.31"></circle><circle cx="28.0" cy="27.0" r="1.80"></circle><circle cx="29.8" cy="28.5" r="1.71"></circle><circle cx="31.6" cy="30.0" r="1.62"></circle><circle cx="33.4" cy="31.5" r="1.53"></circle><circle cx="35.2" cy="33.0" r="1.44"></circle><circle cx="37.0" cy="34.5" r="1.35"></circle></svg><span>SplatQ</span></a><a href="#top"><span class="" data-zh="回到页首">Back to top</span></a></div></footer>
+<dialog id="scene-dialog" class="scene-dialog" aria-label="Figure 1(a), full-resolution render comparison" data-paper-panel="1a"><div class="dialog-header"><div><strong class="current-scene">Garden</strong><span class="current-dataset">Mip-NeRF 360</span></div><button type="button" data-close aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div><div class="image-stage" style="--split:48%;aspect-ratio:979 / 635;width:min(100%, 106.38dvh)">
+      <img class="scene-photo hero-ours" src="assets/visual-spread/cmp-garden-ours.webp" alt="Garden rendered with SplatQ, Figure 1(a)" fetchpriority="high" width="979" height="635">
+      <img class="scene-photo hero-pup" src="assets/visual-spread/cmp-garden-pup.webp" alt="Garden rendered with PUP, Figure 1(a)" fetchpriority="high" width="979" height="635" style="clip-path:inset(0 calc(100% - var(--split)) 0 0)">
+      <div class="photo-tags" aria-hidden="true"><span class="photo-tag">PUP</span><span class="photo-tag tag-ours">SplatQ</span></div>
+      <div class="divider" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M10.5 6v12m3-12v12"></path></svg></span></div>
+      <input class="wipe" type="range" min="0" max="100" step="1" value="48" aria-label="Compare PUP and SplatQ renderings. Drag the divider or use the arrow keys." aria-valuetext="PUP occupies 48% of the image">
+    </div><p><span class="" data-zh="图 1(a) 左侧为 PUP，右侧为 SplatQ。两种方法均分两轮剪去 90% 的高斯，每轮微调 10,000 步。放大窗对应图中标记的区域。">Figure 1(a) compares PUP on the left with SplatQ on the right. Both remove 90% of Gaussians in two rounds, with 10,000 fine-tuning steps per round. The inset magnifies the marked region.</span></p></dialog>
+</body></html>

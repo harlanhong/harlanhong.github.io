@@ -1,0 +1,2773 @@
+dataset,method,solver,pruning_ratio,ft,FPS,source_file,source_line
+Mip-NeRF 360,SplatQ,,0.1,0,236.75,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.2,0,259.78,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.3,0,288.45,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.4,0,326.93,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.5,0,381.67,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.6,0,456.7,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.7,0,567.3,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.8,0,778.54,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.9,0,1292.24,source_pruning_ratio.md,31
+Mip-NeRF 360,SplatQ,,0.1,5000,233.05,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.2,5000,254.37,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.3,5000,283.02,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.4,5000,320.06,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.5,5000,370.74,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.6,5000,432.76,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.7,5000,532.3,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.8,5000,691.4,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.9,5000,1011.71,source_pruning_ratio.md,32
+Mip-NeRF 360,SplatQ,,0.1,10000,230.05,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.2,10000,251.62,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.3,10000,279.21,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.4,10000,314.86,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.5,10000,364.6,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.6,10000,420.68,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.7,10000,515.86,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.8,10000,673.3,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.9,10000,980.97,source_pruning_ratio.md,33
+Mip-NeRF 360,SplatQ,,0.1,15000,228.3,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.2,15000,249.48,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.3,15000,276.34,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.4,15000,312.13,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.5,15000,361.57,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.6,15000,415.87,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.7,15000,507.66,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.8,15000,664.05,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.9,15000,965.69,source_pruning_ratio.md,34
+Mip-NeRF 360,SplatQ,,0.1,20000,227.04,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.2,20000,247.29,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.3,20000,275.3,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.4,20000,310.47,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.5,20000,359.37,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.6,20000,412.1,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.7,20000,504.08,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.8,20000,658.11,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.9,20000,953.75,source_pruning_ratio.md,35
+Mip-NeRF 360,SplatQ,,0.1,25000,226.46,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.2,25000,247.04,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.3,25000,274.21,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.4,25000,309.65,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.5,25000,358.84,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.6,25000,409.14,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.7,25000,500.04,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.8,25000,655.77,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.9,25000,955.21,source_pruning_ratio.md,36
+Mip-NeRF 360,SplatQ,,0.1,30000,226.48,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.2,30000,247.24,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.3,30000,274.04,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.4,30000,308.86,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.5,30000,357.15,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.6,30000,406.9,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.7,30000,499.41,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.8,30000,653.85,source_pruning_ratio.md,37
+Mip-NeRF 360,SplatQ,,0.9,30000,953.92,source_pruning_ratio.md,37
+Deep Blending,SplatQ,,0.1,0,240.49,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.2,0,268.0,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.3,0,300.89,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.4,0,345.03,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.5,0,400.92,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.6,0,477.04,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.7,0,612.83,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.8,0,849.4,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.9,0,1411.51,source_pruning_ratio.md,63
+Deep Blending,SplatQ,,0.1,5000,237.85,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.2,5000,264.0,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.3,5000,295.72,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.4,5000,340.57,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.5,5000,391.1,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.6,5000,468.4,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.7,5000,585.56,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.8,5000,781.6,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.9,5000,1218.12,source_pruning_ratio.md,64
+Deep Blending,SplatQ,,0.1,10000,236.25,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.2,10000,259.03,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.3,10000,293.59,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.4,10000,336.09,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.5,10000,387.98,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.6,10000,453.58,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.7,10000,567.98,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.8,10000,753.45,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.9,10000,1167.75,source_pruning_ratio.md,65
+Deep Blending,SplatQ,,0.1,15000,234.17,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.2,15000,259.8,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.3,15000,291.8,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.4,15000,332.42,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.5,15000,384.89,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.6,15000,451.29,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.7,15000,560.38,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.8,15000,737.08,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.9,15000,1147.55,source_pruning_ratio.md,66
+Deep Blending,SplatQ,,0.1,20000,232.18,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.2,20000,258.89,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.3,20000,289.05,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.4,20000,330.9,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.5,20000,385.75,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.6,20000,442.44,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.7,20000,554.18,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.8,20000,736.43,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.9,20000,1134.15,source_pruning_ratio.md,67
+Deep Blending,SplatQ,,0.1,25000,233.81,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.2,25000,258.13,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.3,25000,287.67,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.4,25000,329.33,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.5,25000,379.43,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.6,25000,439.0,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.7,25000,548.11,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.8,25000,730.07,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.9,25000,1120.89,source_pruning_ratio.md,68
+Deep Blending,SplatQ,,0.1,30000,232.63,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.2,30000,257.84,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.3,30000,288.45,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.4,30000,327.41,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.5,30000,379.33,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.6,30000,438.43,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.7,30000,541.33,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.8,30000,736.32,source_pruning_ratio.md,69
+Deep Blending,SplatQ,,0.9,30000,1098.94,source_pruning_ratio.md,69
+Tanks & Temples,SplatQ,,0.1,0,316.89,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.2,0,353.71,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.3,0,390.92,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.4,0,446.55,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.5,0,518.81,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.6,0,627.21,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.7,0,791.78,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.8,0,1069.13,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.9,0,1702.31,source_pruning_ratio.md,95
+Tanks & Temples,SplatQ,,0.1,5000,314.86,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.2,5000,349.01,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.3,5000,384.38,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.4,5000,442.36,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.5,5000,512.19,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.6,5000,609.95,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.7,5000,760.18,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.8,5000,1011.57,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.9,5000,1502.98,source_pruning_ratio.md,96
+Tanks & Temples,SplatQ,,0.1,10000,311.18,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.2,10000,345.13,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.3,10000,384.02,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.4,10000,437.87,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.5,10000,505.57,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.6,10000,591.95,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.7,10000,744.69,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.8,10000,988.8,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.9,10000,1463.14,source_pruning_ratio.md,97
+Tanks & Temples,SplatQ,,0.1,15000,309.96,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.2,15000,342.54,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.3,15000,382.18,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.4,15000,434.61,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.5,15000,504.04,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.6,15000,589.69,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.7,15000,733.14,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.8,15000,973.14,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.9,15000,1447.08,source_pruning_ratio.md,98
+Tanks & Temples,SplatQ,,0.1,20000,308.62,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.2,20000,341.72,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.3,20000,381.01,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.4,20000,433.98,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.5,20000,501.21,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.6,20000,584.7,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.7,20000,729.84,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.8,20000,954.74,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.9,20000,1436.53,source_pruning_ratio.md,99
+Tanks & Temples,SplatQ,,0.1,25000,309.41,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.2,25000,341.15,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.3,25000,379.46,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.4,25000,431.27,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.5,25000,503.18,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.6,25000,581.99,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.7,25000,720.79,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.8,25000,957.55,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.9,25000,1426.55,source_pruning_ratio.md,100
+Tanks & Temples,SplatQ,,0.1,30000,309.13,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.2,30000,342.02,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.3,30000,380.71,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.4,30000,433.33,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.5,30000,499.97,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.6,30000,582.52,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.7,30000,726.83,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.8,30000,960.19,source_pruning_ratio.md,101
+Tanks & Temples,SplatQ,,0.9,30000,1371.17,source_pruning_ratio.md,101
+NeRF Synthetic,SplatQ,,0.1,0,844.96,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.2,0,946.84,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.3,0,1060.81,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.4,0,1193.48,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.5,0,1386.38,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.6,0,1650.07,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.7,0,2018.81,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.8,0,2607.15,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.9,0,3812.75,source_pruning_ratio.md,127
+NeRF Synthetic,SplatQ,,0.1,5000,844.81,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.2,5000,940.45,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.3,5000,1056.26,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.4,5000,1205.02,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.5,5000,1392.3,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.6,5000,1635.95,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.7,5000,1956.72,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.8,5000,2456.65,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.9,5000,3297.26,source_pruning_ratio.md,128
+NeRF Synthetic,SplatQ,,0.1,10000,833.47,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.2,10000,933.74,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.3,10000,1049.2,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.4,10000,1194.09,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.5,10000,1383.31,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.6,10000,1628.0,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.7,10000,1945.72,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.8,10000,2430.42,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.9,10000,3279.21,source_pruning_ratio.md,129
+NeRF Synthetic,SplatQ,,0.1,15000,831.23,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.2,15000,926.62,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.3,15000,1045.83,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.4,15000,1192.49,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.5,15000,1376.26,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.6,15000,1633.29,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.7,15000,1938.39,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.8,15000,2422.85,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.9,15000,3292.34,source_pruning_ratio.md,130
+NeRF Synthetic,SplatQ,,0.1,20000,832.72,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.2,20000,920.4,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.3,20000,1039.98,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.4,20000,1189.68,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.5,20000,1378.41,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.6,20000,1597.38,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.7,20000,1928.9,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.8,20000,2432.63,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.9,20000,3270.7,source_pruning_ratio.md,131
+NeRF Synthetic,SplatQ,,0.1,25000,831.75,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.2,25000,924.8,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.3,25000,1037.32,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.4,25000,1184.4,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.5,25000,1371.76,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.6,25000,1604.4,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.7,25000,1935.37,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.8,25000,2400.46,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.9,25000,3271.04,source_pruning_ratio.md,132
+NeRF Synthetic,SplatQ,,0.1,30000,830.5,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.2,30000,921.89,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.3,30000,1037.0,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.4,30000,1188.45,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.5,30000,1364.15,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.6,30000,1596.48,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.7,30000,1932.42,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.8,30000,2395.63,source_pruning_ratio.md,133
+NeRF Synthetic,SplatQ,,0.9,30000,3261.75,source_pruning_ratio.md,133
+Ref-NeRF,SplatQ,,0.1,0,1110.86,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.2,0,1203.37,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.3,0,1306.87,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.4,0,1439.29,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.5,0,1610.18,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.6,0,1854.18,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.7,0,2160.28,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.8,0,2599.5,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.9,0,3312.96,source_pruning_ratio.md,159
+Ref-NeRF,SplatQ,,0.1,5000,1093.43,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.2,5000,1184.8,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.3,5000,1288.24,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.4,5000,1415.11,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.5,5000,1565.38,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.6,5000,1787.62,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.7,5000,2061.14,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.8,5000,2428.1,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.9,5000,2969.2,source_pruning_ratio.md,160
+Ref-NeRF,SplatQ,,0.1,10000,1082.23,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.2,10000,1172.49,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.3,10000,1274.81,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.4,10000,1393.13,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.5,10000,1556.08,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.6,10000,1747.25,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.7,10000,2034.73,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.8,10000,2397.57,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.9,10000,2930.88,source_pruning_ratio.md,161
+Ref-NeRF,SplatQ,,0.1,15000,1070.18,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.2,15000,1164.02,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.3,15000,1263.83,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.4,15000,1382.63,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.5,15000,1554.34,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.6,15000,1763.28,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.7,15000,2021.08,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.8,15000,2389.82,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.9,15000,2912.34,source_pruning_ratio.md,162
+Ref-NeRF,SplatQ,,0.1,20000,1069.5,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.2,20000,1156.43,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.3,20000,1259.12,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.4,20000,1373.34,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.5,20000,1541.47,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.6,20000,1715.11,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.7,20000,2002.36,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.8,20000,2358.64,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.9,20000,2909.02,source_pruning_ratio.md,163
+Ref-NeRF,SplatQ,,0.1,25000,1066.7,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.2,25000,1158.36,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.3,25000,1248.09,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.4,25000,1378.07,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.5,25000,1533.05,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.6,25000,1733.34,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.7,25000,1997.9,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.8,25000,2343.99,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.9,25000,2902.97,source_pruning_ratio.md,164
+Ref-NeRF,SplatQ,,0.1,30000,1066.73,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.2,30000,1158.72,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.3,30000,1252.45,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.4,30000,1375.46,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.5,30000,1535.56,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.6,30000,1730.6,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.7,30000,1952.18,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.8,30000,2369.79,source_pruning_ratio.md,165
+Ref-NeRF,SplatQ,,0.9,30000,2927.41,source_pruning_ratio.md,165
+Mip-NeRF 360,LightGaussian,,0.1,0,236.01,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.2,0,252.85,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.3,0,276.97,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.4,0,309.61,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.5,0,352.68,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.6,0,411.5,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.7,0,494.22,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.8,0,623.31,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.9,0,876.38,source_pruning_ratio.md,193
+Mip-NeRF 360,LightGaussian,,0.1,5000,217.68,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.2,5000,231.58,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.3,5000,253.23,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.4,5000,281.36,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.5,5000,319.31,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.6,5000,333.55,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.7,5000,393.56,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.8,5000,482.66,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.9,5000,641.94,source_pruning_ratio.md,194
+Mip-NeRF 360,LightGaussian,,0.1,10000,208.03,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.2,10000,221.33,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.3,10000,240.65,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.4,10000,267.5,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.5,10000,302.7,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.6,10000,302.2,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.7,10000,355.82,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.8,10000,436.48,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.9,10000,581.33,source_pruning_ratio.md,195
+Mip-NeRF 360,LightGaussian,,0.1,15000,202.52,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.2,15000,215.24,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.3,15000,234.28,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.4,15000,259.86,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.5,15000,293.29,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.6,15000,286.76,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.7,15000,336.48,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.8,15000,415.23,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.9,15000,552.71,source_pruning_ratio.md,196
+Mip-NeRF 360,LightGaussian,,0.1,20000,199.25,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.2,20000,212.15,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.3,20000,230.55,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.4,20000,255.59,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.5,20000,288.75,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.6,20000,278.35,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.7,20000,326.0,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.8,20000,402.76,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.9,20000,534.17,source_pruning_ratio.md,197
+Mip-NeRF 360,LightGaussian,,0.1,25000,197.41,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.2,25000,210.34,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.3,25000,228.59,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.4,25000,251.63,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.5,25000,286.72,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.6,25000,273.18,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.7,25000,321.44,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.8,25000,395.68,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.9,25000,528.63,source_pruning_ratio.md,198
+Mip-NeRF 360,LightGaussian,,0.1,30000,196.19,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.2,30000,209.32,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.3,30000,227.61,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.4,30000,251.93,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.5,30000,284.76,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.6,30000,270.9,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.7,30000,318.09,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.8,30000,392.45,source_pruning_ratio.md,199
+Mip-NeRF 360,LightGaussian,,0.9,30000,524.25,source_pruning_ratio.md,199
+Deep Blending,LightGaussian,,0.1,0,243.35,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.2,0,267.66,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.3,0,299.78,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.4,0,338.94,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.5,0,391.71,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.6,0,473.03,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.7,0,579.71,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.8,0,767.21,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.9,0,1165.6,source_pruning_ratio.md,225
+Deep Blending,LightGaussian,,0.1,5000,222.26,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.2,5000,244.61,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.3,5000,270.32,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.4,5000,311.16,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.5,5000,355.13,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.6,5000,373.28,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.7,5000,457.48,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.8,5000,589.12,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.9,5000,866.2,source_pruning_ratio.md,226
+Deep Blending,LightGaussian,,0.1,10000,210.81,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.2,10000,231.27,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.3,10000,258.21,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.4,10000,293.71,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.5,10000,331.17,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.6,10000,330.06,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.7,10000,399.32,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.8,10000,524.83,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.9,10000,775.02,source_pruning_ratio.md,227
+Deep Blending,LightGaussian,,0.1,15000,204.4,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.2,15000,222.95,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.3,15000,247.5,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.4,15000,280.38,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.5,15000,323.04,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.6,15000,307.36,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.7,15000,377.0,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.8,15000,490.59,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.9,15000,725.89,source_pruning_ratio.md,228
+Deep Blending,LightGaussian,,0.1,20000,200.67,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.2,20000,220.32,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.3,20000,245.09,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.4,20000,274.6,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.5,20000,313.77,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.6,20000,293.79,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.7,20000,360.35,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.8,20000,465.47,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.9,20000,698.67,source_pruning_ratio.md,229
+Deep Blending,LightGaussian,,0.1,25000,198.87,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.2,25000,217.51,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.3,25000,242.45,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.4,25000,272.86,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.5,25000,315.02,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.6,25000,287.18,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.7,25000,348.43,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.8,25000,458.26,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.9,25000,682.86,source_pruning_ratio.md,230
+Deep Blending,LightGaussian,,0.1,30000,196.66,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.2,30000,216.64,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.3,30000,240.81,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.4,30000,272.61,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.5,30000,310.79,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.6,30000,279.34,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.7,30000,344.92,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.8,30000,444.55,source_pruning_ratio.md,231
+Deep Blending,LightGaussian,,0.9,30000,657.16,source_pruning_ratio.md,231
+Tanks & Temples,LightGaussian,,0.1,0,324.22,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.2,0,347.53,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.3,0,386.24,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.4,0,443.16,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.5,0,512.34,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.6,0,611.61,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.7,0,738.03,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.8,0,979.75,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.9,0,1418.31,source_pruning_ratio.md,257
+Tanks & Temples,LightGaussian,,0.1,5000,300.79,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.2,5000,312.92,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.3,5000,357.62,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.4,5000,407.66,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.5,5000,472.58,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.6,5000,510.43,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.7,5000,611.54,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.8,5000,783.71,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.9,5000,1090.18,source_pruning_ratio.md,258
+Tanks & Temples,LightGaussian,,0.1,10000,287.63,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.2,10000,306.42,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.3,10000,339.09,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.4,10000,391.57,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.5,10000,455.19,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.6,10000,462.52,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.7,10000,557.31,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.8,10000,712.88,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.9,10000,1007.4,source_pruning_ratio.md,259
+Tanks & Temples,LightGaussian,,0.1,15000,279.21,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.2,15000,294.84,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.3,15000,332.43,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.4,15000,381.15,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.5,15000,442.97,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.6,15000,439.47,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.7,15000,537.07,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.8,15000,690.72,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.9,15000,966.28,source_pruning_ratio.md,260
+Tanks & Temples,LightGaussian,,0.1,20000,275.0,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.2,20000,294.87,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.3,20000,327.62,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.4,20000,375.78,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.5,20000,434.45,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.6,20000,429.68,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.7,20000,519.61,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.8,20000,661.9,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.9,20000,873.44,source_pruning_ratio.md,261
+Tanks & Temples,LightGaussian,,0.1,25000,273.79,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.2,25000,292.73,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.3,25000,324.97,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.4,25000,371.15,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.5,25000,431.79,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.6,25000,416.93,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.7,25000,513.01,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.8,25000,649.16,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.9,25000,933.45,source_pruning_ratio.md,262
+Tanks & Temples,LightGaussian,,0.1,30000,270.89,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.2,30000,291.68,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.3,30000,324.1,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.4,30000,371.42,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.5,30000,430.08,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.6,30000,416.97,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.7,30000,501.38,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.8,30000,652.63,source_pruning_ratio.md,263
+Tanks & Temples,LightGaussian,,0.9,30000,925.39,source_pruning_ratio.md,263
+NeRF Synthetic,LightGaussian,,0.1,0,912.0,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.2,0,1035.71,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.3,0,1196.39,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.4,0,1381.4,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.5,0,1582.87,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.6,0,1831.75,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.7,0,2137.75,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.8,0,2562.18,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.9,0,3229.35,source_pruning_ratio.md,289
+NeRF Synthetic,LightGaussian,,0.1,5000,834.72,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.2,5000,945.24,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.3,5000,1084.08,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.4,5000,1235.33,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.5,5000,1398.85,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.6,5000,1469.85,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.7,5000,1719.77,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.8,5000,2088.42,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.9,5000,2802.14,source_pruning_ratio.md,290
+NeRF Synthetic,LightGaussian,,0.1,10000,797.84,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.2,10000,902.73,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.3,10000,1034.39,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.4,10000,1176.61,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.5,10000,1331.94,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.6,10000,1348.19,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.7,10000,1580.41,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.8,10000,1989.17,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.9,10000,2698.31,source_pruning_ratio.md,291
+NeRF Synthetic,LightGaussian,,0.1,15000,778.92,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.2,15000,878.56,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.3,15000,1007.62,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.4,15000,1146.55,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.5,15000,1294.79,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.6,15000,1290.21,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.7,15000,1537.84,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.8,15000,1932.54,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.9,15000,2639.58,source_pruning_ratio.md,292
+NeRF Synthetic,LightGaussian,,0.1,20000,767.54,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.2,20000,866.84,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.3,20000,992.66,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.4,20000,1126.61,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.5,20000,1280.04,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.6,20000,1255.97,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.7,20000,1494.77,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.8,20000,1898.23,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.9,20000,2609.07,source_pruning_ratio.md,293
+NeRF Synthetic,LightGaussian,,0.1,25000,762.56,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.2,25000,861.35,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.3,25000,985.38,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.4,25000,1119.13,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.5,25000,1269.05,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.6,25000,1235.94,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.7,25000,1478.52,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.8,25000,1877.23,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.9,25000,2571.69,source_pruning_ratio.md,294
+NeRF Synthetic,LightGaussian,,0.1,30000,758.08,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.2,30000,859.32,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.3,30000,980.29,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.4,30000,1115.45,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.5,30000,1262.43,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.6,30000,1217.03,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.7,30000,1464.92,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.8,30000,1859.69,source_pruning_ratio.md,295
+NeRF Synthetic,LightGaussian,,0.9,30000,2573.06,source_pruning_ratio.md,295
+Ref-NeRF,LightGaussian,,0.1,0,1207.13,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.2,0,1319.66,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.3,0,1452.9,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.4,0,1603.0,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.5,0,1775.68,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.6,0,1995.62,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.7,0,2179.24,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.8,0,2561.35,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.9,0,3079.9,source_pruning_ratio.md,321
+Ref-NeRF,LightGaussian,,0.1,5000,1070.64,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.2,5000,1171.32,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.3,5000,1276.54,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.4,5000,1399.99,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.5,5000,1535.63,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.6,5000,1570.86,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.7,5000,1790.84,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.8,5000,2106.52,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.9,5000,2525.79,source_pruning_ratio.md,322
+Ref-NeRF,LightGaussian,,0.1,10000,1004.91,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.2,10000,1102.96,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.3,10000,1211.59,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.4,10000,1323.07,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.5,10000,1446.99,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.6,10000,1445.17,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.7,10000,1663.35,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.8,10000,1973.81,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.9,10000,2392.75,source_pruning_ratio.md,323
+Ref-NeRF,LightGaussian,,0.1,15000,971.23,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.2,15000,1058.61,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.3,15000,1172.95,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.4,15000,1281.98,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.5,15000,1409.24,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.6,15000,1385.75,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.7,15000,1606.42,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.8,15000,1921.93,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.9,15000,2352.94,source_pruning_ratio.md,324
+Ref-NeRF,LightGaussian,,0.1,20000,954.54,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.2,20000,1046.96,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.3,20000,1135.94,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.4,20000,1260.98,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.5,20000,1386.0,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.6,20000,1345.53,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.7,20000,1567.25,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.8,20000,1889.55,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.9,20000,2327.54,source_pruning_ratio.md,325
+Ref-NeRF,LightGaussian,,0.1,25000,945.6,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.2,25000,1031.16,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.3,25000,1141.15,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.4,25000,1249.9,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.5,25000,1370.97,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.6,25000,1329.76,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.7,25000,1545.74,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.8,25000,1847.55,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.9,25000,2312.38,source_pruning_ratio.md,326
+Ref-NeRF,LightGaussian,,0.1,30000,940.83,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.2,30000,1033.09,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.3,30000,1135.92,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.4,30000,1242.95,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.5,30000,1368.68,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.6,30000,1315.37,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.7,30000,1533.96,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.8,30000,1857.69,source_pruning_ratio.md,327
+Ref-NeRF,LightGaussian,,0.9,30000,2288.82,source_pruning_ratio.md,327
+Mip-NeRF 360,PUP,,0.1,0,183.99,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.2,0,229.28,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.3,0,248.74,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.4,0,308.9,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.5,0,319.58,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.6,0,335.71,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.7,0,466.0,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.8,0,586.29,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.9,0,945.52,source_pruning_ratio.md,355
+Mip-NeRF 360,PUP,,0.1,5000,185.96,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.2,5000,223.91,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.3,5000,247.07,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.4,5000,288.9,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.5,5000,315.45,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.6,5000,311.38,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.7,5000,435.0,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.8,5000,500.5,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.9,5000,688.39,source_pruning_ratio.md,356
+Mip-NeRF 360,PUP,,0.1,10000,177.3,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.2,10000,219.83,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.3,10000,236.12,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.4,10000,282.66,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.5,10000,294.34,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.6,10000,292.05,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.7,10000,407.27,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.8,10000,447.74,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.9,10000,771.76,source_pruning_ratio.md,357
+Mip-NeRF 360,PUP,,0.1,15000,183.14,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.2,15000,234.27,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.3,15000,234.85,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.4,15000,265.91,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.5,15000,293.78,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.6,15000,319.69,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.7,15000,396.6,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.8,15000,520.15,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.9,15000,738.14,source_pruning_ratio.md,358
+Mip-NeRF 360,PUP,,0.1,20000,219.61,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.2,20000,229.25,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.3,20000,206.84,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.4,20000,267.19,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.5,20000,318.91,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.6,20000,305.91,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.7,20000,367.32,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.8,20000,526.85,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.9,20000,795.19,source_pruning_ratio.md,359
+Mip-NeRF 360,PUP,,0.1,25000,224.02,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.2,25000,232.45,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.3,25000,222.21,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.4,25000,265.41,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.5,25000,312.16,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.6,25000,293.05,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.7,25000,390.38,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.8,25000,529.99,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.9,25000,806.04,source_pruning_ratio.md,360
+Mip-NeRF 360,PUP,,0.1,30000,218.75,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.2,30000,231.68,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.3,30000,234.24,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.4,30000,260.07,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.5,30000,241.35,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.6,30000,290.63,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.7,30000,395.56,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.8,30000,547.44,source_pruning_ratio.md,361
+Mip-NeRF 360,PUP,,0.9,30000,776.32,source_pruning_ratio.md,361
+Deep Blending,PUP,,0.1,0,226.35,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.2,0,238.64,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.3,0,230.95,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.4,0,334.14,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.5,0,285.78,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.6,0,448.7,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.7,0,552.78,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.8,0,520.75,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.9,0,1495.3,source_pruning_ratio.md,387
+Deep Blending,PUP,,0.1,5000,216.04,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.2,5000,262.41,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.3,5000,299.32,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.4,5000,338.75,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.5,5000,333.69,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.6,5000,364.01,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.7,5000,587.12,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.8,5000,565.32,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.9,5000,967.37,source_pruning_ratio.md,388
+Deep Blending,PUP,,0.1,10000,235.65,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.2,10000,212.82,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.3,10000,275.91,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.4,10000,329.28,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.5,10000,391.8,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.6,10000,353.9,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.7,10000,530.22,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.8,10000,546.53,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.9,10000,1249.4,source_pruning_ratio.md,389
+Deep Blending,PUP,,0.1,15000,226.72,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.2,15000,194.91,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.3,15000,291.23,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.4,15000,297.82,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.5,15000,297.36,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.6,15000,449.81,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.7,15000,561.58,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.8,15000,763.33,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.9,15000,1216.77,source_pruning_ratio.md,390
+Deep Blending,PUP,,0.1,20000,225.05,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.2,20000,212.28,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.3,20000,289.47,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.4,20000,329.76,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.5,20000,385.7,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.6,20000,424.07,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.7,20000,527.34,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.8,20000,761.69,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.9,20000,1135.48,source_pruning_ratio.md,391
+Deep Blending,PUP,,0.1,25000,201.61,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.2,25000,255.83,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.3,25000,292.9,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.4,25000,189.83,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.5,25000,384.38,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.6,25000,437.76,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.7,25000,554.95,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.8,25000,735.01,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.9,25000,1150.2,source_pruning_ratio.md,392
+Deep Blending,PUP,,0.1,30000,180.73,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.2,30000,254.8,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.3,30000,284.0,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.4,30000,213.94,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.5,30000,307.38,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.6,30000,446.66,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.7,30000,561.0,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.8,30000,740.18,source_pruning_ratio.md,393
+Deep Blending,PUP,,0.9,30000,1191.57,source_pruning_ratio.md,393
+Tanks & Temples,PUP,,0.1,0,183.28,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.2,0,346.89,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.3,0,223.7,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.4,0,426.71,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.5,0,274.37,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.6,0,409.3,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.7,0,444.25,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.8,0,644.33,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.9,0,872.75,source_pruning_ratio.md,419
+Tanks & Temples,PUP,,0.1,5000,254.27,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.2,5000,344.4,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.3,5000,222.89,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.4,5000,420.4,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.5,5000,267.68,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.6,5000,353.81,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.7,5000,687.86,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.8,5000,803.11,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.9,5000,1130.93,source_pruning_ratio.md,420
+Tanks & Temples,PUP,,0.1,10000,308.23,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.2,10000,339.62,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.3,10000,282.09,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.4,10000,415.45,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.5,10000,333.33,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.6,10000,325.88,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.7,10000,408.64,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.8,10000,629.19,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.9,10000,991.98,source_pruning_ratio.md,421
+Tanks & Temples,PUP,,0.1,15000,185.36,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.2,15000,337.72,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.3,15000,340.27,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.4,15000,413.08,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.5,15000,389.8,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.6,15000,316.15,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.7,15000,380.05,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.8,15000,492.43,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.9,15000,1001.38,source_pruning_ratio.md,422
+Tanks & Temples,PUP,,0.1,20000,192.32,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.2,20000,336.44,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.3,20000,215.54,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.4,20000,408.11,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.5,20000,363.69,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.6,20000,351.06,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.7,20000,408.68,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.8,20000,497.0,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.9,20000,1039.39,source_pruning_ratio.md,423
+Tanks & Temples,PUP,,0.1,25000,185.15,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.2,25000,336.82,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.3,25000,230.24,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.4,25000,410.11,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.5,25000,282.45,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.6,25000,521.77,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.7,25000,371.73,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.8,25000,567.06,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.9,25000,819.08,source_pruning_ratio.md,424
+Tanks & Temples,PUP,,0.1,30000,254.18,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.2,30000,336.54,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.3,30000,237.34,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.4,30000,409.87,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.5,30000,272.71,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.6,30000,445.19,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.7,30000,657.71,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.8,30000,524.49,source_pruning_ratio.md,425
+Tanks & Temples,PUP,,0.9,30000,1039.76,source_pruning_ratio.md,425
+NeRF Synthetic,PUP,,0.1,0,815.67,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.2,0,912.23,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.3,0,1078.14,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.4,0,1214.56,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.5,0,1453.24,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.6,0,1722.3,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.7,0,1933.85,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.8,0,2153.66,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.9,0,2224.59,source_pruning_ratio.md,451
+NeRF Synthetic,PUP,,0.1,5000,653.46,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.2,5000,892.59,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.3,5000,1092.66,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.4,5000,1131.0,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.5,5000,1389.18,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.6,5000,1598.25,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.7,5000,1724.52,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.8,5000,2141.62,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.9,5000,3040.42,source_pruning_ratio.md,452
+NeRF Synthetic,PUP,,0.1,10000,829.0,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.2,10000,923.15,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.3,10000,1110.47,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.4,10000,1129.96,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.5,10000,1504.02,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.6,10000,1681.45,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.7,10000,1925.34,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.8,10000,2235.95,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.9,10000,2524.54,source_pruning_ratio.md,453
+NeRF Synthetic,PUP,,0.1,15000,858.44,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.2,15000,942.91,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.3,15000,1068.82,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.4,15000,1177.8,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.5,15000,1504.29,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.6,15000,1721.85,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.7,15000,1888.12,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.8,15000,2191.11,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.9,15000,3007.68,source_pruning_ratio.md,454
+NeRF Synthetic,PUP,,0.1,20000,838.77,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.2,20000,943.69,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.3,20000,1053.66,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.4,20000,1130.24,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.5,20000,1425.6,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.6,20000,1572.39,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.7,20000,1860.48,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.8,20000,2201.67,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.9,20000,2769.45,source_pruning_ratio.md,455
+NeRF Synthetic,PUP,,0.1,25000,807.38,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.2,25000,916.91,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.3,25000,1106.6,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.4,25000,1086.06,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.5,25000,1438.23,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.6,25000,1411.14,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.7,25000,1797.28,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.8,25000,2356.08,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.9,25000,2909.28,source_pruning_ratio.md,456
+NeRF Synthetic,PUP,,0.1,30000,841.03,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.2,30000,951.42,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.3,30000,1060.43,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.4,30000,1139.77,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.5,30000,1293.78,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.6,30000,1498.58,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.7,30000,1971.08,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.8,30000,2393.76,source_pruning_ratio.md,457
+NeRF Synthetic,PUP,,0.9,30000,2881.82,source_pruning_ratio.md,457
+Ref-NeRF,PUP,,0.1,0,1062.87,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.2,0,1191.88,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.3,0,1171.7,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.4,0,1369.29,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.5,0,1646.71,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.6,0,1856.85,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.7,0,2146.67,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.8,0,2530.01,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.9,0,2787.8,source_pruning_ratio.md,483
+Ref-NeRF,PUP,,0.1,5000,1115.55,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.2,5000,1030.09,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.3,5000,1331.26,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.4,5000,1490.06,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.5,5000,1661.52,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.6,5000,1606.96,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.7,5000,1871.67,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.8,5000,2398.68,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.9,5000,2121.33,source_pruning_ratio.md,484
+Ref-NeRF,PUP,,0.1,10000,1042.71,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.2,10000,1059.46,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.3,10000,1365.7,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.4,10000,1315.92,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.5,10000,1698.24,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.6,10000,1704.79,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.7,10000,1912.58,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.8,10000,2114.9,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.9,10000,2196.72,source_pruning_ratio.md,485
+Ref-NeRF,PUP,,0.1,15000,935.34,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.2,15000,1212.82,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.3,15000,1323.29,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.4,15000,1349.45,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.5,15000,1598.33,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.6,15000,1851.27,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.7,15000,1892.68,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.8,15000,2087.46,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.9,15000,2500.51,source_pruning_ratio.md,486
+Ref-NeRF,PUP,,0.1,20000,1059.82,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.2,20000,982.62,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.3,20000,1338.63,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.4,20000,1366.11,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.5,20000,1603.36,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.6,20000,1758.94,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.7,20000,1971.51,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.8,20000,2095.1,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.9,20000,2408.77,source_pruning_ratio.md,487
+Ref-NeRF,PUP,,0.1,25000,1044.84,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.2,25000,1071.36,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.3,25000,1379.16,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.4,25000,1215.42,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.5,25000,1379.96,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.6,25000,1641.53,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.7,25000,1756.35,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.8,25000,2028.64,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.9,25000,2379.97,source_pruning_ratio.md,488
+Ref-NeRF,PUP,,0.1,30000,878.4,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.2,30000,1234.51,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.3,30000,1237.86,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.4,30000,1452.1,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.5,30000,1462.64,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.6,30000,1822.92,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.7,30000,1942.31,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.8,30000,2234.41,source_pruning_ratio.md,489
+Ref-NeRF,PUP,,0.9,30000,2400.12,source_pruning_ratio.md,489
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,517
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,518
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,519
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,520
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,521
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,522
+Mip-NeRF 360,MesonGS,,0.1,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.2,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.3,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.4,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.5,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.6,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.7,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.8,,,source_pruning_ratio.md,523
+Mip-NeRF 360,MesonGS,,0.9,,,source_pruning_ratio.md,523
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,549
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,550
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,551
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,552
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,553
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,554
+Deep Blending,MesonGS,,0.1,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.2,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.3,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.4,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.5,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.6,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.7,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.8,,,source_pruning_ratio.md,555
+Deep Blending,MesonGS,,0.9,,,source_pruning_ratio.md,555
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,581
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,582
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,583
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,584
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,585
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,586
+Tanks & Temples,MesonGS,,0.1,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.2,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.3,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.4,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.5,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.6,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.7,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.8,,,source_pruning_ratio.md,587
+Tanks & Temples,MesonGS,,0.9,,,source_pruning_ratio.md,587
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,613
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,614
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,615
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,616
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,617
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,618
+NeRF Synthetic,MesonGS,,0.1,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.2,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.3,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.4,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.5,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.6,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.7,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.8,,,source_pruning_ratio.md,619
+NeRF Synthetic,MesonGS,,0.9,,,source_pruning_ratio.md,619
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,645
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,646
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,647
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,648
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,649
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,650
+Ref-NeRF,MesonGS,,0.1,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.2,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.3,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.4,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.5,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.6,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.7,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.8,,,source_pruning_ratio.md,651
+Ref-NeRF,MesonGS,,0.9,,,source_pruning_ratio.md,651
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,679
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,680
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,681
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,682
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,683
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,684
+Mip-NeRF 360,C3DGS,,0.1,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.2,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.3,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.4,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.5,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.6,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.7,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.8,,,source_pruning_ratio.md,685
+Mip-NeRF 360,C3DGS,,0.9,,,source_pruning_ratio.md,685
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,711
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,712
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,713
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,714
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,715
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,716
+Deep Blending,C3DGS,,0.1,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.2,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.3,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.4,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.5,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.6,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.7,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.8,,,source_pruning_ratio.md,717
+Deep Blending,C3DGS,,0.9,,,source_pruning_ratio.md,717
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,752
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,753
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,754
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,755
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,756
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,757
+Tanks & Temples,C3DGS,,0.1,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.2,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.3,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.4,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.5,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.6,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.7,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.8,,,source_pruning_ratio.md,758
+Tanks & Temples,C3DGS,,0.9,,,source_pruning_ratio.md,758
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,784
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,785
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,786
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,787
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,788
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,789
+NeRF Synthetic,C3DGS,,0.1,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.2,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.3,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.4,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.5,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.6,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.7,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.8,,,source_pruning_ratio.md,790
+NeRF Synthetic,C3DGS,,0.9,,,source_pruning_ratio.md,790
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,816
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,817
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,818
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,819
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,820
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,821
+Ref-NeRF,C3DGS,,0.1,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.2,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.3,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.4,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.5,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.6,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.7,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.8,,,source_pruning_ratio.md,822
+Ref-NeRF,C3DGS,,0.9,,,source_pruning_ratio.md,822
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,850
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,851
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,852
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,853
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,854
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,855
+Mip-NeRF 360,EAGLES,,0.1,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.2,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.3,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.4,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.5,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.6,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.7,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.8,,,source_pruning_ratio.md,856
+Mip-NeRF 360,EAGLES,,0.9,,,source_pruning_ratio.md,856
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,882
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,883
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,884
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,885
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,886
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,887
+Deep Blending,EAGLES,,0.1,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.2,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.3,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.4,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.5,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.6,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.7,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.8,,,source_pruning_ratio.md,888
+Deep Blending,EAGLES,,0.9,,,source_pruning_ratio.md,888
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,914
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,915
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,916
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,917
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,918
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,919
+Tanks & Temples,EAGLES,,0.1,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.2,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.3,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.4,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.5,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.6,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.7,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.8,,,source_pruning_ratio.md,920
+Tanks & Temples,EAGLES,,0.9,,,source_pruning_ratio.md,920
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,946
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,947
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,948
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,949
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,950
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,951
+NeRF Synthetic,EAGLES,,0.1,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.2,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.3,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.4,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.5,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.6,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.7,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.8,,,source_pruning_ratio.md,952
+NeRF Synthetic,EAGLES,,0.9,,,source_pruning_ratio.md,952
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,978
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,979
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,980
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,981
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,982
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,983
+Ref-NeRF,EAGLES,,0.1,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.2,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.3,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.4,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.5,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.6,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.7,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.8,,,source_pruning_ratio.md,984
+Ref-NeRF,EAGLES,,0.9,,,source_pruning_ratio.md,984
+Mip-NeRF 360,REFINE,,0.1,0,183.55,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.2,0,228.33,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.3,0,220.69,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.4,0,296.68,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.5,0,305.25,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.6,0,398.29,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.7,0,424.97,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.8,0,661.82,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.9,0,776.29,source_pruning_ratio.md,1012
+Mip-NeRF 360,REFINE,,0.1,5000,194.07,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.2,5000,221.63,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.3,5000,240.15,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.4,5000,295.37,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.5,5000,288.32,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.6,5000,375.8,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.7,5000,406.71,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.8,5000,474.89,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.9,5000,675.75,source_pruning_ratio.md,1013
+Mip-NeRF 360,REFINE,,0.1,10000,178.32,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.2,10000,246.8,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.3,10000,234.85,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.4,10000,286.91,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.5,10000,320.16,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.6,10000,366.02,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.7,10000,393.07,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.8,10000,442.63,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.9,10000,699.6,source_pruning_ratio.md,1014
+Mip-NeRF 360,REFINE,,0.1,15000,187.63,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.2,15000,236.59,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.3,15000,233.35,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.4,15000,277.57,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.5,15000,296.09,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.6,15000,370.08,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.7,15000,389.34,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.8,15000,449.72,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.9,15000,625.97,source_pruning_ratio.md,1015
+Mip-NeRF 360,REFINE,,0.1,20000,191.04,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.2,20000,243.51,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.3,20000,234.5,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.4,20000,276.79,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.5,20000,286.74,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.6,20000,300.71,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.7,20000,397.09,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.8,20000,513.28,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.9,20000,673.84,source_pruning_ratio.md,1016
+Mip-NeRF 360,REFINE,,0.1,25000,170.34,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.2,25000,244.62,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.3,25000,236.27,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.4,25000,268.31,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.5,25000,261.93,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.6,25000,302.23,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.7,25000,387.14,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.8,25000,454.93,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.9,25000,641.77,source_pruning_ratio.md,1017
+Mip-NeRF 360,REFINE,,0.1,30000,190.87,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.2,30000,243.85,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.3,30000,235.31,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.4,30000,264.66,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.5,30000,277.6,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.6,30000,308.0,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.7,30000,408.89,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.8,30000,459.5,source_pruning_ratio.md,1018
+Mip-NeRF 360,REFINE,,0.9,30000,634.39,source_pruning_ratio.md,1018
+Deep Blending,REFINE,,0.1,0,192.32,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.2,0,219.34,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.3,0,303.2,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.4,0,235.47,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.5,0,366.84,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.6,0,480.28,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.7,0,449.04,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.8,0,872.09,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.9,0,1272.97,source_pruning_ratio.md,1044
+Deep Blending,REFINE,,0.1,5000,195.87,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.2,5000,254.28,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.3,5000,295.07,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.4,5000,271.8,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.5,5000,393.0,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.6,5000,484.66,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.7,5000,587.93,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.8,5000,789.51,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.9,5000,1079.92,source_pruning_ratio.md,1045
+Deep Blending,REFINE,,0.1,10000,228.11,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.2,10000,230.02,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.3,10000,279.03,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.4,10000,252.93,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.5,10000,309.15,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.6,10000,472.72,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.7,10000,529.33,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.8,10000,741.47,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.9,10000,1078.79,source_pruning_ratio.md,1046
+Deep Blending,REFINE,,0.1,15000,208.7,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.2,15000,226.09,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.3,15000,284.79,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.4,15000,294.97,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.5,15000,387.05,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.6,15000,365.78,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.7,15000,402.83,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.8,15000,731.85,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.9,15000,655.75,source_pruning_ratio.md,1047
+Deep Blending,REFINE,,0.1,20000,228.09,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.2,20000,254.07,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.3,20000,288.54,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.4,20000,335.27,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.5,20000,334.63,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.6,20000,457.88,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.7,20000,400.19,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.8,20000,530.12,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.9,20000,991.81,source_pruning_ratio.md,1048
+Deep Blending,REFINE,,0.1,25000,228.01,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.2,25000,228.54,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.3,25000,290.8,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.4,25000,311.67,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.5,25000,388.61,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.6,25000,402.1,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.7,25000,518.11,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.8,25000,725.62,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.9,25000,973.93,source_pruning_ratio.md,1049
+Deep Blending,REFINE,,0.1,30000,227.55,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.2,30000,232.91,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.3,30000,228.23,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.4,30000,333.85,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.5,30000,355.45,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.6,30000,410.09,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.7,30000,563.44,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.8,30000,659.49,source_pruning_ratio.md,1050
+Deep Blending,REFINE,,0.9,30000,852.91,source_pruning_ratio.md,1050
+Tanks & Temples,REFINE,,0.1,0,223.33,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.2,0,343.22,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.3,0,278.46,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.4,0,434.2,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.5,0,281.67,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.6,0,326.8,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.7,0,554.54,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.8,0,514.99,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.9,0,920.57,source_pruning_ratio.md,1076
+Tanks & Temples,REFINE,,0.1,5000,247.8,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.2,5000,339.01,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.3,5000,197.77,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.4,5000,429.22,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.5,5000,406.58,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.6,5000,322.56,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.7,5000,420.9,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.8,5000,498.5,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.9,5000,1192.19,source_pruning_ratio.md,1077
+Tanks & Temples,REFINE,,0.1,10000,163.57,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.2,10000,332.56,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.3,10000,199.92,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.4,10000,424.99,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.5,10000,418.93,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.6,10000,410.37,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.7,10000,362.3,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.8,10000,580.03,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.9,10000,741.34,source_pruning_ratio.md,1078
+Tanks & Temples,REFINE,,0.1,15000,173.96,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.2,15000,332.71,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.3,15000,197.66,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.4,15000,422.21,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.5,15000,334.5,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.6,15000,293.49,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.7,15000,407.68,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.8,15000,886.72,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.9,15000,1224.39,source_pruning_ratio.md,1079
+Tanks & Temples,REFINE,,0.1,20000,159.35,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.2,20000,331.34,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.3,20000,366.06,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.4,20000,418.27,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.5,20000,273.94,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.6,20000,306.64,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.7,20000,453.6,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.8,20000,487.21,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.9,20000,768.58,source_pruning_ratio.md,1080
+Tanks & Temples,REFINE,,0.1,25000,165.23,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.2,25000,332.25,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.3,25000,212.1,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.4,25000,419.41,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.5,25000,254.91,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.6,25000,424.75,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.7,25000,437.8,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.8,25000,617.69,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.9,25000,797.29,source_pruning_ratio.md,1081
+Tanks & Temples,REFINE,,0.1,30000,244.4,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.2,30000,332.01,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.3,30000,306.06,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.4,30000,417.99,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.5,30000,272.62,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.6,30000,294.57,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.7,30000,596.58,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.8,30000,462.27,source_pruning_ratio.md,1082
+Tanks & Temples,REFINE,,0.9,30000,800.84,source_pruning_ratio.md,1082
+NeRF Synthetic,REFINE,,0.1,0,839.28,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.2,0,902.01,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.3,0,1130.72,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.4,0,1238.48,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.5,0,1441.1,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.6,0,1737.84,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.7,0,1967.58,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.8,0,2419.25,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.9,0,2573.31,source_pruning_ratio.md,1108
+NeRF Synthetic,REFINE,,0.1,5000,835.86,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.2,5000,895.09,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.3,5000,1097.69,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.4,5000,1117.17,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.5,5000,1388.5,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.6,5000,1681.34,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.7,5000,1817.98,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.8,5000,2051.61,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.9,5000,2532.81,source_pruning_ratio.md,1109
+NeRF Synthetic,REFINE,,0.1,10000,815.3,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.2,10000,959.94,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.3,10000,1044.16,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.4,10000,1118.28,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.5,10000,1390.99,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.6,10000,1670.73,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.7,10000,1797.25,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.8,10000,2218.98,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.9,10000,2519.41,source_pruning_ratio.md,1110
+NeRF Synthetic,REFINE,,0.1,15000,832.74,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.2,15000,901.34,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.3,15000,1100.62,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.4,15000,1231.15,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.5,15000,1469.06,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.6,15000,1681.93,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.7,15000,1736.58,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.8,15000,2224.84,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.9,15000,2611.51,source_pruning_ratio.md,1111
+NeRF Synthetic,REFINE,,0.1,20000,798.99,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.2,20000,948.6,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.3,20000,1099.23,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.4,20000,1136.15,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.5,20000,1467.75,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.6,20000,1656.99,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.7,20000,1936.48,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.8,20000,2060.81,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.9,20000,2593.91,source_pruning_ratio.md,1112
+NeRF Synthetic,REFINE,,0.1,25000,790.24,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.2,25000,893.02,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.3,25000,1096.93,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.4,25000,1114.76,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.5,25000,1421.99,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.6,25000,1439.51,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.7,25000,1832.01,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.8,25000,2235.52,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.9,25000,2662.62,source_pruning_ratio.md,1113
+NeRF Synthetic,REFINE,,0.1,30000,833.17,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.2,30000,948.45,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.3,30000,1037.74,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.4,30000,1153.36,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.5,30000,1396.75,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.6,30000,1608.55,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.7,30000,1910.7,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.8,30000,2221.63,source_pruning_ratio.md,1114
+NeRF Synthetic,REFINE,,0.9,30000,2479.74,source_pruning_ratio.md,1114
+Ref-NeRF,REFINE,,0.1,0,1179.73,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.2,0,1112.55,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.3,0,1170.18,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.4,0,1327.18,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.5,0,1496.59,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.6,0,1824.92,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.7,0,2154.83,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.8,0,1957.56,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.9,0,2436.72,source_pruning_ratio.md,1140
+Ref-NeRF,REFINE,,0.1,5000,1145.06,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.2,5000,1113.32,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.3,5000,1147.93,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.4,5000,1494.84,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.5,5000,1600.58,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.6,5000,1424.46,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.7,5000,1540.55,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.8,5000,1584.3,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.9,5000,2213.07,source_pruning_ratio.md,1141
+Ref-NeRF,REFINE,,0.1,10000,1118.17,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.2,10000,973.82,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.3,10000,1295.67,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.4,10000,1482.16,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.5,10000,1566.36,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.6,10000,1653.12,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.7,10000,1878.27,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.8,10000,1644.56,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.9,10000,2424.35,source_pruning_ratio.md,1142
+Ref-NeRF,REFINE,,0.1,15000,1090.73,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.2,15000,1089.85,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.3,15000,1312.34,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.4,15000,1461.74,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.5,15000,1264.22,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.6,15000,1637.55,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.7,15000,1483.48,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.8,15000,1631.18,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.9,15000,2040.07,source_pruning_ratio.md,1143
+Ref-NeRF,REFINE,,0.1,20000,1096.25,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.2,20000,1105.71,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.3,20000,1257.18,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.4,20000,1308.8,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.5,20000,1585.46,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.6,20000,1685.93,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.7,20000,1240.39,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.8,20000,1942.32,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.9,20000,2073.53,source_pruning_ratio.md,1144
+Ref-NeRF,REFINE,,0.1,25000,1123.57,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.2,25000,862.89,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.3,25000,1311.98,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.4,25000,1327.34,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.5,25000,1517.73,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.6,25000,1725.72,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.7,25000,1517.38,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.8,25000,1855.83,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.9,25000,2171.18,source_pruning_ratio.md,1145
+Ref-NeRF,REFINE,,0.1,30000,1112.22,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.2,30000,1139.48,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.3,30000,1324.68,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.4,30000,1046.25,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.5,30000,1481.26,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.6,30000,1686.05,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.7,30000,1737.38,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.8,30000,1780.33,source_pruning_ratio.md,1146
+Ref-NeRF,REFINE,,0.9,30000,1941.38,source_pruning_ratio.md,1146
+Mip-NeRF 360,RAP,,0.1,0,216.64,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.2,0,234.81,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.3,0,230.16,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.4,0,315.42,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.5,0,310.2,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.6,0,329.36,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.7,0,425.91,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.8,0,501.06,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.9,0,836.54,source_pruning_ratio.md,1174
+Mip-NeRF 360,RAP,,0.1,5000,191.45,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.2,5000,234.47,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.3,5000,238.49,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.4,5000,298.62,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.5,5000,297.57,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.6,5000,335.9,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.7,5000,367.74,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.8,5000,479.26,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.9,5000,530.2,source_pruning_ratio.md,1175
+Mip-NeRF 360,RAP,,0.1,10000,191.19,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.2,10000,245.92,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.3,10000,231.63,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.4,10000,301.81,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.5,10000,279.62,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.6,10000,334.02,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.7,10000,378.86,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.8,10000,517.97,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.9,10000,717.95,source_pruning_ratio.md,1176
+Mip-NeRF 360,RAP,,0.1,15000,190.74,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.2,15000,240.74,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.3,15000,204.26,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.4,15000,280.4,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.5,15000,282.02,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.6,15000,328.9,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.7,15000,410.02,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.8,15000,438.44,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.9,15000,568.28,source_pruning_ratio.md,1177
+Mip-NeRF 360,RAP,,0.1,20000,175.27,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.2,20000,237.57,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.3,20000,214.65,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.4,20000,275.1,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.5,20000,271.21,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.6,20000,316.05,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.7,20000,344.35,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.8,20000,543.39,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.9,20000,695.71,source_pruning_ratio.md,1178
+Mip-NeRF 360,RAP,,0.1,25000,186.58,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.2,25000,242.52,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.3,25000,229.89,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.4,25000,280.18,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.5,25000,257.04,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.6,25000,313.49,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.7,25000,331.21,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.8,25000,489.15,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.9,25000,633.7,source_pruning_ratio.md,1179
+Mip-NeRF 360,RAP,,0.1,30000,189.97,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.2,30000,242.11,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.3,30000,224.08,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.4,30000,275.79,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.5,30000,254.23,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.6,30000,325.11,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.7,30000,363.23,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.8,30000,530.53,source_pruning_ratio.md,1180
+Mip-NeRF 360,RAP,,0.9,30000,643.34,source_pruning_ratio.md,1180
+Deep Blending,RAP,,0.1,0,240.89,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.2,0,263.66,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.3,0,271.01,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.4,0,194.7,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.5,0,395.64,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.6,0,469.89,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.7,0,616.69,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.8,0,823.94,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.9,0,1292.06,source_pruning_ratio.md,1206
+Deep Blending,RAP,,0.1,5000,234.41,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.2,5000,263.47,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.3,5000,299.65,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.4,5000,204.32,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.5,5000,393.03,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.6,5000,424.14,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.7,5000,497.26,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.8,5000,571.88,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.9,5000,805.7,source_pruning_ratio.md,1207
+Deep Blending,RAP,,0.1,10000,212.81,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.2,10000,252.89,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.3,10000,273.11,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.4,10000,333.2,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.5,10000,272.32,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.6,10000,445.24,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.7,10000,513.34,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.8,10000,717.7,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.9,10000,1050.3,source_pruning_ratio.md,1208
+Deep Blending,RAP,,0.1,15000,182.23,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.2,15000,236.23,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.3,15000,205.03,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.4,15000,270.58,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.5,15000,316.3,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.6,15000,442.24,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.7,15000,558.95,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.8,15000,713.92,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.9,15000,1045.6,source_pruning_ratio.md,1209
+Deep Blending,RAP,,0.1,20000,204.55,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.2,20000,233.01,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.3,20000,240.1,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.4,20000,308.52,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.5,20000,376.83,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.6,20000,374.72,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.7,20000,520.88,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.8,20000,698.13,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.9,20000,748.95,source_pruning_ratio.md,1210
+Deep Blending,RAP,,0.1,25000,151.72,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.2,25000,254.28,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.3,25000,259.09,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.4,25000,309.38,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.5,25000,381.95,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.6,25000,298.48,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.7,25000,551.25,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.8,25000,702.73,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.9,25000,1032.66,source_pruning_ratio.md,1211
+Deep Blending,RAP,,0.1,30000,228.59,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.2,30000,254.86,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.3,30000,281.42,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.4,30000,254.95,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.5,30000,357.78,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.6,30000,296.41,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.7,30000,460.71,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.8,30000,718.81,source_pruning_ratio.md,1212
+Deep Blending,RAP,,0.9,30000,1021.03,source_pruning_ratio.md,1212
+Tanks & Temples,RAP,,0.1,0,169.77,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.2,0,351.51,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.3,0,293.68,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.4,0,450.97,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.5,0,404.42,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.6,0,362.2,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.7,0,445.1,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.8,0,553.65,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.9,0,1371.32,source_pruning_ratio.md,1238
+Tanks & Temples,RAP,,0.1,5000,308.22,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.2,5000,346.77,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.3,5000,219.19,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.4,5000,444.63,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.5,5000,401.86,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.6,5000,322.82,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.7,5000,424.23,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.8,5000,919.14,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.9,5000,922.99,source_pruning_ratio.md,1239
+Tanks & Temples,RAP,,0.1,10000,231.15,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.2,10000,341.37,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.3,10000,216.02,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.4,10000,440.71,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.5,10000,288.63,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.6,10000,448.64,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.7,10000,379.24,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.8,10000,641.64,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.9,10000,825.38,source_pruning_ratio.md,1240
+Tanks & Temples,RAP,,0.1,15000,163.6,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.2,15000,340.95,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.3,15000,200.53,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.4,15000,438.43,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.5,15000,372.16,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.6,15000,560.99,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.7,15000,336.29,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.8,15000,501.04,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.9,15000,1100.54,source_pruning_ratio.md,1241
+Tanks & Temples,RAP,,0.1,20000,162.5,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.2,20000,339.45,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.3,20000,317.04,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.4,20000,435.72,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.5,20000,289.33,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.6,20000,306.87,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.7,20000,489.5,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.8,20000,527.19,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.9,20000,847.3,source_pruning_ratio.md,1242
+Tanks & Temples,RAP,,0.1,25000,217.72,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.2,25000,339.49,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.3,25000,240.58,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.4,25000,433.16,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.5,25000,343.47,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.6,25000,326.08,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.7,25000,554.7,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.8,25000,676.01,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.9,25000,843.24,source_pruning_ratio.md,1243
+Tanks & Temples,RAP,,0.1,30000,246.6,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.2,30000,339.01,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.3,30000,201.71,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.4,30000,435.75,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.5,30000,392.38,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.6,30000,412.81,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.7,30000,357.29,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.8,30000,468.05,source_pruning_ratio.md,1244
+Tanks & Temples,RAP,,0.9,30000,723.71,source_pruning_ratio.md,1244
+NeRF Synthetic,RAP,,0.1,0,811.16,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.2,0,870.3,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.3,0,999.3,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.4,0,1227.81,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.5,0,1431.51,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.6,0,1661.18,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.7,0,2051.73,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.8,0,2471.74,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.9,0,2474.54,source_pruning_ratio.md,1270
+NeRF Synthetic,RAP,,0.1,5000,816.34,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.2,5000,837.23,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.3,5000,1059.33,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.4,5000,1133.54,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.5,5000,1400.65,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.6,5000,1675.69,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.7,5000,1985.51,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.8,5000,2273.17,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.9,5000,2317.56,source_pruning_ratio.md,1271
+NeRF Synthetic,RAP,,0.1,10000,837.28,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.2,10000,789.1,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.3,10000,1076.15,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.4,10000,1102.29,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.5,10000,1278.12,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.6,10000,1548.36,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.7,10000,1877.09,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.8,10000,2432.43,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.9,10000,2644.21,source_pruning_ratio.md,1272
+NeRF Synthetic,RAP,,0.1,15000,804.66,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.2,15000,885.82,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.3,15000,1057.34,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.4,15000,1156.27,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.5,15000,1349.5,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.6,15000,1619.54,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.7,15000,1909.31,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.8,15000,2357.77,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.9,15000,2440.85,source_pruning_ratio.md,1273
+NeRF Synthetic,RAP,,0.1,20000,816.12,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.2,20000,906.4,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.3,20000,1041.3,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.4,20000,1066.7,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.5,20000,1253.13,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.6,20000,1384.6,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.7,20000,1947.93,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.8,20000,2211.22,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.9,20000,2893.07,source_pruning_ratio.md,1274
+NeRF Synthetic,RAP,,0.1,25000,764.42,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.2,25000,904.79,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.3,25000,1074.32,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.4,25000,1123.65,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.5,25000,1114.62,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.6,25000,1519.91,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.7,25000,2021.64,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.8,25000,2346.54,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.9,25000,2536.72,source_pruning_ratio.md,1275
+NeRF Synthetic,RAP,,0.1,30000,797.18,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.2,30000,925.14,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.3,30000,1052.42,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.4,30000,1131.76,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.5,30000,1290.93,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.6,30000,1594.33,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.7,30000,1981.82,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.8,30000,2121.23,source_pruning_ratio.md,1276
+NeRF Synthetic,RAP,,0.9,30000,2896.01,source_pruning_ratio.md,1276
+Ref-NeRF,RAP,,0.1,0,1131.9,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.2,0,1063.1,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.3,0,1337.97,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.4,0,1386.29,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.5,0,1539.18,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.6,0,1640.49,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.7,0,1779.82,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.8,0,2288.87,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.9,0,1892.87,source_pruning_ratio.md,1302
+Ref-NeRF,RAP,,0.1,5000,1125.88,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.2,5000,1035.86,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.3,5000,1174.27,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.4,5000,1444.68,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.5,5000,1569.24,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.6,5000,1638.8,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.7,5000,1511.45,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.8,5000,2097.82,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.9,5000,2168.3,source_pruning_ratio.md,1303
+Ref-NeRF,RAP,,0.1,10000,1021.11,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.2,10000,967.53,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.3,10000,1292.5,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.4,10000,1401.69,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.5,10000,1529.18,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.6,10000,1424.02,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.7,10000,1492.96,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.8,10000,1752.92,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.9,10000,2618.52,source_pruning_ratio.md,1304
+Ref-NeRF,RAP,,0.1,15000,1109.71,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.2,15000,1071.39,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.3,15000,1160.0,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.4,15000,1217.0,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.5,15000,1515.7,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.6,15000,1460.28,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.7,15000,1552.15,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.8,15000,2187.86,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.9,15000,2178.36,source_pruning_ratio.md,1305
+Ref-NeRF,RAP,,0.1,20000,993.97,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.2,20000,958.52,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.3,20000,1291.55,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.4,20000,1276.35,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.5,20000,1381.46,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.6,20000,1458.15,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.7,20000,1606.51,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.8,20000,2128.76,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.9,20000,2218.25,source_pruning_ratio.md,1306
+Ref-NeRF,RAP,,0.1,25000,1084.73,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.2,25000,1101.82,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.3,25000,1086.89,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.4,25000,1024.09,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.5,25000,1536.82,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.6,25000,1308.6,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.7,25000,1728.63,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.8,25000,2000.44,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.9,25000,2308.44,source_pruning_ratio.md,1307
+Ref-NeRF,RAP,,0.1,30000,1107.26,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.2,30000,1060.8,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.3,30000,1231.89,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.4,30000,1408.86,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.5,30000,1061.4,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.6,30000,1633.83,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.7,30000,1887.28,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.8,30000,1768.86,source_pruning_ratio.md,1308
+Ref-NeRF,RAP,,0.9,30000,2156.96,source_pruning_ratio.md,1308
+Mip-NeRF 360,CoreSet,,0.1,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.2,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.3,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.4,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.5,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.6,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.7,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.8,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.9,0,,source_pruning_ratio.md,1336
+Mip-NeRF 360,CoreSet,,0.1,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.2,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.3,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.4,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.5,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.6,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.7,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.8,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.9,5000,,source_pruning_ratio.md,1337
+Mip-NeRF 360,CoreSet,,0.1,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.2,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.3,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.4,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.5,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.6,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.7,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.8,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.9,10000,,source_pruning_ratio.md,1338
+Mip-NeRF 360,CoreSet,,0.1,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.2,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.3,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.4,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.5,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.6,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.7,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.8,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.9,15000,,source_pruning_ratio.md,1339
+Mip-NeRF 360,CoreSet,,0.1,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.2,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.3,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.4,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.5,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.6,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.7,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.8,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.9,20000,,source_pruning_ratio.md,1340
+Mip-NeRF 360,CoreSet,,0.1,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.2,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.3,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.4,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.5,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.6,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.7,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.8,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.9,25000,,source_pruning_ratio.md,1341
+Mip-NeRF 360,CoreSet,,0.1,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.2,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.3,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.4,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.5,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.6,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.7,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.8,30000,,source_pruning_ratio.md,1342
+Mip-NeRF 360,CoreSet,,0.9,30000,,source_pruning_ratio.md,1342
+Deep Blending,CoreSet,,0.1,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.2,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.3,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.4,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.5,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.6,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.7,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.8,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.9,0,,source_pruning_ratio.md,1368
+Deep Blending,CoreSet,,0.1,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.2,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.3,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.4,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.5,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.6,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.7,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.8,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.9,5000,,source_pruning_ratio.md,1369
+Deep Blending,CoreSet,,0.1,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.2,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.3,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.4,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.5,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.6,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.7,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.8,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.9,10000,,source_pruning_ratio.md,1370
+Deep Blending,CoreSet,,0.1,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.2,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.3,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.4,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.5,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.6,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.7,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.8,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.9,15000,,source_pruning_ratio.md,1371
+Deep Blending,CoreSet,,0.1,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.2,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.3,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.4,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.5,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.6,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.7,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.8,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.9,20000,,source_pruning_ratio.md,1372
+Deep Blending,CoreSet,,0.1,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.2,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.3,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.4,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.5,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.6,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.7,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.8,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.9,25000,,source_pruning_ratio.md,1373
+Deep Blending,CoreSet,,0.1,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.2,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.3,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.4,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.5,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.6,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.7,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.8,30000,,source_pruning_ratio.md,1374
+Deep Blending,CoreSet,,0.9,30000,,source_pruning_ratio.md,1374
+Tanks & Temples,CoreSet,,0.1,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.2,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.3,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.4,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.5,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.6,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.7,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.8,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.9,0,,source_pruning_ratio.md,1400
+Tanks & Temples,CoreSet,,0.1,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.2,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.3,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.4,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.5,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.6,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.7,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.8,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.9,5000,,source_pruning_ratio.md,1401
+Tanks & Temples,CoreSet,,0.1,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.2,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.3,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.4,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.5,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.6,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.7,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.8,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.9,10000,,source_pruning_ratio.md,1402
+Tanks & Temples,CoreSet,,0.1,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.2,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.3,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.4,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.5,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.6,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.7,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.8,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.9,15000,,source_pruning_ratio.md,1403
+Tanks & Temples,CoreSet,,0.1,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.2,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.3,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.4,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.5,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.6,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.7,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.8,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.9,20000,,source_pruning_ratio.md,1404
+Tanks & Temples,CoreSet,,0.1,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.2,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.3,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.4,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.5,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.6,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.7,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.8,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.9,25000,,source_pruning_ratio.md,1405
+Tanks & Temples,CoreSet,,0.1,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.2,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.3,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.4,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.5,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.6,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.7,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.8,30000,,source_pruning_ratio.md,1406
+Tanks & Temples,CoreSet,,0.9,30000,,source_pruning_ratio.md,1406
+NeRF Synthetic,CoreSet,,0.1,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.2,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.3,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.4,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.5,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.6,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.7,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.8,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.9,0,,source_pruning_ratio.md,1432
+NeRF Synthetic,CoreSet,,0.1,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.2,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.3,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.4,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.5,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.6,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.7,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.8,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.9,5000,,source_pruning_ratio.md,1433
+NeRF Synthetic,CoreSet,,0.1,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.2,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.3,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.4,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.5,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.6,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.7,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.8,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.9,10000,,source_pruning_ratio.md,1434
+NeRF Synthetic,CoreSet,,0.1,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.2,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.3,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.4,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.5,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.6,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.7,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.8,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.9,15000,,source_pruning_ratio.md,1435
+NeRF Synthetic,CoreSet,,0.1,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.2,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.3,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.4,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.5,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.6,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.7,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.8,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.9,20000,,source_pruning_ratio.md,1436
+NeRF Synthetic,CoreSet,,0.1,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.2,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.3,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.4,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.5,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.6,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.7,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.8,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.9,25000,,source_pruning_ratio.md,1437
+NeRF Synthetic,CoreSet,,0.1,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.2,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.3,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.4,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.5,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.6,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.7,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.8,30000,,source_pruning_ratio.md,1438
+NeRF Synthetic,CoreSet,,0.9,30000,,source_pruning_ratio.md,1438

@@ -1,0 +1,140 @@
+#benchmark-explorer .xcmp {
+  --xcmp-line: #d5dacf;
+  --xcmp-green: #285441;
+  --xcmp-rust: #88472e;
+  container-type: inline-size;
+  margin: 1.15rem 0 1rem;
+  padding: clamp(.85rem,2.2vw,1.45rem);
+  color: #24342a;
+  background: #fbfcf7;
+  border: 1px solid var(--xcmp-line);
+  border-radius: .42rem;
+}
+.xcmp .xcmp-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  padding-bottom: .7rem;
+}
+.xcmp .xcmp-heading h4 {
+  margin: 0;
+  color: #283c2d;
+  font: 600 1.1rem/1.35 var(--sans, sans-serif);
+  letter-spacing: -.016em;
+}
+.xcmp .xcmp-scope { color: #58695b; font-size: .88rem; }
+.xcmp .xcmp-controls {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto;
+  align-items: end;
+  gap: .55rem;
+  margin: 0 0 .75rem;
+}
+.xcmp .xcmp-field {
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0,1fr);
+  align-items: center;
+  gap: .25rem .36rem;
+  min-width: 0;
+  margin: 0;
+}
+.xcmp .xcmp-field-name { font-size: .85rem; color: #405343; font-weight: 550; }
+.xcmp .xcmp-mark, #benchmark-explorer .bench-chart-row[data-xcmp] .bench-method-label::after {
+  display: inline-grid;
+  place-items: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 1px solid currentColor;
+  border-radius: .2rem;
+  font: 600 .72rem/1 var(--sans,sans-serif);
+  letter-spacing: 0;
+}
+.xcmp .xcmp-a .xcmp-mark, #benchmark-explorer .bench-chart-row[data-xcmp="A"] .bench-method-label::after {
+  color: var(--xcmp-green, #285441);
+  background: #e9f0e6;
+}
+.xcmp .xcmp-b .xcmp-mark, #benchmark-explorer .bench-chart-row[data-xcmp="B"] .bench-method-label::after {
+  color: var(--xcmp-rust, #88472e);
+  background: #f6ede4;
+}
+#benchmark-explorer .bench-chart-row[data-xcmp="A"] .bench-method-label::after { content: "A"; }
+#benchmark-explorer .bench-chart-row[data-xcmp="B"] .bench-method-label::after { content: "B"; }
+#benchmark-explorer .bench-chart-row[data-xcmp] .bench-method-label::after {
+  width: .95rem;
+  height: .95rem;
+  margin-inline-start: .35rem;
+  vertical-align: .06em;
+  font-size: .62rem;
+}
+#benchmark-explorer .xcmp .xcmp-field select {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  padding: .42rem .48rem;
+  min-height: 2.35rem;
+  color: #253b2d;
+  background-color: white;
+  border: 1px solid #adb9a9;
+  border-radius: .28rem;
+  font-size: 1rem;
+}
+#benchmark-explorer .xcmp .xcmp-swap {
+  min-height: 2.35rem;
+  white-space: nowrap;
+  border: 1px solid #b7c1b2;
+  border-radius: .28rem;
+  color: #2d4936;
+  padding: .38rem .72rem;
+  background: #f5f7ee;
+  font-size: .88rem;
+}
+#benchmark-explorer .xcmp .xcmp-swap:hover { background: #e9ede3; }
+#benchmark-explorer .xcmp .xcmp-table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  font: inherit;
+  font-size: .93rem;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+.xcmp-table th, .xcmp-table td {
+  border-bottom: 1px solid var(--xcmp-line);
+  padding: .46rem .38rem;
+  vertical-align: middle;
+  text-align: right;
+  white-space: normal;
+}
+.xcmp-table thead th { color: #59675b; font-size: .84rem; font-weight: 550; overflow-wrap: anywhere; }
+.xcmp-table th:first-child { text-align: left; width: 25%; padding-inline-start: 0; }
+.xcmp-table tbody th { font-weight: 550; }
+.xcmp-table tr > :last-child { padding-inline-end: 0; width: 30%; }
+.xcmp-table tbody tr:last-child > * { border-bottom: none; }
+.xcmp-table td, .xcmp-table .xcmp-delta { white-space: nowrap; }
+.xcmp-table .xcmp-direction { margin-inline-start: .18em; color: #636e60; }
+.xcmp-table .xcmp-delta { font-weight: 630; }
+.xcmp-table .xcmp-winner { font-size: .78rem; margin-inline-start: .38rem; }
+.xcmp-table [data-outcome="a"] { color: #27533e; }
+.xcmp-table [data-outcome="b"] { color: #844428; }
+.xcmp-table [data-outcome="tie"] { color: #5e655c; }
+.xcmp .xcmp-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@container (max-width: 440px) {
+  .xcmp .xcmp-controls { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  #benchmark-explorer .xcmp .xcmp-swap { grid-column: 1 / -1; justify-self: end; min-height: 1.95rem; padding-block: .18rem; }
+  .xcmp-table .xcmp-winner { display: block; margin: .08rem 0 0; }
+  .xcmp-table th, .xcmp-table td { padding-inline: .18rem; }
+  #benchmark-explorer .xcmp .xcmp-table { font-size: .87rem; }
+  .xcmp-table tr > :last-child { width: 25%; }
+}

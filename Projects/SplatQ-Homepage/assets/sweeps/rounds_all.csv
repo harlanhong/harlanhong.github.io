@@ -1,0 +1,1201 @@
+dataset,method,solver,rounds,ft,PSNR,SSIM,LPIPS,source_line,source_file
+Mip-NeRF 360,SplatQ,SA,1,5000,26.69,0.7784,0.2909,11,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,1,10000,26.88,0.7837,0.2848,12,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,1,15000,26.97,0.7862,0.2818,13,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,1,20000,27.03,0.7878,0.28,14,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,1,25000,27.06,0.7886,0.2789,15,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,1,30000,27.09,0.7893,0.2781,16,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,5000,26.96,0.7909,0.2773,17,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,10000,27.1,0.794,0.2732,18,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,15000,27.18,0.7958,0.271,19,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,20000,27.23,0.7968,0.2696,20,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,25000,27.26,0.7975,0.2687,21,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,2,30000,27.27,0.798,0.2681,22,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,5000,26.99,0.7921,0.2756,23,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,10000,27.13,0.7951,0.2716,24,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,15000,27.2,0.7965,0.2697,25,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,20000,27.27,0.7975,0.2686,26,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,25000,27.29,0.7983,0.2673,27,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,3,30000,27.31,0.7987,0.2668,28,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,5000,27.0,0.7916,0.276,29,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,10000,27.13,0.7942,0.2725,30,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,15000,27.22,0.7957,0.2706,31,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,20000,27.26,0.7968,0.2692,32,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,25000,27.31,0.7975,0.2682,33,source_rounds.md
+Mip-NeRF 360,SplatQ,SA,4,30000,27.32,0.798,0.2676,34,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,5000,26.68,0.7784,0.291,11,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,10000,26.88,0.7837,0.2848,12,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,15000,26.96,0.7862,0.2819,13,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,20000,27.03,0.7878,0.2801,14,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,25000,27.06,0.7886,0.2789,15,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,1,30000,27.08,0.7892,0.2781,16,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,5000,26.92,0.7907,0.2774,17,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,10000,27.06,0.7939,0.2734,18,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,15000,27.11,0.7955,0.2712,19,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,20000,27.18,0.7966,0.2698,20,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,25000,27.19,0.7972,0.2691,21,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,2,30000,27.21,0.7977,0.2682,22,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,5000,26.92,0.7917,0.2758,23,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,10000,27.05,0.7945,0.2722,24,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,15000,27.12,0.7959,0.2702,25,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,20000,27.21,0.7973,0.2687,26,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,25000,27.22,0.7979,0.2676,27,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,3,30000,27.24,0.7984,0.267,28,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,5000,26.93,0.7912,0.2763,29,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,10000,27.07,0.7938,0.2729,30,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,15000,27.15,0.7954,0.2707,31,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,20000,27.21,0.7966,0.2694,32,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,25000,27.21,0.7971,0.2684,33,source_rounds.md
+Mip-NeRF 360,SplatQ,Greedy,4,30000,27.26,0.7978,0.2675,34,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,5000,25.74,0.7459,0.3175,158,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,10000,25.95,0.7532,0.3094,159,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,15000,26.04,0.7565,0.3059,160,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,20000,26.1,0.7582,0.304,161,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,25000,26.12,0.759,0.303,162,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,1,30000,26.13,0.7594,0.3024,163,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,5000,26.3,0.7667,0.3007,164,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,10000,26.47,0.7711,0.295,165,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,15000,26.54,0.7729,0.2925,166,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,20000,26.58,0.7741,0.291,167,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,25000,26.59,0.7744,0.2904,168,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,2,30000,26.61,0.7747,0.2899,169,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,5000,26.36,0.767,0.3009,170,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,10000,26.49,0.7698,0.2962,171,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,15000,26.55,0.771,0.2942,172,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,20000,26.59,0.7717,0.2933,173,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,25000,26.6,0.7718,0.2926,174,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,3,30000,26.6,0.7719,0.2924,175,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,5000,26.34,0.7653,0.3024,176,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,10000,26.42,0.7667,0.2993,177,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,15000,26.46,0.7673,0.2981,178,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,20000,26.49,0.7676,0.2974,179,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,25000,26.49,0.7674,0.2972,180,source_rounds.md
+Mip-NeRF 360,LightGaussian,Original,4,30000,26.48,0.7673,0.2971,181,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,5000,25.94,0.771,0.2837,305,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,10000,26.23,0.7777,0.2764,306,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,15000,26.36,0.7811,0.2727,307,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,20000,26.44,0.7832,0.2705,308,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,25000,26.48,0.7845,0.2691,309,source_rounds.md
+Mip-NeRF 360,PUP,Original,1,30000,26.54,0.7856,0.268,310,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,5000,26.68,0.789,0.2669,311,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,10000,26.84,0.7929,0.2619,312,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,15000,26.94,0.7951,0.2592,313,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,20000,26.99,0.7965,0.2575,314,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,25000,27.02,0.7974,0.2563,315,source_rounds.md
+Mip-NeRF 360,PUP,Original,2,30000,27.06,0.7981,0.2555,316,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,5000,26.81,0.7914,0.2653,317,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,10000,26.95,0.7949,0.2605,318,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,15000,27.02,0.7968,0.2578,319,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,20000,27.08,0.7981,0.2561,320,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,25000,27.11,0.799,0.255,321,source_rounds.md
+Mip-NeRF 360,PUP,Original,3,30000,27.13,0.7996,0.2541,322,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,5000,26.81,0.7912,0.2654,323,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,10000,26.95,0.7949,0.2603,324,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,15000,27.01,0.7966,0.2577,325,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,20000,27.1,0.7982,0.2559,326,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,25000,27.11,0.7989,0.2547,327,source_rounds.md
+Mip-NeRF 360,PUP,Original,4,30000,27.13,0.7995,0.2538,328,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,5000,26.37,0.7791,0.2769,452,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,10000,26.53,0.7838,0.2709,453,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,15000,26.6,0.7858,0.2683,454,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,20000,26.64,0.7868,0.2671,455,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,25000,26.65,0.7872,0.2665,456,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,1,30000,26.66,0.7875,0.2662,457,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,5000,26.78,0.7868,0.2717,458,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,10000,26.9,0.7903,0.2665,459,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,15000,26.94,0.7921,0.2637,460,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,20000,26.98,0.7934,0.262,461,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,25000,27.0,0.794,0.2609,462,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,2,30000,27.01,0.7946,0.2601,463,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,5000,26.78,0.7857,0.2726,464,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,10000,26.92,0.7895,0.267,465,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,15000,26.99,0.7915,0.264,466,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,20000,27.05,0.793,0.2621,467,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,25000,27.08,0.7939,0.2608,468,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,3,30000,27.11,0.7946,0.2598,469,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,5000,26.8,0.7856,0.2725,470,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,10000,26.94,0.7894,0.2668,471,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,15000,27.01,0.7916,0.2637,472,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,20000,27.08,0.793,0.2618,473,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,25000,27.07,0.7937,0.2606,474,source_rounds.md
+Mip-NeRF 360,MesonGS,Original,4,30000,27.07,0.7941,0.2596,475,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,5000,26.33,0.7774,0.2793,599,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,10000,26.48,0.7821,0.2733,600,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,15000,26.55,0.7842,0.2708,601,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,20000,26.59,0.7852,0.2696,602,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,25000,26.6,0.7856,0.2691,603,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,1,30000,26.61,0.7858,0.2687,604,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,5000,26.76,0.7855,0.2748,605,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,10000,26.87,0.7889,0.2698,606,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,15000,26.93,0.7907,0.2671,607,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,20000,26.98,0.7919,0.2655,608,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,25000,26.99,0.7925,0.2644,609,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,2,30000,27.01,0.7931,0.2636,610,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,5000,26.76,0.7844,0.2758,611,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,10000,26.89,0.7882,0.2704,612,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,15000,26.96,0.7902,0.2676,613,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,20000,27.02,0.7915,0.2658,614,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,25000,27.04,0.7921,0.2647,615,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,3,30000,27.04,0.7927,0.2637,616,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,5000,26.76,0.7843,0.2759,617,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,10000,26.91,0.788,0.2707,618,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,15000,26.98,0.79,0.2678,619,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,20000,27.01,0.7912,0.2659,620,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,25000,27.03,0.7919,0.2648,621,source_rounds.md
+Mip-NeRF 360,C3DGS,Original,4,30000,27.06,0.7926,0.2638,622,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,5000,26.33,0.7823,0.2745,746,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,10000,26.5,0.7864,0.2691,747,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,15000,26.57,0.7882,0.2667,748,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,20000,26.62,0.7893,0.2656,749,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,25000,26.63,0.7896,0.265,750,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,1,30000,26.64,0.7898,0.2647,751,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,5000,26.69,0.787,0.2714,752,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,10000,26.81,0.7903,0.2664,753,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,15000,26.89,0.7921,0.2638,754,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,20000,26.94,0.7933,0.2623,755,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,25000,26.96,0.794,0.2612,756,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,2,30000,26.97,0.7945,0.2604,757,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,5000,26.71,0.7863,0.2719,758,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,10000,26.84,0.7896,0.267,759,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,15000,26.89,0.7915,0.2643,760,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,20000,26.95,0.7927,0.2624,761,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,25000,26.96,0.7934,0.2614,762,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,3,30000,26.99,0.7941,0.2605,763,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,5000,26.73,0.7861,0.272,764,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,10000,26.85,0.7893,0.2671,765,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,15000,26.91,0.7911,0.2644,766,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,20000,26.93,0.7921,0.2629,767,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,25000,26.99,0.7931,0.2614,768,source_rounds.md
+Mip-NeRF 360,EAGLES,Original,4,30000,27.02,0.7938,0.2604,769,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,5000,25.27,0.7353,0.3389,893,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,10000,25.49,0.7434,0.3295,894,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,15000,25.61,0.7478,0.3243,895,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,20000,25.69,0.7506,0.3212,896,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,25000,25.75,0.7525,0.319,897,source_rounds.md
+Mip-NeRF 360,REFINE,Original,1,30000,25.79,0.754,0.3173,898,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,5000,25.72,0.748,0.326,899,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,10000,25.9,0.7536,0.3188,900,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,15000,26.01,0.7571,0.3145,901,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,20000,26.09,0.7596,0.3115,902,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,25000,26.15,0.7613,0.3095,903,source_rounds.md
+Mip-NeRF 360,REFINE,Original,2,30000,26.2,0.7628,0.3077,904,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,5000,25.63,0.7449,0.3291,905,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,10000,25.82,0.7503,0.3221,906,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,15000,25.94,0.7538,0.3177,907,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,20000,26.0,0.7562,0.3149,908,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,25000,26.07,0.7581,0.3125,909,source_rounds.md
+Mip-NeRF 360,REFINE,Original,3,30000,26.11,0.7596,0.3109,910,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,5000,25.58,0.7423,0.3318,911,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,10000,25.73,0.7467,0.3262,912,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,15000,25.81,0.7499,0.3221,913,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,20000,25.91,0.7524,0.319,914,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,25000,25.95,0.7542,0.3168,915,source_rounds.md
+Mip-NeRF 360,REFINE,Original,4,30000,26.0,0.7559,0.3149,916,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,5000,25.99,0.7441,0.3295,1040,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,10000,26.21,0.7534,0.319,1041,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,15000,26.33,0.7583,0.3135,1042,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,20000,26.41,0.7614,0.3099,1043,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,25000,26.46,0.7634,0.3077,1044,source_rounds.md
+Mip-NeRF 360,RAP,Original,1,30000,26.49,0.7649,0.306,1045,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,5000,26.41,0.7658,0.3092,1046,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,10000,26.58,0.7706,0.3026,1047,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,15000,26.67,0.7735,0.2988,1048,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,20000,26.74,0.7754,0.2964,1049,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,25000,26.77,0.7767,0.2946,1050,source_rounds.md
+Mip-NeRF 360,RAP,Original,2,30000,26.8,0.7776,0.2934,1051,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,5000,26.31,0.763,0.3124,1052,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,10000,26.49,0.7673,0.3066,1053,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,15000,26.59,0.7698,0.3031,1054,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,20000,26.67,0.7718,0.3008,1055,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,25000,26.68,0.7728,0.2991,1056,source_rounds.md
+Mip-NeRF 360,RAP,Original,3,30000,26.72,0.774,0.2978,1057,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,5000,26.29,0.7611,0.3145,1058,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,10000,26.44,0.7646,0.3096,1059,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,15000,26.53,0.7669,0.3067,1060,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,20000,26.6,0.7687,0.3045,1061,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,25000,26.64,0.7698,0.3028,1062,source_rounds.md
+Mip-NeRF 360,RAP,Original,4,30000,26.68,0.771,0.3012,1063,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,5000,25.14,0.7439,0.3167,1187,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,10000,25.38,0.7517,0.308,1188,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,15000,25.51,0.7559,0.3034,1189,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,20000,25.59,0.7585,0.3004,1190,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,25000,25.64,0.7602,0.2985,1191,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,1,30000,25.68,0.7616,0.2971,1192,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,5000,25.77,0.7667,0.2957,1193,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,10000,25.91,0.7705,0.2903,1194,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,15000,26.07,0.774,0.2867,1195,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,20000,26.16,0.7763,0.2842,1196,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,25000,26.18,0.7767,0.2836,1197,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,2,30000,26.15,0.7775,0.2822,1198,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,5000,25.92,0.769,0.2945,1199,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,10000,26.1,0.7734,0.2889,1200,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,15000,26.16,0.7753,0.2859,1201,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,20000,26.22,0.7772,0.2838,1202,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,25000,26.24,0.7776,0.2831,1203,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,3,30000,26.28,0.7788,0.2815,1204,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,5000,25.97,0.7689,0.2946,1205,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,10000,26.06,0.7728,0.2891,1206,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,15000,26.12,0.7744,0.2862,1207,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,20000,26.26,0.7768,0.2839,1208,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,25000,26.29,0.7777,0.2827,1209,source_rounds.md
+Mip-NeRF 360,CoreSet,Original,4,30000,26.27,0.7776,0.2819,1210,source_rounds.md
+Deep Blending,SplatQ,SA,1,5000,29.26,0.8983,0.2659,40,source_rounds.md
+Deep Blending,SplatQ,SA,1,10000,29.37,0.9004,0.261,41,source_rounds.md
+Deep Blending,SplatQ,SA,1,15000,29.42,0.9014,0.259,42,source_rounds.md
+Deep Blending,SplatQ,SA,1,20000,29.46,0.9021,0.2576,43,source_rounds.md
+Deep Blending,SplatQ,SA,1,25000,29.48,0.9025,0.2566,44,source_rounds.md
+Deep Blending,SplatQ,SA,1,30000,29.51,0.9029,0.2559,45,source_rounds.md
+Deep Blending,SplatQ,SA,2,5000,29.43,0.9015,0.2596,46,source_rounds.md
+Deep Blending,SplatQ,SA,2,10000,29.47,0.9027,0.2562,47,source_rounds.md
+Deep Blending,SplatQ,SA,2,15000,29.5,0.9033,0.2549,48,source_rounds.md
+Deep Blending,SplatQ,SA,2,20000,29.52,0.9038,0.2537,49,source_rounds.md
+Deep Blending,SplatQ,SA,2,25000,29.5,0.9037,0.2531,50,source_rounds.md
+Deep Blending,SplatQ,SA,2,30000,29.53,0.9041,0.2524,51,source_rounds.md
+Deep Blending,SplatQ,SA,3,5000,29.43,0.9029,0.2551,52,source_rounds.md
+Deep Blending,SplatQ,SA,3,10000,29.42,0.9036,0.2525,53,source_rounds.md
+Deep Blending,SplatQ,SA,3,15000,29.45,0.904,0.2513,54,source_rounds.md
+Deep Blending,SplatQ,SA,3,20000,29.42,0.9042,0.2507,55,source_rounds.md
+Deep Blending,SplatQ,SA,3,25000,29.46,0.9043,0.2498,56,source_rounds.md
+Deep Blending,SplatQ,SA,3,30000,29.46,0.9043,0.2492,57,source_rounds.md
+Deep Blending,SplatQ,SA,4,5000,29.42,0.9027,0.2552,58,source_rounds.md
+Deep Blending,SplatQ,SA,4,10000,29.4,0.9033,0.2526,59,source_rounds.md
+Deep Blending,SplatQ,SA,4,15000,29.39,0.9035,0.2519,60,source_rounds.md
+Deep Blending,SplatQ,SA,4,20000,29.38,0.9036,0.2508,61,source_rounds.md
+Deep Blending,SplatQ,SA,4,25000,29.43,0.9039,0.2498,62,source_rounds.md
+Deep Blending,SplatQ,SA,4,30000,29.4,0.9041,0.2497,63,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,5000,29.26,0.8983,0.2659,40,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,10000,29.37,0.9004,0.261,41,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,15000,29.42,0.9014,0.259,42,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,20000,29.45,0.9021,0.2576,43,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,25000,29.47,0.9025,0.2566,44,source_rounds.md
+Deep Blending,SplatQ,Greedy,1,30000,29.5,0.9029,0.2559,45,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,5000,29.39,0.9014,0.2597,46,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,10000,29.42,0.9026,0.2562,47,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,15000,29.45,0.9029,0.2549,48,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,20000,29.46,0.9032,0.2539,49,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,25000,29.47,0.9037,0.2532,50,source_rounds.md
+Deep Blending,SplatQ,Greedy,2,30000,29.5,0.9041,0.2526,51,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,5000,29.36,0.901,0.2599,52,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,10000,29.38,0.9017,0.2575,53,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,15000,29.38,0.9022,0.2557,54,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,20000,29.38,0.9025,0.2547,55,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,25000,29.4,0.903,0.2535,56,source_rounds.md
+Deep Blending,SplatQ,Greedy,3,30000,29.42,0.9032,0.2533,57,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,5000,29.37,0.9007,0.26,58,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,10000,29.35,0.9014,0.2574,59,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,15000,29.32,0.9016,0.2559,60,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,20000,29.31,0.9022,0.2548,61,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,25000,29.33,0.9021,0.2544,62,source_rounds.md
+Deep Blending,SplatQ,Greedy,4,30000,29.33,0.9025,0.2536,63,source_rounds.md
+Deep Blending,LightGaussian,Original,1,5000,28.7,0.8853,0.2952,187,source_rounds.md
+Deep Blending,LightGaussian,Original,1,10000,28.81,0.8876,0.2904,188,source_rounds.md
+Deep Blending,LightGaussian,Original,1,15000,28.84,0.8883,0.2884,189,source_rounds.md
+Deep Blending,LightGaussian,Original,1,20000,28.85,0.8886,0.2874,190,source_rounds.md
+Deep Blending,LightGaussian,Original,1,25000,28.85,0.8886,0.2869,191,source_rounds.md
+Deep Blending,LightGaussian,Original,1,30000,28.85,0.8887,0.2866,192,source_rounds.md
+Deep Blending,LightGaussian,Original,2,5000,28.95,0.8911,0.2866,193,source_rounds.md
+Deep Blending,LightGaussian,Original,2,10000,28.92,0.8918,0.284,194,source_rounds.md
+Deep Blending,LightGaussian,Original,2,15000,28.89,0.8915,0.2829,195,source_rounds.md
+Deep Blending,LightGaussian,Original,2,20000,28.86,0.8911,0.2828,196,source_rounds.md
+Deep Blending,LightGaussian,Original,2,25000,28.83,0.8907,0.2831,197,source_rounds.md
+Deep Blending,LightGaussian,Original,2,30000,28.81,0.8904,0.2832,198,source_rounds.md
+Deep Blending,LightGaussian,Original,3,5000,28.82,0.8907,0.2873,199,source_rounds.md
+Deep Blending,LightGaussian,Original,3,10000,28.69,0.8897,0.2863,200,source_rounds.md
+Deep Blending,LightGaussian,Original,3,15000,28.57,0.8883,0.2871,201,source_rounds.md
+Deep Blending,LightGaussian,Original,3,20000,28.5,0.8871,0.2879,202,source_rounds.md
+Deep Blending,LightGaussian,Original,3,25000,28.43,0.8863,0.2888,203,source_rounds.md
+Deep Blending,LightGaussian,Original,3,30000,28.39,0.8855,0.2896,204,source_rounds.md
+Deep Blending,LightGaussian,Original,4,5000,28.63,0.8885,0.29,205,source_rounds.md
+Deep Blending,LightGaussian,Original,4,10000,28.38,0.886,0.2917,206,source_rounds.md
+Deep Blending,LightGaussian,Original,4,15000,28.16,0.8834,0.2945,207,source_rounds.md
+Deep Blending,LightGaussian,Original,4,20000,28.06,0.8815,0.2966,208,source_rounds.md
+Deep Blending,LightGaussian,Original,4,25000,27.94,0.8799,0.2985,209,source_rounds.md
+Deep Blending,LightGaussian,Original,4,30000,27.89,0.879,0.2998,210,source_rounds.md
+Deep Blending,PUP,Original,1,5000,29.2,0.8979,0.265,334,source_rounds.md
+Deep Blending,PUP,Original,1,10000,29.3,0.9002,0.2601,335,source_rounds.md
+Deep Blending,PUP,Original,1,15000,29.34,0.9011,0.2577,336,source_rounds.md
+Deep Blending,PUP,Original,1,20000,29.37,0.9017,0.2563,337,source_rounds.md
+Deep Blending,PUP,Original,1,25000,29.38,0.9021,0.2553,338,source_rounds.md
+Deep Blending,PUP,Original,1,30000,29.4,0.9028,0.2548,339,source_rounds.md
+Deep Blending,PUP,Original,2,5000,29.33,0.8986,0.2636,340,source_rounds.md
+Deep Blending,PUP,Original,2,10000,29.39,0.9017,0.2588,341,source_rounds.md
+Deep Blending,PUP,Original,2,15000,29.43,0.9025,0.2556,342,source_rounds.md
+Deep Blending,PUP,Original,2,20000,29.44,0.9027,0.2537,343,source_rounds.md
+Deep Blending,PUP,Original,2,25000,29.46,0.9031,0.2529,344,source_rounds.md
+Deep Blending,PUP,Original,2,30000,29.46,0.9033,0.2525,345,source_rounds.md
+Deep Blending,PUP,Original,3,5000,29.41,0.9011,0.26,346,source_rounds.md
+Deep Blending,PUP,Original,3,10000,29.41,0.9022,0.2568,347,source_rounds.md
+Deep Blending,PUP,Original,3,15000,29.45,0.9027,0.2557,348,source_rounds.md
+Deep Blending,PUP,Original,3,20000,29.43,0.9026,0.2547,349,source_rounds.md
+Deep Blending,PUP,Original,3,25000,29.43,0.9032,0.2536,350,source_rounds.md
+Deep Blending,PUP,Original,3,30000,29.42,0.9032,0.253,351,source_rounds.md
+Deep Blending,PUP,Original,4,5000,29.41,0.9008,0.26,352,source_rounds.md
+Deep Blending,PUP,Original,4,10000,29.36,0.9015,0.2572,353,source_rounds.md
+Deep Blending,PUP,Original,4,15000,29.34,0.9018,0.2559,354,source_rounds.md
+Deep Blending,PUP,Original,4,20000,29.42,0.9023,0.255,355,source_rounds.md
+Deep Blending,PUP,Original,4,25000,29.41,0.9022,0.254,356,source_rounds.md
+Deep Blending,PUP,Original,4,30000,29.36,0.9023,0.2535,357,source_rounds.md
+Deep Blending,MesonGS,Original,1,5000,29.14,0.8932,0.2729,481,source_rounds.md
+Deep Blending,MesonGS,Original,1,10000,29.19,0.8947,0.2685,482,source_rounds.md
+Deep Blending,MesonGS,Original,1,15000,29.22,0.8954,0.2669,483,source_rounds.md
+Deep Blending,MesonGS,Original,1,20000,29.22,0.8955,0.2662,484,source_rounds.md
+Deep Blending,MesonGS,Original,1,25000,29.21,0.8955,0.2658,485,source_rounds.md
+Deep Blending,MesonGS,Original,1,30000,29.21,0.8955,0.2657,486,source_rounds.md
+Deep Blending,MesonGS,Original,2,5000,29.34,0.8975,0.267,487,source_rounds.md
+Deep Blending,MesonGS,Original,2,10000,29.32,0.8979,0.2644,488,source_rounds.md
+Deep Blending,MesonGS,Original,2,15000,29.31,0.8981,0.2632,489,source_rounds.md
+Deep Blending,MesonGS,Original,2,20000,29.32,0.8983,0.2623,490,source_rounds.md
+Deep Blending,MesonGS,Original,2,25000,29.32,0.8986,0.2618,491,source_rounds.md
+Deep Blending,MesonGS,Original,2,30000,29.34,0.8988,0.2612,492,source_rounds.md
+Deep Blending,MesonGS,Original,3,5000,29.26,0.8966,0.2683,493,source_rounds.md
+Deep Blending,MesonGS,Original,3,10000,29.27,0.8971,0.2654,494,source_rounds.md
+Deep Blending,MesonGS,Original,3,15000,29.26,0.8974,0.2637,495,source_rounds.md
+Deep Blending,MesonGS,Original,3,20000,29.24,0.8975,0.2629,496,source_rounds.md
+Deep Blending,MesonGS,Original,3,25000,29.24,0.8977,0.2621,497,source_rounds.md
+Deep Blending,MesonGS,Original,3,30000,29.27,0.8981,0.2613,498,source_rounds.md
+Deep Blending,MesonGS,Original,4,5000,29.24,0.8963,0.2683,499,source_rounds.md
+Deep Blending,MesonGS,Original,4,10000,29.21,0.8966,0.2655,500,source_rounds.md
+Deep Blending,MesonGS,Original,4,15000,29.19,0.8968,0.2644,501,source_rounds.md
+Deep Blending,MesonGS,Original,4,20000,29.18,0.8968,0.2636,502,source_rounds.md
+Deep Blending,MesonGS,Original,4,25000,29.18,0.8969,0.263,503,source_rounds.md
+Deep Blending,MesonGS,Original,4,30000,29.17,0.8972,0.2621,504,source_rounds.md
+Deep Blending,C3DGS,Original,1,5000,29.16,0.8936,0.2718,628,source_rounds.md
+Deep Blending,C3DGS,Original,1,10000,29.22,0.8951,0.2675,629,source_rounds.md
+Deep Blending,C3DGS,Original,1,15000,29.25,0.8957,0.2659,630,source_rounds.md
+Deep Blending,C3DGS,Original,1,20000,29.25,0.8958,0.2652,631,source_rounds.md
+Deep Blending,C3DGS,Original,1,25000,29.25,0.8959,0.2648,632,source_rounds.md
+Deep Blending,C3DGS,Original,1,30000,29.25,0.8959,0.2647,633,source_rounds.md
+Deep Blending,C3DGS,Original,2,5000,29.36,0.898,0.2667,634,source_rounds.md
+Deep Blending,C3DGS,Original,2,10000,29.34,0.8984,0.264,635,source_rounds.md
+Deep Blending,C3DGS,Original,2,15000,29.33,0.8985,0.263,636,source_rounds.md
+Deep Blending,C3DGS,Original,2,20000,29.33,0.8987,0.2619,637,source_rounds.md
+Deep Blending,C3DGS,Original,2,25000,29.32,0.8988,0.2616,638,source_rounds.md
+Deep Blending,C3DGS,Original,2,30000,29.33,0.899,0.261,639,source_rounds.md
+Deep Blending,C3DGS,Original,3,5000,29.29,0.8971,0.2677,640,source_rounds.md
+Deep Blending,C3DGS,Original,3,10000,29.28,0.8976,0.2647,641,source_rounds.md
+Deep Blending,C3DGS,Original,3,15000,29.3,0.8978,0.2634,642,source_rounds.md
+Deep Blending,C3DGS,Original,3,20000,29.28,0.8979,0.2627,643,source_rounds.md
+Deep Blending,C3DGS,Original,3,25000,29.28,0.8981,0.262,644,source_rounds.md
+Deep Blending,C3DGS,Original,3,30000,29.26,0.8983,0.2616,645,source_rounds.md
+Deep Blending,C3DGS,Original,4,5000,29.26,0.8967,0.2677,646,source_rounds.md
+Deep Blending,C3DGS,Original,4,10000,29.24,0.8971,0.2653,647,source_rounds.md
+Deep Blending,C3DGS,Original,4,15000,29.21,0.8972,0.264,648,source_rounds.md
+Deep Blending,C3DGS,Original,4,20000,29.19,0.8971,0.2632,649,source_rounds.md
+Deep Blending,C3DGS,Original,4,25000,29.2,0.8971,0.2629,650,source_rounds.md
+Deep Blending,C3DGS,Original,4,30000,29.19,0.8975,0.262,651,source_rounds.md
+Deep Blending,EAGLES,Original,1,5000,29.16,0.894,0.2711,775,source_rounds.md
+Deep Blending,EAGLES,Original,1,10000,29.23,0.8957,0.2667,776,source_rounds.md
+Deep Blending,EAGLES,Original,1,15000,29.26,0.8963,0.2651,777,source_rounds.md
+Deep Blending,EAGLES,Original,1,20000,29.25,0.8965,0.2644,778,source_rounds.md
+Deep Blending,EAGLES,Original,1,25000,29.25,0.8965,0.264,779,source_rounds.md
+Deep Blending,EAGLES,Original,1,30000,29.24,0.8965,0.2638,780,source_rounds.md
+Deep Blending,EAGLES,Original,2,5000,29.28,0.8974,0.267,781,source_rounds.md
+Deep Blending,EAGLES,Original,2,10000,29.29,0.8979,0.2643,782,source_rounds.md
+Deep Blending,EAGLES,Original,2,15000,29.28,0.898,0.2632,783,source_rounds.md
+Deep Blending,EAGLES,Original,2,20000,29.29,0.8983,0.2623,784,source_rounds.md
+Deep Blending,EAGLES,Original,2,25000,29.28,0.8984,0.2616,785,source_rounds.md
+Deep Blending,EAGLES,Original,2,30000,29.3,0.8987,0.2611,786,source_rounds.md
+Deep Blending,EAGLES,Original,3,5000,29.23,0.8963,0.2683,787,source_rounds.md
+Deep Blending,EAGLES,Original,3,10000,29.22,0.8969,0.2655,788,source_rounds.md
+Deep Blending,EAGLES,Original,3,15000,29.23,0.8972,0.2644,789,source_rounds.md
+Deep Blending,EAGLES,Original,3,20000,29.22,0.8974,0.2633,790,source_rounds.md
+Deep Blending,EAGLES,Original,3,25000,29.23,0.8975,0.2625,791,source_rounds.md
+Deep Blending,EAGLES,Original,3,30000,29.24,0.898,0.2617,792,source_rounds.md
+Deep Blending,EAGLES,Original,4,5000,29.2,0.8961,0.2682,793,source_rounds.md
+Deep Blending,EAGLES,Original,4,10000,29.18,0.8964,0.2659,794,source_rounds.md
+Deep Blending,EAGLES,Original,4,15000,29.17,0.8964,0.2644,795,source_rounds.md
+Deep Blending,EAGLES,Original,4,20000,29.16,0.8967,0.2635,796,source_rounds.md
+Deep Blending,EAGLES,Original,4,25000,29.15,0.8967,0.2627,797,source_rounds.md
+Deep Blending,EAGLES,Original,4,30000,29.18,0.8974,0.2623,798,source_rounds.md
+Deep Blending,REFINE,Original,1,5000,28.06,0.8697,0.3172,922,source_rounds.md
+Deep Blending,REFINE,Original,1,10000,28.28,0.8737,0.3086,923,source_rounds.md
+Deep Blending,REFINE,Original,1,15000,28.41,0.8761,0.3041,924,source_rounds.md
+Deep Blending,REFINE,Original,1,20000,28.48,0.8777,0.301,925,source_rounds.md
+Deep Blending,REFINE,Original,1,25000,28.54,0.879,0.2987,926,source_rounds.md
+Deep Blending,REFINE,Original,1,30000,28.6,0.88,0.2971,927,source_rounds.md
+Deep Blending,REFINE,Original,2,5000,28.45,0.8769,0.3055,928,source_rounds.md
+Deep Blending,REFINE,Original,2,10000,28.54,0.8789,0.3003,929,source_rounds.md
+Deep Blending,REFINE,Original,2,15000,28.61,0.8804,0.2971,930,source_rounds.md
+Deep Blending,REFINE,Original,2,20000,28.66,0.8816,0.2947,931,source_rounds.md
+Deep Blending,REFINE,Original,2,25000,28.7,0.8826,0.293,932,source_rounds.md
+Deep Blending,REFINE,Original,2,30000,28.74,0.8835,0.2917,933,source_rounds.md
+Deep Blending,REFINE,Original,3,5000,28.34,0.8744,0.3088,934,source_rounds.md
+Deep Blending,REFINE,Original,3,10000,28.38,0.8756,0.3049,935,source_rounds.md
+Deep Blending,REFINE,Original,3,15000,28.4,0.8764,0.3026,936,source_rounds.md
+Deep Blending,REFINE,Original,3,20000,28.45,0.8773,0.3008,937,source_rounds.md
+Deep Blending,REFINE,Original,3,25000,28.5,0.8783,0.2989,938,source_rounds.md
+Deep Blending,REFINE,Original,3,30000,28.56,0.8789,0.2976,939,source_rounds.md
+Deep Blending,REFINE,Original,4,5000,28.27,0.8733,0.3103,940,source_rounds.md
+Deep Blending,REFINE,Original,4,10000,28.32,0.8738,0.3073,941,source_rounds.md
+Deep Blending,REFINE,Original,4,15000,28.31,0.8744,0.3056,942,source_rounds.md
+Deep Blending,REFINE,Original,4,20000,28.31,0.8747,0.3041,943,source_rounds.md
+Deep Blending,REFINE,Original,4,25000,28.36,0.8755,0.3028,944,source_rounds.md
+Deep Blending,REFINE,Original,4,30000,28.4,0.8762,0.3016,945,source_rounds.md
+Deep Blending,RAP,Original,1,5000,29.22,0.8921,0.2878,1069,source_rounds.md
+Deep Blending,RAP,Original,1,10000,29.32,0.8947,0.2807,1070,source_rounds.md
+Deep Blending,RAP,Original,1,15000,29.37,0.8961,0.2769,1071,source_rounds.md
+Deep Blending,RAP,Original,1,20000,29.4,0.8969,0.2745,1072,source_rounds.md
+Deep Blending,RAP,Original,1,25000,29.43,0.8976,0.2726,1073,source_rounds.md
+Deep Blending,RAP,Original,1,30000,29.45,0.8981,0.2715,1074,source_rounds.md
+Deep Blending,RAP,Original,2,5000,29.02,0.889,0.2926,1075,source_rounds.md
+Deep Blending,RAP,Original,2,10000,29.13,0.891,0.2867,1076,source_rounds.md
+Deep Blending,RAP,Original,2,15000,29.17,0.8921,0.2834,1077,source_rounds.md
+Deep Blending,RAP,Original,2,20000,29.21,0.893,0.2812,1078,source_rounds.md
+Deep Blending,RAP,Original,2,25000,29.23,0.8935,0.2797,1079,source_rounds.md
+Deep Blending,RAP,Original,2,30000,29.23,0.8939,0.2787,1080,source_rounds.md
+Deep Blending,RAP,Original,3,5000,28.91,0.8864,0.2969,1081,source_rounds.md
+Deep Blending,RAP,Original,3,10000,28.98,0.8879,0.2918,1082,source_rounds.md
+Deep Blending,RAP,Original,3,15000,29.02,0.8888,0.2889,1083,source_rounds.md
+Deep Blending,RAP,Original,3,20000,29.05,0.89,0.2863,1084,source_rounds.md
+Deep Blending,RAP,Original,3,25000,29.09,0.8906,0.2849,1085,source_rounds.md
+Deep Blending,RAP,Original,3,30000,29.12,0.8913,0.2835,1086,source_rounds.md
+Deep Blending,RAP,Original,4,5000,28.84,0.8853,0.2989,1087,source_rounds.md
+Deep Blending,RAP,Original,4,10000,28.89,0.8864,0.2943,1088,source_rounds.md
+Deep Blending,RAP,Original,4,15000,28.89,0.8871,0.2921,1089,source_rounds.md
+Deep Blending,RAP,Original,4,20000,28.93,0.8876,0.29,1090,source_rounds.md
+Deep Blending,RAP,Original,4,25000,28.97,0.8884,0.2882,1091,source_rounds.md
+Deep Blending,RAP,Original,4,30000,29.02,0.8893,0.2866,1092,source_rounds.md
+Deep Blending,CoreSet,Original,1,5000,28.23,0.8771,0.2997,1216,source_rounds.md
+Deep Blending,CoreSet,Original,1,10000,28.4,0.8799,0.2929,1217,source_rounds.md
+Deep Blending,CoreSet,Original,1,15000,28.48,0.8814,0.2895,1218,source_rounds.md
+Deep Blending,CoreSet,Original,1,20000,28.53,0.8823,0.2874,1219,source_rounds.md
+Deep Blending,CoreSet,Original,1,25000,28.57,0.8831,0.2859,1220,source_rounds.md
+Deep Blending,CoreSet,Original,1,30000,28.6,0.8838,0.2847,1221,source_rounds.md
+Deep Blending,CoreSet,Original,2,5000,28.8,0.887,0.2852,1222,source_rounds.md
+Deep Blending,CoreSet,Original,2,10000,28.84,0.8882,0.2812,1223,source_rounds.md
+Deep Blending,CoreSet,Original,2,15000,28.86,0.8889,0.2793,1224,source_rounds.md
+Deep Blending,CoreSet,Original,2,20000,28.88,0.8895,0.2778,1225,source_rounds.md
+Deep Blending,CoreSet,Original,2,25000,28.91,0.8901,0.2766,1226,source_rounds.md
+Deep Blending,CoreSet,Original,2,30000,28.95,0.8906,0.2756,1227,source_rounds.md
+Deep Blending,CoreSet,Original,3,5000,28.8,0.8874,0.2846,1228,source_rounds.md
+Deep Blending,CoreSet,Original,3,10000,28.83,0.8885,0.281,1229,source_rounds.md
+Deep Blending,CoreSet,Original,3,15000,28.84,0.8888,0.2793,1230,source_rounds.md
+Deep Blending,CoreSet,Original,3,20000,28.83,0.8893,0.278,1231,source_rounds.md
+Deep Blending,CoreSet,Original,3,25000,28.86,0.8899,0.2766,1232,source_rounds.md
+Deep Blending,CoreSet,Original,3,30000,28.9,0.8904,0.276,1233,source_rounds.md
+Deep Blending,CoreSet,Original,4,5000,28.77,0.8872,0.2848,1234,source_rounds.md
+Deep Blending,CoreSet,Original,4,10000,28.8,0.8881,0.2812,1235,source_rounds.md
+Deep Blending,CoreSet,Original,4,15000,28.8,0.8883,0.2797,1236,source_rounds.md
+Deep Blending,CoreSet,Original,4,20000,28.83,0.8892,0.2783,1237,source_rounds.md
+Deep Blending,CoreSet,Original,4,25000,28.83,0.8893,0.2775,1238,source_rounds.md
+Deep Blending,CoreSet,Original,4,30000,28.86,0.8899,0.2767,1239,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,5000,22.67,0.7963,0.2546,69,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,10000,22.88,0.8037,0.2474,70,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,15000,22.99,0.8073,0.2437,71,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,20000,23.06,0.8094,0.2411,72,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,25000,23.1,0.8106,0.2396,73,source_rounds.md
+Tanks & Temples,SplatQ,SA,1,30000,23.13,0.8115,0.2385,74,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,5000,23.01,0.8096,0.2405,75,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,10000,23.19,0.8144,0.2353,76,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,15000,23.25,0.8169,0.2321,77,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,20000,23.31,0.8186,0.2299,78,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,25000,23.33,0.8192,0.2291,79,source_rounds.md
+Tanks & Temples,SplatQ,SA,2,30000,23.36,0.8202,0.2277,80,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,5000,23.06,0.8101,0.2404,81,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,10000,23.25,0.8154,0.2343,82,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,15000,23.32,0.8175,0.2317,83,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,20000,23.33,0.8186,0.2297,84,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,25000,23.35,0.8198,0.2286,85,source_rounds.md
+Tanks & Temples,SplatQ,SA,3,30000,23.35,0.8201,0.2274,86,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,5000,23.13,0.8106,0.2396,87,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,10000,23.28,0.8152,0.2344,88,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,15000,23.39,0.8178,0.2313,89,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,20000,23.35,0.8188,0.2297,90,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,25000,23.41,0.8203,0.2277,91,source_rounds.md
+Tanks & Temples,SplatQ,SA,4,30000,23.4,0.8209,0.2268,92,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,5000,22.66,0.7962,0.2546,69,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,10000,22.86,0.8036,0.2474,70,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,15000,22.98,0.8072,0.2437,71,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,20000,23.05,0.8093,0.2411,72,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,25000,23.09,0.8105,0.2396,73,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,1,30000,23.13,0.8115,0.2385,74,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,5000,22.97,0.8093,0.2409,75,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,10000,23.16,0.8143,0.2352,76,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,15000,23.23,0.8168,0.2323,77,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,20000,23.26,0.8183,0.2303,78,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,25000,23.29,0.8189,0.2294,79,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,2,30000,23.3,0.82,0.2281,80,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,5000,23.03,0.8099,0.2403,81,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,10000,23.21,0.815,0.2347,82,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,15000,23.26,0.8174,0.2317,83,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,20000,23.28,0.8182,0.2297,84,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,25000,23.3,0.8195,0.2288,85,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,3,30000,23.31,0.8199,0.2276,86,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,5000,23.07,0.81,0.24,87,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,10000,23.24,0.8153,0.2344,88,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,15000,23.31,0.8176,0.2313,89,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,20000,23.31,0.8188,0.2288,90,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,25000,23.35,0.8197,0.2279,91,source_rounds.md
+Tanks & Temples,SplatQ,Greedy,4,30000,23.37,0.8205,0.2271,92,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,5000,22.52,0.78,0.2803,216,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,10000,22.69,0.787,0.2727,217,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,15000,22.79,0.7902,0.2693,218,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,20000,22.82,0.7917,0.2676,219,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,25000,22.84,0.7924,0.2667,220,source_rounds.md
+Tanks & Temples,LightGaussian,Original,1,30000,22.84,0.7927,0.2661,221,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,5000,22.88,0.7939,0.2695,222,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,10000,23.08,0.7992,0.264,223,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,15000,23.16,0.8014,0.261,224,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,20000,23.21,0.8026,0.2596,225,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,25000,23.24,0.803,0.2591,226,source_rounds.md
+Tanks & Temples,LightGaussian,Original,2,30000,23.22,0.8031,0.2587,227,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,5000,22.96,0.7951,0.269,228,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,10000,23.12,0.799,0.2642,229,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,15000,23.21,0.8006,0.2623,230,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,20000,23.19,0.8012,0.2613,231,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,25000,23.21,0.8011,0.2615,232,source_rounds.md
+Tanks & Temples,LightGaussian,Original,3,30000,23.2,0.8009,0.261,233,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,5000,22.94,0.7936,0.2704,234,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,10000,23.05,0.797,0.2668,235,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,15000,23.13,0.7976,0.2655,236,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,20000,23.13,0.7978,0.2656,237,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,25000,23.16,0.7975,0.2663,238,source_rounds.md
+Tanks & Temples,LightGaussian,Original,4,30000,23.13,0.7967,0.2665,239,source_rounds.md
+Tanks & Temples,PUP,Original,1,5000,21.54,0.772,0.2738,363,source_rounds.md
+Tanks & Temples,PUP,Original,1,10000,21.78,0.7792,0.2664,364,source_rounds.md
+Tanks & Temples,PUP,Original,1,15000,21.89,0.7827,0.2626,365,source_rounds.md
+Tanks & Temples,PUP,Original,1,20000,21.97,0.7851,0.2604,366,source_rounds.md
+Tanks & Temples,PUP,Original,1,25000,22.01,0.7864,0.2588,367,source_rounds.md
+Tanks & Temples,PUP,Original,1,30000,22.05,0.7877,0.2578,368,source_rounds.md
+Tanks & Temples,PUP,Original,2,5000,22.5,0.799,0.2476,369,source_rounds.md
+Tanks & Temples,PUP,Original,2,10000,22.64,0.8038,0.2416,370,source_rounds.md
+Tanks & Temples,PUP,Original,2,15000,22.76,0.8068,0.2383,371,source_rounds.md
+Tanks & Temples,PUP,Original,2,20000,22.84,0.809,0.2359,372,source_rounds.md
+Tanks & Temples,PUP,Original,2,25000,22.84,0.8098,0.2349,373,source_rounds.md
+Tanks & Temples,PUP,Original,2,30000,22.89,0.8107,0.2335,374,source_rounds.md
+Tanks & Temples,PUP,Original,3,5000,22.8,0.8052,0.242,375,source_rounds.md
+Tanks & Temples,PUP,Original,3,10000,22.94,0.8096,0.2363,376,source_rounds.md
+Tanks & Temples,PUP,Original,3,15000,23.05,0.8131,0.2324,377,source_rounds.md
+Tanks & Temples,PUP,Original,3,20000,23.1,0.8145,0.2307,378,source_rounds.md
+Tanks & Temples,PUP,Original,3,25000,23.07,0.815,0.2293,379,source_rounds.md
+Tanks & Temples,PUP,Original,3,30000,23.18,0.8167,0.228,380,source_rounds.md
+Tanks & Temples,PUP,Original,4,5000,22.82,0.8055,0.242,381,source_rounds.md
+Tanks & Temples,PUP,Original,4,10000,22.98,0.8111,0.2353,382,source_rounds.md
+Tanks & Temples,PUP,Original,4,15000,23.1,0.8137,0.2317,383,source_rounds.md
+Tanks & Temples,PUP,Original,4,20000,23.12,0.8153,0.2297,384,source_rounds.md
+Tanks & Temples,PUP,Original,4,25000,23.2,0.8164,0.2283,385,source_rounds.md
+Tanks & Temples,PUP,Original,4,30000,23.12,0.8157,0.2268,386,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,5000,22.77,0.8002,0.2512,510,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,10000,22.96,0.8061,0.2442,511,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,15000,23.05,0.8089,0.2412,512,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,20000,23.07,0.81,0.2397,513,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,25000,23.08,0.8105,0.239,514,source_rounds.md
+Tanks & Temples,MesonGS,Original,1,30000,23.09,0.8108,0.2386,515,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,5000,23.15,0.811,0.2432,516,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,10000,23.31,0.8154,0.2371,517,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,15000,23.36,0.8176,0.2341,518,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,20000,23.36,0.8186,0.2322,519,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,25000,23.36,0.8193,0.2311,520,source_rounds.md
+Tanks & Temples,MesonGS,Original,2,30000,23.39,0.8199,0.2302,521,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,5000,23.19,0.811,0.2436,522,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,10000,23.35,0.8159,0.2369,523,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,15000,23.43,0.8183,0.2335,524,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,20000,23.41,0.8192,0.2314,525,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,25000,23.45,0.8202,0.2298,526,source_rounds.md
+Tanks & Temples,MesonGS,Original,3,30000,23.5,0.8214,0.2283,527,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,5000,23.23,0.8112,0.2426,528,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,10000,23.38,0.8163,0.236,529,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,15000,23.44,0.8184,0.233,530,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,20000,23.46,0.8199,0.2304,531,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,25000,23.51,0.8211,0.2291,532,source_rounds.md
+Tanks & Temples,MesonGS,Original,4,30000,23.49,0.8215,0.2275,533,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,5000,22.71,0.7988,0.2507,657,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,10000,22.89,0.8044,0.2443,658,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,15000,22.98,0.807,0.2415,659,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,20000,23.0,0.8082,0.2401,660,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,25000,23.01,0.8085,0.2396,661,source_rounds.md
+Tanks & Temples,C3DGS,Original,1,30000,23.02,0.8088,0.2392,662,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,5000,23.12,0.8103,0.2426,663,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,10000,23.28,0.8145,0.2369,664,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,15000,23.35,0.8167,0.2342,665,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,20000,23.36,0.8178,0.2322,666,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,25000,23.38,0.8185,0.2312,667,source_rounds.md
+Tanks & Temples,C3DGS,Original,2,30000,23.38,0.8187,0.2306,668,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,5000,23.15,0.8101,0.2431,669,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,10000,23.32,0.8151,0.237,670,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,15000,23.41,0.8173,0.2337,671,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,20000,23.39,0.8184,0.232,672,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,25000,23.45,0.8193,0.2305,673,source_rounds.md
+Tanks & Temples,C3DGS,Original,3,30000,23.45,0.8197,0.2296,674,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,5000,23.2,0.8106,0.2425,675,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,10000,23.34,0.815,0.2367,676,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,15000,23.4,0.8171,0.2337,677,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,20000,23.47,0.8187,0.2316,678,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,25000,23.48,0.8196,0.2298,679,source_rounds.md
+Tanks & Temples,C3DGS,Original,4,30000,23.47,0.8197,0.2293,680,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,5000,22.57,0.7958,0.2535,804,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,10000,22.76,0.8014,0.2471,805,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,15000,22.81,0.8038,0.2445,806,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,20000,22.85,0.8052,0.243,807,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,25000,22.87,0.8055,0.2424,808,source_rounds.md
+Tanks & Temples,EAGLES,Original,1,30000,22.88,0.8058,0.242,809,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,5000,22.95,0.8064,0.246,810,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,10000,23.09,0.8107,0.2405,811,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,15000,23.15,0.8126,0.2381,812,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,20000,23.21,0.814,0.236,813,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,25000,23.21,0.8147,0.2355,814,source_rounds.md
+Tanks & Temples,EAGLES,Original,2,30000,23.17,0.8147,0.2345,815,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,5000,23.01,0.8067,0.2466,816,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,10000,23.13,0.811,0.2404,817,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,15000,23.25,0.8134,0.2375,818,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,20000,23.24,0.8144,0.2358,819,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,25000,23.29,0.8156,0.2341,820,source_rounds.md
+Tanks & Temples,EAGLES,Original,3,30000,23.27,0.8158,0.2337,821,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,5000,23.03,0.807,0.246,822,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,10000,23.21,0.8116,0.2406,823,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,15000,23.25,0.8134,0.2372,824,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,20000,23.31,0.815,0.2348,825,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,25000,23.26,0.8153,0.2341,826,source_rounds.md
+Tanks & Temples,EAGLES,Original,4,30000,23.31,0.8164,0.2327,827,source_rounds.md
+Tanks & Temples,REFINE,Original,1,5000,21.83,0.7444,0.3138,951,source_rounds.md
+Tanks & Temples,REFINE,Original,1,10000,22.03,0.754,0.3031,952,source_rounds.md
+Tanks & Temples,REFINE,Original,1,15000,22.19,0.7597,0.2967,953,source_rounds.md
+Tanks & Temples,REFINE,Original,1,20000,22.29,0.7638,0.2924,954,source_rounds.md
+Tanks & Temples,REFINE,Original,1,25000,22.35,0.7666,0.2893,955,source_rounds.md
+Tanks & Temples,REFINE,Original,1,30000,22.37,0.7685,0.2872,956,source_rounds.md
+Tanks & Temples,REFINE,Original,2,5000,22.36,0.764,0.2961,957,source_rounds.md
+Tanks & Temples,REFINE,Original,2,10000,22.54,0.7712,0.2878,958,source_rounds.md
+Tanks & Temples,REFINE,Original,2,15000,22.72,0.7766,0.282,959,source_rounds.md
+Tanks & Temples,REFINE,Original,2,20000,22.78,0.7797,0.2785,960,source_rounds.md
+Tanks & Temples,REFINE,Original,2,25000,22.79,0.7819,0.2753,961,source_rounds.md
+Tanks & Temples,REFINE,Original,2,30000,22.82,0.7832,0.2735,962,source_rounds.md
+Tanks & Temples,REFINE,Original,3,5000,22.39,0.764,0.2965,963,source_rounds.md
+Tanks & Temples,REFINE,Original,3,10000,22.62,0.7723,0.2872,964,source_rounds.md
+Tanks & Temples,REFINE,Original,3,15000,22.72,0.7767,0.2821,965,source_rounds.md
+Tanks & Temples,REFINE,Original,3,20000,22.78,0.7801,0.2783,966,source_rounds.md
+Tanks & Temples,REFINE,Original,3,25000,22.89,0.783,0.2745,967,source_rounds.md
+Tanks & Temples,REFINE,Original,3,30000,22.88,0.7847,0.2722,968,source_rounds.md
+Tanks & Temples,REFINE,Original,4,5000,22.4,0.7638,0.2972,969,source_rounds.md
+Tanks & Temples,REFINE,Original,4,10000,22.64,0.7718,0.2884,970,source_rounds.md
+Tanks & Temples,REFINE,Original,4,15000,22.76,0.7767,0.2825,971,source_rounds.md
+Tanks & Temples,REFINE,Original,4,20000,22.85,0.7801,0.2783,972,source_rounds.md
+Tanks & Temples,REFINE,Original,4,25000,22.86,0.7825,0.2747,973,source_rounds.md
+Tanks & Temples,REFINE,Original,4,30000,22.91,0.784,0.2729,974,source_rounds.md
+Tanks & Temples,RAP,Original,1,5000,22.98,0.7888,0.2781,1098,source_rounds.md
+Tanks & Temples,RAP,Original,1,10000,23.19,0.7974,0.267,1099,source_rounds.md
+Tanks & Temples,RAP,Original,1,15000,23.31,0.8019,0.2614,1100,source_rounds.md
+Tanks & Temples,RAP,Original,1,20000,23.38,0.8047,0.2576,1101,source_rounds.md
+Tanks & Temples,RAP,Original,1,25000,23.43,0.8064,0.2553,1102,source_rounds.md
+Tanks & Temples,RAP,Original,1,30000,23.44,0.8075,0.2537,1103,source_rounds.md
+Tanks & Temples,RAP,Original,2,5000,22.89,0.7898,0.2769,1104,source_rounds.md
+Tanks & Temples,RAP,Original,2,10000,23.14,0.7969,0.2674,1105,source_rounds.md
+Tanks & Temples,RAP,Original,2,15000,23.26,0.8005,0.2623,1106,source_rounds.md
+Tanks & Temples,RAP,Original,2,20000,23.32,0.803,0.2589,1107,source_rounds.md
+Tanks & Temples,RAP,Original,2,25000,23.32,0.8044,0.2563,1108,source_rounds.md
+Tanks & Temples,RAP,Original,2,30000,23.38,0.8056,0.2546,1109,source_rounds.md
+Tanks & Temples,RAP,Original,3,5000,22.71,0.7843,0.2818,1110,source_rounds.md
+Tanks & Temples,RAP,Original,3,10000,22.9,0.7908,0.273,1111,source_rounds.md
+Tanks & Temples,RAP,Original,3,15000,23.02,0.7952,0.2677,1112,source_rounds.md
+Tanks & Temples,RAP,Original,3,20000,23.11,0.7982,0.2634,1113,source_rounds.md
+Tanks & Temples,RAP,Original,3,25000,23.14,0.7998,0.2614,1114,source_rounds.md
+Tanks & Temples,RAP,Original,3,30000,23.22,0.8019,0.2589,1115,source_rounds.md
+Tanks & Temples,RAP,Original,4,5000,22.69,0.783,0.2827,1116,source_rounds.md
+Tanks & Temples,RAP,Original,4,10000,22.85,0.7894,0.2742,1117,source_rounds.md
+Tanks & Temples,RAP,Original,4,15000,23.0,0.7932,0.2691,1118,source_rounds.md
+Tanks & Temples,RAP,Original,4,20000,23.11,0.796,0.2655,1119,source_rounds.md
+Tanks & Temples,RAP,Original,4,25000,23.2,0.7988,0.263,1120,source_rounds.md
+Tanks & Temples,RAP,Original,4,30000,23.19,0.7993,0.2606,1121,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,5000,22.13,0.7692,0.286,1245,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,10000,22.35,0.7776,0.2763,1246,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,15000,22.47,0.7819,0.2715,1247,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,20000,22.56,0.7847,0.2684,1248,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,25000,22.6,0.7863,0.2663,1249,source_rounds.md
+Tanks & Temples,CoreSet,Original,1,30000,22.64,0.7876,0.2646,1250,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,5000,22.79,0.7925,0.2638,1251,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,10000,22.96,0.7983,0.2569,1252,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,15000,23.08,0.8016,0.253,1253,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,20000,23.08,0.803,0.2507,1254,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,25000,23.12,0.8042,0.2489,1255,source_rounds.md
+Tanks & Temples,CoreSet,Original,2,30000,23.12,0.8049,0.2477,1256,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,5000,22.86,0.7939,0.2627,1257,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,10000,23.05,0.8,0.2556,1258,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,15000,23.11,0.8028,0.2517,1259,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,20000,23.15,0.8045,0.249,1260,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,25000,23.2,0.8057,0.2472,1261,source_rounds.md
+Tanks & Temples,CoreSet,Original,3,30000,23.17,0.8063,0.2462,1262,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,5000,22.91,0.7941,0.2625,1263,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,10000,23.06,0.8003,0.2551,1264,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,15000,23.18,0.8036,0.2507,1265,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,20000,23.16,0.8049,0.2484,1266,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,25000,23.21,0.8061,0.2465,1267,source_rounds.md
+Tanks & Temples,CoreSet,Original,4,30000,23.21,0.8066,0.2459,1268,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,5000,31.7,0.9578,0.0473,98,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,10000,32.09,0.9603,0.0445,99,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,15000,32.24,0.9613,0.0434,100,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,20000,32.32,0.9618,0.0428,101,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,25000,32.36,0.962,0.0425,102,source_rounds.md
+NeRF Synthetic,SplatQ,SA,1,30000,32.39,0.9622,0.0423,103,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,5000,32.18,0.9611,0.0437,104,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,10000,32.37,0.9623,0.0424,105,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,15000,32.46,0.9628,0.0418,106,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,20000,32.51,0.9631,0.0414,107,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,25000,32.55,0.9633,0.0411,108,source_rounds.md
+NeRF Synthetic,SplatQ,SA,2,30000,32.57,0.9635,0.041,109,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,5000,32.19,0.9611,0.0438,110,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,10000,32.39,0.9623,0.0424,111,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,15000,32.47,0.9628,0.0418,112,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,20000,32.52,0.9631,0.0414,113,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,25000,32.55,0.9632,0.0413,114,source_rounds.md
+NeRF Synthetic,SplatQ,SA,3,30000,32.57,0.9634,0.0411,115,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,5000,32.18,0.961,0.044,116,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,10000,32.38,0.9621,0.0425,117,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,15000,32.45,0.9626,0.0421,118,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,20000,32.5,0.9628,0.0417,119,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,25000,32.53,0.963,0.0415,120,source_rounds.md
+NeRF Synthetic,SplatQ,SA,4,30000,32.55,0.9631,0.0413,121,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,5000,31.7,0.9578,0.0473,98,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,10000,32.09,0.9603,0.0445,99,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,15000,32.24,0.9613,0.0434,100,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,20000,32.32,0.9618,0.0428,101,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,25000,32.36,0.962,0.0425,102,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,1,30000,32.38,0.9622,0.0423,103,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,5000,32.13,0.961,0.0438,104,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,10000,32.33,0.9622,0.0426,105,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,15000,32.43,0.9627,0.0419,106,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,20000,32.48,0.963,0.0414,107,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,25000,32.5,0.9632,0.0412,108,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,2,30000,32.52,0.9633,0.0411,109,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,5000,32.14,0.961,0.044,110,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,10000,32.34,0.9622,0.0425,111,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,15000,32.43,0.9627,0.042,112,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,20000,32.47,0.9629,0.0416,113,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,25000,32.49,0.963,0.0415,114,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,3,30000,32.52,0.9632,0.0412,115,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,5000,32.12,0.9608,0.0442,116,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,10000,32.32,0.9619,0.0428,117,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,15000,32.4,0.9624,0.0422,118,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,20000,32.45,0.9627,0.0419,119,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,25000,32.49,0.9628,0.0417,120,source_rounds.md
+NeRF Synthetic,SplatQ,Greedy,4,30000,32.5,0.9629,0.0416,121,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,5000,28.73,0.9373,0.075,245,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,10000,29.1,0.9407,0.071,246,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,15000,29.27,0.9422,0.0691,247,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,20000,29.36,0.943,0.0681,248,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,25000,29.41,0.9435,0.0676,249,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,1,30000,29.44,0.9437,0.0673,250,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,5000,29.82,0.9463,0.0655,251,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,10000,30.1,0.9486,0.0624,252,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,15000,30.22,0.9496,0.0611,253,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,20000,30.3,0.9501,0.0603,254,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,25000,30.33,0.9504,0.0599,255,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,2,30000,30.36,0.9506,0.0596,256,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,5000,30.17,0.9486,0.063,257,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,10000,30.4,0.9503,0.0604,258,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,15000,30.49,0.951,0.0595,259,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,20000,30.55,0.9513,0.0589,260,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,25000,30.58,0.9516,0.0585,261,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,3,30000,30.58,0.9517,0.0584,262,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,5000,30.12,0.9481,0.0636,263,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,10000,30.3,0.9495,0.0616,264,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,15000,30.37,0.9501,0.0606,265,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,20000,30.44,0.9504,0.0602,266,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,25000,30.47,0.9506,0.0598,267,source_rounds.md
+NeRF Synthetic,LightGaussian,Original,4,30000,30.47,0.9507,0.0596,268,source_rounds.md
+NeRF Synthetic,PUP,Original,1,5000,30.64,0.9529,0.0526,392,source_rounds.md
+NeRF Synthetic,PUP,Original,1,10000,31.06,0.9558,0.0495,393,source_rounds.md
+NeRF Synthetic,PUP,Original,1,15000,31.24,0.9571,0.0479,394,source_rounds.md
+NeRF Synthetic,PUP,Original,1,20000,31.35,0.9578,0.0471,395,source_rounds.md
+NeRF Synthetic,PUP,Original,1,25000,31.39,0.9582,0.0466,396,source_rounds.md
+NeRF Synthetic,PUP,Original,1,30000,31.44,0.9585,0.0463,397,source_rounds.md
+NeRF Synthetic,PUP,Original,2,5000,31.62,0.9593,0.0458,398,source_rounds.md
+NeRF Synthetic,PUP,Original,2,10000,31.83,0.9607,0.044,399,source_rounds.md
+NeRF Synthetic,PUP,Original,2,15000,31.91,0.9613,0.0432,400,source_rounds.md
+NeRF Synthetic,PUP,Original,2,20000,31.97,0.9618,0.0426,401,source_rounds.md
+NeRF Synthetic,PUP,Original,2,25000,32.0,0.962,0.0423,402,source_rounds.md
+NeRF Synthetic,PUP,Original,2,30000,32.0,0.9621,0.0421,403,source_rounds.md
+NeRF Synthetic,PUP,Original,3,5000,31.75,0.96,0.045,404,source_rounds.md
+NeRF Synthetic,PUP,Original,3,10000,31.93,0.9611,0.0434,405,source_rounds.md
+NeRF Synthetic,PUP,Original,3,15000,32.02,0.9617,0.0428,406,source_rounds.md
+NeRF Synthetic,PUP,Original,3,20000,32.04,0.9619,0.0425,407,source_rounds.md
+NeRF Synthetic,PUP,Original,3,25000,32.07,0.9621,0.0421,408,source_rounds.md
+NeRF Synthetic,PUP,Original,3,30000,32.09,0.9624,0.0418,409,source_rounds.md
+NeRF Synthetic,PUP,Original,4,5000,31.68,0.9597,0.0452,410,source_rounds.md
+NeRF Synthetic,PUP,Original,4,10000,31.86,0.9607,0.0438,411,source_rounds.md
+NeRF Synthetic,PUP,Original,4,15000,31.92,0.9612,0.0433,412,source_rounds.md
+NeRF Synthetic,PUP,Original,4,20000,31.96,0.9614,0.0429,413,source_rounds.md
+NeRF Synthetic,PUP,Original,4,25000,31.99,0.9617,0.0424,414,source_rounds.md
+NeRF Synthetic,PUP,Original,4,30000,32.01,0.9618,0.0424,415,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,5000,31.04,0.9562,0.0497,539,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,10000,31.26,0.9575,0.0481,540,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,15000,31.34,0.958,0.0475,541,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,20000,31.38,0.9582,0.0473,542,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,25000,31.4,0.9583,0.0471,543,source_rounds.md
+NeRF Synthetic,MesonGS,Original,1,30000,31.4,0.9584,0.0471,544,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,5000,31.73,0.9604,0.0458,545,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,10000,31.91,0.9614,0.0444,546,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,15000,31.99,0.9618,0.0437,547,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,20000,32.04,0.9621,0.0433,548,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,25000,32.07,0.9622,0.0431,549,source_rounds.md
+NeRF Synthetic,MesonGS,Original,2,30000,32.09,0.9623,0.0429,550,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,5000,31.67,0.9602,0.0462,551,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,10000,31.87,0.9613,0.0445,552,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,15000,31.96,0.9618,0.0437,553,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,20000,32.01,0.962,0.0433,554,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,25000,32.04,0.9622,0.043,555,source_rounds.md
+NeRF Synthetic,MesonGS,Original,3,30000,32.08,0.9623,0.0428,556,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,5000,31.68,0.9601,0.0462,557,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,10000,31.84,0.9611,0.0447,558,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,15000,31.93,0.9616,0.0439,559,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,20000,31.97,0.9618,0.0434,560,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,25000,32.02,0.962,0.0432,561,source_rounds.md
+NeRF Synthetic,MesonGS,Original,4,30000,32.03,0.9621,0.043,562,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,5000,30.71,0.9542,0.0519,686,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,10000,30.94,0.9555,0.0503,687,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,15000,31.04,0.9561,0.0497,688,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,20000,31.08,0.9563,0.0494,689,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,25000,31.1,0.9564,0.0492,690,source_rounds.md
+NeRF Synthetic,C3DGS,Original,1,30000,31.11,0.9565,0.0492,691,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,5000,31.65,0.96,0.0463,692,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,10000,31.82,0.961,0.045,693,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,15000,31.9,0.9615,0.0443,694,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,20000,31.94,0.9617,0.0439,695,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,25000,31.96,0.9619,0.0437,696,source_rounds.md
+NeRF Synthetic,C3DGS,Original,2,30000,31.98,0.962,0.0435,697,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,5000,31.63,0.9601,0.0464,698,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,10000,31.82,0.9611,0.0448,699,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,15000,31.92,0.9616,0.0439,700,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,20000,31.98,0.9619,0.0436,701,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,25000,32.0,0.9621,0.0432,702,source_rounds.md
+NeRF Synthetic,C3DGS,Original,3,30000,32.02,0.9622,0.0431,703,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,5000,31.62,0.96,0.0464,704,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,10000,31.79,0.9609,0.0449,705,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,15000,31.89,0.9614,0.0442,706,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,20000,31.93,0.9617,0.0438,707,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,25000,31.96,0.9618,0.0436,708,source_rounds.md
+NeRF Synthetic,C3DGS,Original,4,30000,31.98,0.962,0.0432,709,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,5000,31.33,0.9584,0.0474,833,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,10000,31.54,0.9595,0.046,834,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,15000,31.63,0.96,0.0455,835,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,20000,31.66,0.9602,0.0453,836,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,25000,31.68,0.9602,0.0452,837,source_rounds.md
+NeRF Synthetic,EAGLES,Original,1,30000,31.68,0.9603,0.0451,838,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,5000,31.81,0.9608,0.0453,839,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,10000,31.97,0.9617,0.044,840,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,15000,32.05,0.9621,0.0434,841,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,20000,32.1,0.9624,0.043,842,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,25000,32.12,0.9625,0.0428,843,source_rounds.md
+NeRF Synthetic,EAGLES,Original,2,30000,32.15,0.9626,0.0426,844,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,5000,31.75,0.9605,0.0457,845,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,10000,31.95,0.9615,0.0443,846,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,15000,32.03,0.962,0.0436,847,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,20000,32.08,0.9622,0.0432,848,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,25000,32.11,0.9623,0.043,849,source_rounds.md
+NeRF Synthetic,EAGLES,Original,3,30000,32.13,0.9625,0.0427,850,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,5000,31.73,0.9604,0.0459,851,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,10000,31.91,0.9613,0.0445,852,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,15000,32.01,0.9618,0.0438,853,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,20000,32.06,0.9621,0.0433,854,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,25000,32.09,0.9622,0.0431,855,source_rounds.md
+NeRF Synthetic,EAGLES,Original,4,30000,32.13,0.9624,0.0428,856,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,5000,28.53,0.9343,0.079,980,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,10000,29.06,0.9394,0.0725,981,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,15000,29.38,0.9422,0.069,982,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,20000,29.59,0.944,0.0667,983,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,25000,29.74,0.9453,0.0651,984,source_rounds.md
+NeRF Synthetic,REFINE,Original,1,30000,29.84,0.9461,0.0642,985,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,5000,29.61,0.9438,0.0685,986,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,10000,30.04,0.9469,0.064,987,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,15000,30.33,0.9491,0.0611,988,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,20000,30.48,0.9501,0.0598,989,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,25000,30.59,0.9511,0.0583,990,source_rounds.md
+NeRF Synthetic,REFINE,Original,2,30000,30.66,0.9517,0.0575,991,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,5000,29.63,0.9437,0.0686,992,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,10000,30.0,0.9465,0.0643,993,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,15000,30.27,0.9486,0.0616,994,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,20000,30.43,0.9499,0.0597,995,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,25000,30.52,0.9507,0.0585,996,source_rounds.md
+NeRF Synthetic,REFINE,Original,3,30000,30.61,0.9514,0.0576,997,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,5000,29.5,0.9427,0.0696,998,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,10000,29.89,0.9457,0.0653,999,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,15000,30.12,0.9475,0.0627,1000,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,20000,30.27,0.9488,0.0608,1001,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,25000,30.38,0.9495,0.0596,1002,source_rounds.md
+NeRF Synthetic,REFINE,Original,4,30000,30.46,0.9501,0.0587,1003,source_rounds.md
+NeRF Synthetic,RAP,Original,1,5000,30.33,0.9474,0.0645,1127,source_rounds.md
+NeRF Synthetic,RAP,Original,1,10000,30.78,0.9511,0.0599,1128,source_rounds.md
+NeRF Synthetic,RAP,Original,1,15000,31.0,0.9531,0.0574,1129,source_rounds.md
+NeRF Synthetic,RAP,Original,1,20000,31.13,0.9542,0.0559,1130,source_rounds.md
+NeRF Synthetic,RAP,Original,1,25000,31.21,0.9549,0.0549,1131,source_rounds.md
+NeRF Synthetic,RAP,Original,1,30000,31.27,0.9554,0.0542,1132,source_rounds.md
+NeRF Synthetic,RAP,Original,2,5000,30.31,0.9475,0.0657,1133,source_rounds.md
+NeRF Synthetic,RAP,Original,2,10000,30.7,0.9506,0.0615,1134,source_rounds.md
+NeRF Synthetic,RAP,Original,2,15000,30.93,0.9524,0.0589,1135,source_rounds.md
+NeRF Synthetic,RAP,Original,2,20000,31.08,0.9536,0.0573,1136,source_rounds.md
+NeRF Synthetic,RAP,Original,2,25000,31.18,0.9544,0.0563,1137,source_rounds.md
+NeRF Synthetic,RAP,Original,2,30000,31.24,0.9549,0.0555,1138,source_rounds.md
+NeRF Synthetic,RAP,Original,3,5000,30.03,0.9447,0.0692,1139,source_rounds.md
+NeRF Synthetic,RAP,Original,3,10000,30.48,0.9483,0.0646,1140,source_rounds.md
+NeRF Synthetic,RAP,Original,3,15000,30.71,0.9502,0.062,1141,source_rounds.md
+NeRF Synthetic,RAP,Original,3,20000,30.88,0.9514,0.0603,1142,source_rounds.md
+NeRF Synthetic,RAP,Original,3,25000,30.99,0.9524,0.059,1143,source_rounds.md
+NeRF Synthetic,RAP,Original,3,30000,31.08,0.9532,0.058,1144,source_rounds.md
+NeRF Synthetic,RAP,Original,4,5000,29.95,0.9437,0.0704,1145,source_rounds.md
+NeRF Synthetic,RAP,Original,4,10000,30.32,0.9468,0.0665,1146,source_rounds.md
+NeRF Synthetic,RAP,Original,4,15000,30.59,0.9489,0.0637,1147,source_rounds.md
+NeRF Synthetic,RAP,Original,4,20000,30.73,0.95,0.0621,1148,source_rounds.md
+NeRF Synthetic,RAP,Original,4,25000,30.87,0.9513,0.0604,1149,source_rounds.md
+NeRF Synthetic,RAP,Original,4,30000,30.95,0.952,0.0594,1150,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,5000,29.09,0.9441,0.066,1274,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,10000,29.73,0.9482,0.0611,1275,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,15000,30.07,0.9504,0.0583,1276,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,20000,30.28,0.9517,0.0567,1277,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,25000,30.42,0.9525,0.0557,1278,source_rounds.md
+NeRF Synthetic,CoreSet,Original,1,30000,30.52,0.9531,0.0549,1279,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,5000,29.95,0.9493,0.0593,1280,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,10000,30.35,0.9517,0.0562,1281,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,15000,30.58,0.9531,0.0545,1282,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,20000,30.71,0.954,0.0533,1283,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,25000,30.8,0.9546,0.0524,1284,source_rounds.md
+NeRF Synthetic,CoreSet,Original,2,30000,30.88,0.9551,0.0519,1285,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,5000,30.01,0.9493,0.0591,1286,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,10000,30.31,0.9515,0.0565,1287,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,15000,30.56,0.9528,0.0547,1288,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,20000,30.69,0.9536,0.0537,1289,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,25000,30.77,0.9542,0.0528,1290,source_rounds.md
+NeRF Synthetic,CoreSet,Original,3,30000,30.81,0.9546,0.0523,1291,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,5000,29.98,0.949,0.0593,1292,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,10000,30.33,0.9513,0.0566,1293,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,15000,30.56,0.9527,0.0548,1294,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,20000,30.67,0.9532,0.054,1295,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,25000,30.74,0.9539,0.0531,1296,source_rounds.md
+NeRF Synthetic,CoreSet,Original,4,30000,30.79,0.9542,0.0527,1297,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,5000,29.7,0.9432,0.0939,127,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,10000,29.84,0.9443,0.0919,128,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,15000,29.91,0.9448,0.0909,129,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,20000,29.94,0.945,0.0904,130,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,25000,29.96,0.9451,0.0901,131,source_rounds.md
+Ref-NeRF,SplatQ,SA,1,30000,29.98,0.9452,0.0899,132,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,5000,29.91,0.9447,0.0912,133,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,10000,30.01,0.9453,0.0897,134,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,15000,30.05,0.9454,0.0891,135,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,20000,30.09,0.9456,0.0885,136,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,25000,30.1,0.9456,0.0884,137,source_rounds.md
+Ref-NeRF,SplatQ,SA,2,30000,30.1,0.9457,0.0883,138,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,5000,29.93,0.9446,0.0908,139,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,10000,30.03,0.9451,0.0896,140,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,15000,30.07,0.9452,0.0891,141,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,20000,30.09,0.9454,0.089,142,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,25000,30.1,0.9455,0.0884,143,source_rounds.md
+Ref-NeRF,SplatQ,SA,3,30000,30.11,0.9456,0.0882,144,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,5000,29.95,0.9445,0.0909,145,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,10000,30.04,0.945,0.09,146,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,15000,30.09,0.9451,0.0893,147,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,20000,30.1,0.9452,0.0887,148,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,25000,30.1,0.9452,0.0887,149,source_rounds.md
+Ref-NeRF,SplatQ,SA,4,30000,30.12,0.9453,0.0886,150,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,5000,29.7,0.9432,0.0939,127,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,10000,29.84,0.9443,0.0919,128,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,15000,29.91,0.9448,0.0909,129,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,20000,29.94,0.945,0.0904,130,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,25000,29.96,0.9451,0.0901,131,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,1,30000,29.97,0.9452,0.0899,132,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,5000,29.86,0.9446,0.0912,133,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,10000,29.96,0.9452,0.0897,134,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,15000,30.01,0.9453,0.0892,135,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,20000,30.04,0.9454,0.0887,136,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,25000,30.05,0.9455,0.0886,137,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,2,30000,30.06,0.9456,0.0883,138,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,5000,29.88,0.9445,0.0911,139,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,10000,29.97,0.945,0.0897,140,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,15000,30.0,0.9451,0.0892,141,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,20000,30.02,0.9452,0.0889,142,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,25000,30.04,0.9452,0.0889,143,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,3,30000,30.05,0.9452,0.0887,144,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,5000,29.88,0.9442,0.0914,145,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,10000,29.98,0.9446,0.0902,146,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,15000,30.03,0.9449,0.0894,147,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,20000,30.04,0.945,0.0889,148,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,25000,30.03,0.9449,0.089,149,source_rounds.md
+Ref-NeRF,SplatQ,Greedy,4,30000,30.06,0.9451,0.0888,150,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,5000,27.05,0.9283,0.1208,274,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,10000,27.37,0.9307,0.1171,275,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,15000,27.56,0.9318,0.1155,276,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,20000,27.65,0.9324,0.1145,277,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,25000,27.71,0.9327,0.1139,278,source_rounds.md
+Ref-NeRF,LightGaussian,Original,1,30000,27.76,0.9329,0.1136,279,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,5000,28.19,0.9348,0.109,280,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,10000,28.41,0.9363,0.1063,281,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,15000,28.55,0.9372,0.1049,282,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,20000,28.63,0.9376,0.1041,283,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,25000,28.68,0.9379,0.1036,284,source_rounds.md
+Ref-NeRF,LightGaussian,Original,2,30000,28.73,0.9381,0.1033,285,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,5000,28.52,0.9371,0.1055,286,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,10000,28.7,0.9385,0.1032,287,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,15000,28.81,0.9391,0.102,288,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,20000,28.88,0.9394,0.1013,289,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,25000,28.91,0.9396,0.101,290,source_rounds.md
+Ref-NeRF,LightGaussian,Original,3,30000,28.93,0.9397,0.1006,291,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,5000,28.52,0.9371,0.1054,292,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,10000,28.67,0.9382,0.1038,293,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,15000,28.77,0.9385,0.1027,294,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,20000,28.8,0.9388,0.1023,295,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,25000,28.82,0.939,0.102,296,source_rounds.md
+Ref-NeRF,LightGaussian,Original,4,30000,28.85,0.9391,0.1018,297,source_rounds.md
+Ref-NeRF,PUP,Original,1,5000,29.43,0.9392,0.1004,421,source_rounds.md
+Ref-NeRF,PUP,Original,1,10000,29.61,0.9408,0.0975,422,source_rounds.md
+Ref-NeRF,PUP,Original,1,15000,29.72,0.9416,0.0961,423,source_rounds.md
+Ref-NeRF,PUP,Original,1,20000,29.76,0.9421,0.0952,424,source_rounds.md
+Ref-NeRF,PUP,Original,1,25000,29.79,0.9424,0.0946,425,source_rounds.md
+Ref-NeRF,PUP,Original,1,30000,29.82,0.9427,0.0942,426,source_rounds.md
+Ref-NeRF,PUP,Original,2,5000,29.84,0.9436,0.0931,427,source_rounds.md
+Ref-NeRF,PUP,Original,2,10000,29.93,0.9443,0.0915,428,source_rounds.md
+Ref-NeRF,PUP,Original,2,15000,29.99,0.9446,0.0906,429,source_rounds.md
+Ref-NeRF,PUP,Original,2,20000,30.0,0.9448,0.0902,430,source_rounds.md
+Ref-NeRF,PUP,Original,2,25000,30.02,0.9449,0.0898,431,source_rounds.md
+Ref-NeRF,PUP,Original,2,30000,30.03,0.945,0.0896,432,source_rounds.md
+Ref-NeRF,PUP,Original,3,5000,29.88,0.9438,0.0925,433,source_rounds.md
+Ref-NeRF,PUP,Original,3,10000,29.95,0.9444,0.0909,434,source_rounds.md
+Ref-NeRF,PUP,Original,3,15000,30.0,0.9446,0.0903,435,source_rounds.md
+Ref-NeRF,PUP,Original,3,20000,30.01,0.9448,0.09,436,source_rounds.md
+Ref-NeRF,PUP,Original,3,25000,30.04,0.9449,0.0896,437,source_rounds.md
+Ref-NeRF,PUP,Original,3,30000,30.04,0.945,0.0895,438,source_rounds.md
+Ref-NeRF,PUP,Original,4,5000,29.87,0.9437,0.0927,439,source_rounds.md
+Ref-NeRF,PUP,Original,4,10000,29.95,0.9442,0.0911,440,source_rounds.md
+Ref-NeRF,PUP,Original,4,15000,29.99,0.9444,0.0905,441,source_rounds.md
+Ref-NeRF,PUP,Original,4,20000,30.02,0.9445,0.0902,442,source_rounds.md
+Ref-NeRF,PUP,Original,4,25000,30.03,0.9445,0.09,443,source_rounds.md
+Ref-NeRF,PUP,Original,4,30000,30.05,0.9447,0.0896,444,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,5000,29.1,0.9401,0.0986,568,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,10000,29.32,0.9412,0.0965,569,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,15000,29.42,0.9416,0.0957,570,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,20000,29.47,0.9418,0.0953,571,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,25000,29.5,0.9419,0.0952,572,source_rounds.md
+Ref-NeRF,MesonGS,Original,1,30000,29.51,0.9419,0.0951,573,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,5000,29.46,0.9424,0.0947,574,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,10000,29.58,0.943,0.0934,575,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,15000,29.66,0.9433,0.0927,576,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,20000,29.76,0.9435,0.0921,577,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,25000,29.8,0.9436,0.0917,578,source_rounds.md
+Ref-NeRF,MesonGS,Original,2,30000,29.83,0.9438,0.0914,579,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,5000,29.46,0.9423,0.095,580,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,10000,29.6,0.9429,0.0935,581,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,15000,29.69,0.9433,0.0926,582,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,20000,29.8,0.9436,0.092,583,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,25000,29.84,0.9437,0.0915,584,source_rounds.md
+Ref-NeRF,MesonGS,Original,3,30000,29.87,0.9438,0.0914,585,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,5000,29.47,0.9422,0.0952,586,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,10000,29.69,0.9429,0.0935,587,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,15000,29.74,0.9432,0.0927,588,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,20000,29.78,0.9433,0.0923,589,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,25000,29.86,0.9435,0.0919,590,source_rounds.md
+Ref-NeRF,MesonGS,Original,4,30000,29.88,0.9436,0.0916,591,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,5000,29.0,0.9402,0.098,715,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,10000,29.24,0.9412,0.0962,716,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,15000,29.34,0.9416,0.0955,717,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,20000,29.39,0.9417,0.0951,718,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,25000,29.42,0.9418,0.0949,719,source_rounds.md
+Ref-NeRF,C3DGS,Original,1,30000,29.43,0.9418,0.0948,720,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,5000,29.43,0.9424,0.0946,721,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,10000,29.55,0.943,0.0932,722,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,15000,29.64,0.9434,0.0923,723,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,20000,29.7,0.9436,0.0918,724,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,25000,29.75,0.9438,0.0914,725,source_rounds.md
+Ref-NeRF,C3DGS,Original,2,30000,29.79,0.9439,0.0913,726,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,5000,29.48,0.9427,0.0944,727,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,10000,29.61,0.9432,0.0929,728,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,15000,29.73,0.9437,0.092,729,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,20000,29.78,0.9438,0.0917,730,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,25000,29.85,0.944,0.0911,731,source_rounds.md
+Ref-NeRF,C3DGS,Original,3,30000,29.87,0.9441,0.0909,732,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,5000,29.51,0.9426,0.0945,733,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,10000,29.66,0.9432,0.0929,734,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,15000,29.74,0.9435,0.0922,735,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,20000,29.79,0.9436,0.0917,736,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,25000,29.84,0.9437,0.0913,737,source_rounds.md
+Ref-NeRF,C3DGS,Original,4,30000,29.84,0.9439,0.0911,738,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,5000,29.02,0.941,0.0966,862,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,10000,29.28,0.9419,0.0949,863,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,15000,29.39,0.9423,0.0942,864,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,20000,29.44,0.9425,0.0939,865,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,25000,29.47,0.9425,0.0938,866,source_rounds.md
+Ref-NeRF,EAGLES,Original,1,30000,29.48,0.9425,0.0937,867,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,5000,29.34,0.9427,0.0939,868,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,10000,29.46,0.9433,0.0927,869,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,15000,29.56,0.9436,0.092,870,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,20000,29.63,0.9437,0.0916,871,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,25000,29.7,0.9439,0.0912,872,source_rounds.md
+Ref-NeRF,EAGLES,Original,2,30000,29.74,0.944,0.0909,873,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,5000,29.28,0.9427,0.0942,874,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,10000,29.5,0.9432,0.0928,875,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,15000,29.56,0.9435,0.0921,876,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,20000,29.66,0.9437,0.0915,877,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,25000,29.75,0.9439,0.0911,878,source_rounds.md
+Ref-NeRF,EAGLES,Original,3,30000,29.77,0.944,0.091,879,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,5000,29.38,0.9426,0.0943,880,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,10000,29.49,0.9431,0.0928,881,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,15000,29.61,0.9434,0.092,882,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,20000,29.69,0.9436,0.0916,883,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,25000,29.75,0.9437,0.0913,884,source_rounds.md
+Ref-NeRF,EAGLES,Original,4,30000,29.81,0.9438,0.091,885,source_rounds.md
+Ref-NeRF,REFINE,Original,1,5000,26.31,0.9218,0.1314,1009,source_rounds.md
+Ref-NeRF,REFINE,Original,1,10000,26.89,0.926,0.125,1010,source_rounds.md
+Ref-NeRF,REFINE,Original,1,15000,27.21,0.9285,0.1215,1011,source_rounds.md
+Ref-NeRF,REFINE,Original,1,20000,27.46,0.9299,0.1192,1012,source_rounds.md
+Ref-NeRF,REFINE,Original,1,25000,27.63,0.9309,0.1175,1013,source_rounds.md
+Ref-NeRF,REFINE,Original,1,30000,27.74,0.9316,0.1163,1014,source_rounds.md
+Ref-NeRF,REFINE,Original,2,5000,27.15,0.9269,0.124,1015,source_rounds.md
+Ref-NeRF,REFINE,Original,2,10000,27.54,0.9294,0.1194,1016,source_rounds.md
+Ref-NeRF,REFINE,Original,2,15000,27.79,0.9308,0.1167,1017,source_rounds.md
+Ref-NeRF,REFINE,Original,2,20000,27.94,0.9316,0.1147,1018,source_rounds.md
+Ref-NeRF,REFINE,Original,2,25000,28.05,0.9323,0.1133,1019,source_rounds.md
+Ref-NeRF,REFINE,Original,2,30000,28.16,0.9329,0.1122,1020,source_rounds.md
+Ref-NeRF,REFINE,Original,3,5000,27.59,0.9282,0.1188,1021,source_rounds.md
+Ref-NeRF,REFINE,Original,3,10000,27.97,0.9307,0.1145,1022,source_rounds.md
+Ref-NeRF,REFINE,Original,3,15000,28.22,0.9319,0.1122,1023,source_rounds.md
+Ref-NeRF,REFINE,Original,3,20000,28.36,0.9328,0.1108,1024,source_rounds.md
+Ref-NeRF,REFINE,Original,3,25000,28.54,0.9337,0.1093,1025,source_rounds.md
+Ref-NeRF,REFINE,Original,3,30000,28.56,0.9342,0.1085,1026,source_rounds.md
+Ref-NeRF,REFINE,Original,4,5000,27.52,0.9274,0.1198,1027,source_rounds.md
+Ref-NeRF,REFINE,Original,4,10000,27.91,0.9296,0.1162,1028,source_rounds.md
+Ref-NeRF,REFINE,Original,4,15000,28.08,0.9309,0.1142,1029,source_rounds.md
+Ref-NeRF,REFINE,Original,4,20000,28.24,0.9319,0.1121,1030,source_rounds.md
+Ref-NeRF,REFINE,Original,4,25000,28.38,0.9329,0.1106,1031,source_rounds.md
+Ref-NeRF,REFINE,Original,4,30000,28.46,0.9332,0.1098,1032,source_rounds.md
+Ref-NeRF,RAP,Original,1,5000,28.57,0.9353,0.1077,1156,source_rounds.md
+Ref-NeRF,RAP,Original,1,10000,28.92,0.9375,0.1037,1157,source_rounds.md
+Ref-NeRF,RAP,Original,1,15000,29.12,0.9388,0.1017,1158,source_rounds.md
+Ref-NeRF,RAP,Original,1,20000,29.24,0.9395,0.1004,1159,source_rounds.md
+Ref-NeRF,RAP,Original,1,25000,29.32,0.94,0.0996,1160,source_rounds.md
+Ref-NeRF,RAP,Original,1,30000,29.36,0.9403,0.099,1161,source_rounds.md
+Ref-NeRF,RAP,Original,2,5000,28.39,0.9339,0.1103,1162,source_rounds.md
+Ref-NeRF,RAP,Original,2,10000,28.72,0.936,0.1067,1163,source_rounds.md
+Ref-NeRF,RAP,Original,2,15000,28.96,0.9374,0.1042,1164,source_rounds.md
+Ref-NeRF,RAP,Original,2,20000,29.1,0.9383,0.1025,1165,source_rounds.md
+Ref-NeRF,RAP,Original,2,25000,29.2,0.9388,0.1016,1166,source_rounds.md
+Ref-NeRF,RAP,Original,2,30000,29.28,0.9393,0.1007,1167,source_rounds.md
+Ref-NeRF,RAP,Original,3,5000,28.13,0.932,0.1129,1168,source_rounds.md
+Ref-NeRF,RAP,Original,3,10000,28.48,0.9342,0.1092,1169,source_rounds.md
+Ref-NeRF,RAP,Original,3,15000,28.69,0.9354,0.1067,1170,source_rounds.md
+Ref-NeRF,RAP,Original,3,20000,28.78,0.9363,0.1056,1171,source_rounds.md
+Ref-NeRF,RAP,Original,3,25000,28.91,0.9369,0.1042,1172,source_rounds.md
+Ref-NeRF,RAP,Original,3,30000,28.98,0.9375,0.1031,1173,source_rounds.md
+Ref-NeRF,RAP,Original,4,5000,28.03,0.9314,0.1134,1174,source_rounds.md
+Ref-NeRF,RAP,Original,4,10000,28.34,0.9332,0.1104,1175,source_rounds.md
+Ref-NeRF,RAP,Original,4,15000,28.5,0.9342,0.1086,1176,source_rounds.md
+Ref-NeRF,RAP,Original,4,20000,28.63,0.9348,0.1071,1177,source_rounds.md
+Ref-NeRF,RAP,Original,4,25000,28.76,0.9357,0.1056,1178,source_rounds.md
+Ref-NeRF,RAP,Original,4,30000,28.83,0.9363,0.1048,1179,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,5000,26.49,0.9221,0.1225,1303,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,10000,27.03,0.925,0.1183,1304,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,15000,27.41,0.9267,0.1158,1305,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,20000,27.7,0.9281,0.114,1306,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,25000,27.96,0.9293,0.1123,1307,source_rounds.md
+Ref-NeRF,CoreSet,Original,1,30000,28.15,0.9302,0.1111,1308,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,5000,26.9,0.925,0.1175,1309,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,10000,27.34,0.927,0.1144,1310,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,15000,27.76,0.9284,0.1124,1311,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,20000,28.1,0.9295,0.1106,1312,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,25000,28.31,0.9304,0.1094,1313,source_rounds.md
+Ref-NeRF,CoreSet,Original,2,30000,28.46,0.931,0.1084,1314,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,5000,27.13,0.9259,0.1161,1315,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,10000,27.56,0.9281,0.1129,1316,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,15000,27.88,0.9292,0.1112,1317,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,20000,28.21,0.9299,0.1099,1318,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,25000,28.37,0.9304,0.1089,1319,source_rounds.md
+Ref-NeRF,CoreSet,Original,3,30000,28.53,0.9311,0.1079,1320,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,5000,27.1,0.9259,0.1162,1321,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,10000,27.57,0.9278,0.113,1322,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,15000,27.84,0.9286,0.1117,1323,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,20000,28.15,0.9295,0.1102,1324,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,25000,28.36,0.93,0.1095,1325,source_rounds.md
+Ref-NeRF,CoreSet,Original,4,30000,28.49,0.9306,0.1084,1326,source_rounds.md
