@@ -411,12 +411,17 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            max-width: 100%;
+            margin: 0.45rem 0 0.55rem;
             padding: 8px 16px;
             border-radius: 999px;
             font-size: 0.88rem;
             font-weight: 600;
             color: #9b1c1c;
             background: #fdf0f0;
+        }
+        .hero-open span {
+            min-width: 0;
         }
         .hero-open::before {
             content: "";
@@ -646,6 +651,7 @@
         <div class="row">
             <div class="col">
                 <h1 class="hero-name">Fating Hong<span class="hero-cn">洪发挺</span></h1>
+                <p class="hero-open"><span>On the job market &middot; Open to Research Scientist and Research Engineer roles</span></p>
                 <p class="hero-title">Postdoctoral Fellow, KAUST</p>
                 <p class="hero-topics">Human Motion &middot; Avatar Generation &middot; Video Generation</p>
                 <p class="hero-email">
@@ -663,7 +669,6 @@
                 </p> -->
                 <div class="hero-actions">
                     <a class="hero-btn" href="FatingHong_CV/FatingHong_cv_en.pdf"><i class="fas fa-file-pdf"></i> Download CV</a>
-                    <span class="hero-open">Open to Research Scientist, Faculty, and Postdoc opportunities</span>
                 </div>
                 <!-- <p class="text-muted">
                     I prefer and respect simple yet effective ideas like <a href="https://arxiv.org/abs/1611.05424" style="color:rgb(71, 146, 200)">Associative Embedding</a> for research. And I'm interested in research or startup project for developing the API of human-related animations - the API to support Automatic Live Streaming, Game NPC, <em>etc</em>. 
